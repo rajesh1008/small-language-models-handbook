@@ -1,0 +1,9 @@
+flowchart TB
+    S["workload: model, precision, batch size"] --> I["arithmetic intensity ≈ 2 × batch ÷ bytes per weight"]
+    H["hardware: peak FLOP/s, bandwidth"] --> R["ridge = peak FLOP/s ÷ bandwidth"]
+    I --> Q{"intensity < ridge?"}
+    R --> Q
+    Q -->|yes| M["memory-bound:<br/>tokens/s per sequence ≈ bandwidth ÷ (weight bytes + KV bytes read)"]
+    Q -->|no| C["compute-bound:<br/>total tokens/s ≈ peak FLOP/s ÷ (2 × params)"]
+    M --> E["× efficiency (typically 0.5–0.8)"]
+    C --> E
