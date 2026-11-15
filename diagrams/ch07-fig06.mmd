@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    participant A as Technician app
+    participant S as Fieldnote service
+    participant R as Runtime
+    A->>S: request (network: about 5 ms on a LAN)
+    S->>S: build prompt, tokenise (about 1 ms)
+    Note over S: queue wait: 0 ms idle, grows with load
+    S->>R: 1,200 prompt tokens
+    Note over R: prefill: compute-bound<br/>sets time to first token
+    R-->>S: first token
+    loop 250 output tokens
+        R-->>S: next token (memory-bound)
+        S-->>A: stream token
+    end
+    S->>S: validate note against schema
+    alt invalid
+        S->>R: retry once (pays prefill and decode again)
+    end
+    S-->>A: validated note

@@ -1,0 +1,9 @@
+stateDiagram-v2
+    [*] --> Cool
+    Cool --> Warm: sustained load starts
+    Warm --> Throttled: about 60 s of load
+    Throttled --> Throttled: load continues (about 60% speed)
+    Throttled --> Cool: load stops, device cools
+    Warm --> Cool: load stops
+    note right of Cool: full speed
+    note right of Throttled: design for this number

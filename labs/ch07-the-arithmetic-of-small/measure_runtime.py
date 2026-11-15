@@ -26,7 +26,7 @@ def generate(prompt, num_ctx, num_predict=64):
 
 def runner_rss_mib():
     out = subprocess.run(["ps", "-eo", "rss,args"], capture_output=True, text=True).stdout
-    rss = [int(line.split()[0]) for line in out.splitlines() if "ollama runner" in line]
+    rss = [int(line.split()[0]) for line in out.splitlines() if "ollama runner" in line or "llama-server" in line]
     return max(rss) / 1024 if rss else float("nan")
 
 

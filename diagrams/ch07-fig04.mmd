@@ -1,0 +1,11 @@
+flowchart TD
+    A["Expected requests per hour<br/>(measure, do not guess)"] --> B{"Above break-even?<br/>(about 285/h in the lab)"}
+    B -- "No" --> C["API cheaper per success"]
+    C --> D{"Privacy, offline or<br/>data-residency requirement?"}
+    D -- "Yes" --> E["Run local anyway:<br/>cost is the price of the requirement"]
+    D -- "No" --> F["Use the API;<br/>keep a local fallback in reserve"]
+    B -- "Yes" --> G["Owned hardware cheaper per success"]
+    G --> H["Check: success rate measured?<br/>sized for peak concurrency?"]
+    E --> I["Re-measure utilisation and success rate quarterly"]
+    F --> I
+    H --> I

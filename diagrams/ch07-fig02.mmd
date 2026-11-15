@@ -1,27 +1,16 @@
-classDiagram
-    class ModelShape {
-        +name: str
-        +vocab: int
-        +d_model: int
-        +n_layers: int
-        +n_heads: int
-        +n_kv_heads: int
-        +ffn_hidden: int
-        +tied: bool
-        +gated_mlp: bool
-        +head_dim() int
-    }
-    class resources {
-        +BYTES: dict
-        +count_params(shape) dict
-        +kv_cache_bytes(shape, tokens, batch, dtype)
-        +attention_flops_per_token(shape, context)
-        +weight_bytes(n_params, dtype)
-        +flops_per_token(n_params)
-        +decode_tokens_per_second_bound(n_params, dtype, bandwidth)
-        +arithmetic_intensity(batch, dtype)
-        +ridge_point(peak_tflops, bandwidth)
-        +training_flops(n_params, tokens)
-        +chinchilla_tokens(n_params)
-    }
-    resources ..> ModelShape : uses
+sequenceDiagram
+    autonumber
+    participant U as User
+    participant R as Runtime
+    participant D as Draft model (small)
+    participant T as Target model (large)
+    U->>R: prompt
+    loop k = 4 draft steps (cheap)
+        R->>D: next token?
+        D-->>R: "Fault" / "code" / "E24" / "."
+    end
+    R->>T: prompt + 4 draft tokens (one pass)
+    T-->>R: target choices at 5 positions
+    Note over R: accept "Fault", "code", "E24"<br/>reject "." (target wants a semicolon)
+    R-->>U: 4 tokens from 1 target pass
+    Note over R,T: repeat from the new position
