@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:38,  3.15it/s]Loading weights:  58%|█████▊    | 180/311 [00:00<00:00, 552.70it/s]Loading weights:  91%|█████████ | 283/311 [00:00<00:00, 524.14it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 471.14it/s]
+
+=== float32 ===
+prompt 0: max |dlogit| batch 4.01e-05, threads 3.91e-05 | first differing token: batch None, threads None (of 60)
+prompt 1: max |dlogit| batch 3.53e-05, threads 3.39e-05 | first differing token: batch None, threads None (of 60)
+prompt 2: max |dlogit| batch 3.34e-05, threads 2.62e-05 | first differing token: batch None, threads None (of 60)
+prompt 3: max |dlogit| batch 3.05e-05, threads 3.62e-05 | first differing token: batch None, threads None (of 60)
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 8114.49it/s]
+
+=== bfloat16 ===
+prompt 0: max |dlogit| batch 1.56e+00, threads 1.25e+00 | first differing token: batch 5, threads 5 (of 60)
+    alone:   ...'The chiller at Dayton was not cooling, but after replacing the'
+    batched: ...'The chiller at Dayton is not cooling, but after replacing the'
+prompt 1: max |dlogit| batch 4.06e-01, threads 7.81e-01 | first differing token: batch 18, threads 18 (of 60)
+    alone:   ...', such as a fall or collision.<|im_end|>'
+    batched: ...', such as a fall or a collision.<|im_end|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>'
+prompt 2: max |dlogit| batch 3.75e-01, threads 0.00e+00 | first differing token: batch None, threads None (of 60)
+prompt 3: max |dlogit| batch 2.17e+00, threads 2.50e-01 | first differing token: batch 5, threads 12 (of 60)
+    alone:   ...'1. Check the electrical connections for stability.  \n2. Verify'
+    batched: ...'1. Check the electrical panel for power.  \n2. Verify'

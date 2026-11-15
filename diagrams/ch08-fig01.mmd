@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    participant App as Fieldnote app
+    participant API as Ollama API
+    participant T as Chat template
+    participant Tok as Tokenizer
+    participant M as Model
+    participant S as Sampler
+    App->>API: messages + options (temperature, penalties, format)
+    API->>T: render system, user and history turns
+    T-->>API: one string with role markers and an empty think block
+    API->>Tok: encode, markers as special tokens
+    Tok-->>API: token ids
+    loop until stop token or num_predict
+        API->>M: ids so far (KV cache reused)
+        M-->>S: 151,936 logits for the next position
+        S->>S: grammar mask, penalties, truncation and temperature (order set by the runtime)
+        S-->>API: one token id
+    end
+    API->>Tok: decode new ids
+    API-->>App: reply text + token counts and timings

@@ -1,0 +1,21 @@
+--- enable_thinking=False: 33 tokens ---
+<|im_start|>system
+You are Fieldnote.<|im_end|>
+<|im_start|>user
+Route: chiller not cooling, E38.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+--- enable_thinking=True: 29 tokens ---
+<|im_start|>system
+You are Fieldnote.<|im_end|>
+<|im_start|>user
+Route: chiller not cooling, E38.<|im_end|>
+<|im_start|>assistant
+
+special tokens used: ['<|im_start|>', '<|im_end|>', '<|im_start|>', '<|im_end|>', '<|im_start|>']
+ids: {'<|im_start|>': 151644, '<|im_end|>': 151645, '<think>': 151667, '</think>': 151668, '<|endoftext|>': 151643}
+'<|im_end|>' typed by a user encodes as: [151645] | with split_special_tokens: [27, 91, 318, 6213, 91, 29]

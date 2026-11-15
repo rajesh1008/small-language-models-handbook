@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<02:59,  1.72it/s]Loading weights:  44%|████▍     | 137/311 [00:00<00:00, 268.99it/s]Loading weights:  69%|██████▉   | 216/311 [00:00<00:00, 281.98it/s]Loading weights:  88%|████████▊ | 273/311 [00:01<00:00, 292.32it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 239.43it/s]
+
+=== float32 ===
+prompt 0: max |dlogit| batch 4.01e-05, threads 3.91e-05 | first differing token: batch None, threads None (of 60)
+prompt 1: max |dlogit| batch 3.53e-05, threads 3.39e-05 | first differing token: batch None, threads None (of 60)
+prompt 2: max |dlogit| batch 3.34e-05, threads 2.62e-05 | first differing token: batch None, threads None (of 60)
+prompt 3: max |dlogit| batch 3.05e-05, threads 3.62e-05 | first differing token: batch None, threads None (of 60)
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 277/311 [00:00<00:00, 2731.23it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2821.08it/s]
+
+=== bfloat16 ===
+prompt 0: max |dlogit| batch 3.75e-01, threads 0.00e+00 | first differing token: batch None, threads None (of 60)
+prompt 1: max |dlogit| batch 3.59e-01, threads 3.44e-01 | first differing token: batch None, threads 18 (of 60)
+prompt 2: max |dlogit| batch 4.06e-01, threads 5.00e-01 | first differing token: batch 6, threads 6 (of 60)
+prompt 3: max |dlogit| batch 3.20e-01, threads 0.00e+00 | first differing token: batch 7, threads None (of 60)

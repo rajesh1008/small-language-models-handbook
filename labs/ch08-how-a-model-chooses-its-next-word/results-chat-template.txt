@@ -1,0 +1,9 @@
+template                    valid JSON all 5 right field acc mean tokens
+Qwen3 template (ChatML)          20/20        8/20       80%          48
+    first reply: '{ "equipment": "boiler", "depot": "Columbus", "fault_code": "E24", "minutes": 1, "part": "filter bank" }'
+no template (plain text)          0/20        0/20        0%         200
+    first reply: 'The technician\'s message is: "Quick one from Columbus: boiler, overheats after an hour, E24. Changed out the filter bank (2.5 hours)." Answer in JSON '
+Llama 3 template                  4/20        0/20        9%         200
+    first reply: 'Assistant: {"equipment": "boiler", "depot": "Columbus", "fault_code": "E24", "minutes": 2, "part": "filter bank"} |end_of_text| Assistant: {"equipment'
+ChatML, thinking left on          1/20        1/20        5%         200
+    first reply: "<think> Okay, let's see. The user provided a technician's message about a problem with a boiler. The issue is that the boiler overheats after an hour,"

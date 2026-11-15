@@ -1,0 +1,7 @@
+model qwen3-0.6b-local; examples: ['Hi desk, Columbus job: the chiller will ', 'Hi desk, Leeds job: the split system wil', 'Hi desk, Columbus job: the cooling tower']
+prompt               complete field acc minutes  part prompt tok  sec
+zero-shot               16/40       80%   28/40 30/40        104   62
+zero-shot + rule        14/40       74%   29/40 34/40        163   67
+1 example               30/40       95%   35/40 39/40        183   55
+3 examples              35/40       97%   39/40 38/40        342   72
+3 examples + rule       36/40       98%   40/40 38/40        401   74

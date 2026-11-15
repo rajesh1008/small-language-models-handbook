@@ -1,0 +1,5 @@
+refrigeration   first token p=0.44 | top 3: 'ref' 0.44, 'controls' 0.35, 're' 0.19
+refrigeration   first token p=0.42 | top 3: 'ref' 0.42, 'controls' 0.35, 're' 0.18
+refrigeration   first token p=0.64 | top 3: 'ref' 0.64, 're' 0.20, 'controls' 0.15
+controls        first token p=0.47 | top 3: 'controls' 0.47, 'ref' 0.35, 're' 0.14
+controls        first token p=0.48 | top 3: 'controls' 0.48, 're' 0.26, 'ref' 0.25

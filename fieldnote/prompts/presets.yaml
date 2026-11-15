@@ -1,0 +1,35 @@
+# Fieldnote decoding presets (Chapter 8). One preset per task shape, never one per model.
+# Every request names a preset; the client sends every value explicitly.
+extract:            # one right answer: technician message -> JSON record
+  system: extract_prompt.SYSTEM
+  temperature: 0
+  repeat_penalty: 1.0
+  format: schema    # the record's JSON schema, enforced by the runtime
+  think: false
+  num_predict: 120
+route:              # closed label set; reply is mapped onto {refrigeration, electrical, lifts, controls}
+  temperature: 0
+  repeat_penalty: 1.0
+  think: false
+  num_predict: 8
+customer_summary:   # a few acceptable answers
+  temperature: 0.5
+  top_p: 0.9
+  repeat_penalty: 1.05
+  think: false
+  num_predict: 160
+synthetic_messages: # variety is the point (Chapter 11)
+  temperature: 1.0
+  min_p: 0.1
+  top_p: 1.0
+  top_k: 0
+  repeat_penalty: 1.0
+  think: false
+  num_predict: 80
+diagnose:           # reasoning on: follow the model card
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  min_p: 0
+  think: true
+  num_predict: 2048

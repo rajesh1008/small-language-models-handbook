@@ -1,0 +1,33 @@
+classDiagram
+    direction LR
+    class Modelfile {
+      FROM base
+      SYSTEM text
+      TEMPLATE text
+      LICENSE text
+    }
+    class Base {
+      Ollama model name
+      or GGUF file path
+    }
+    class Parameter {
+      name
+      value
+    }
+    class Message {
+      role
+      content
+    }
+    class Adapter {
+      LoRA weights path
+    }
+    class Manifest {
+      config layer
+      weights blob shared
+      params, system, messages layers
+    }
+    Modelfile --> "1" Base : FROM
+    Modelfile *-- "0..*" Parameter : PARAMETER
+    Modelfile *-- "0..*" Message : MESSAGE
+    Modelfile *-- "0..*" Adapter : ADAPTER
+    Modelfile ..> Manifest : ollama create
