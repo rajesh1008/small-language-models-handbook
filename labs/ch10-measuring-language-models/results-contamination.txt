@@ -1,0 +1,10 @@
+example bank                                complete  fields
+clean bank (200 messages)                     36/40     98%
+leaked bank (200 + the 40 test messages)      40/40    100%
+
+decontamination scan of the leaked bank against the test set:
+   5-gram overlap: 205 bank items flagged (40 are test items, 165 are not)
+   8-gram overlap:  57 bank items flagged (40 are test items, 17 are not)
+  13-gram overlap:  41 bank items flagged (40 are test items, 1 are not)
+  exact-text match: 40 flagged
+leaked bank after removing exact matches      35/40     98%

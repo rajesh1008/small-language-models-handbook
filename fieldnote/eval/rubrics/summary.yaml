@@ -1,0 +1,24 @@
+task: summary
+version: 1
+criteria:
+  - id: facts_part
+    question: "Does the summary name the same replaced part as the job record?"
+    compare_with: record.part
+    check: code            # decided by extraction + comparison, not by a judge
+  - id: facts_time
+    question: "Does the summary state the same time on site as the job record, in minutes or hours?"
+    compare_with: record.minutes
+    check: code
+  - id: no_invention
+    question: "Does every statement in the summary follow from the technician's message?"
+    pass: "The technician replaced the encoder on the escalator at Bradford; the job took 80 minutes."
+    fail: "The technician replaced the encoder, which should prevent further breakdowns for several years."
+    check: judge
+  - id: customer_language
+    question: "Could a customer with no technical training understand every sentence?"
+    pass: "The lift's door sensor was faulty and has been replaced."
+    fail: "E45 on trac lift, swapped encoder 1h20 on site."
+    check: judge
+  - id: length
+    question: "Is the summary between 15 and 60 words?"
+    check: code

@@ -1,0 +1,4 @@
+
+== judge qwen3-1.7b
+pairwise: right when correct is A 27/30, when correct is B 21/30; chose 'A' 36/60; same pick in both orders 20/30 (of which right 19)
+pointwise rubric: accuracy 78% on 60 summaries; said yes 37/60 (truth 30); Cohen's kappa vs truth 0.57

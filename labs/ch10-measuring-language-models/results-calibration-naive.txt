@@ -1,0 +1,9 @@
+judge qwen3-0.6b-local (naive token reading): mean P(yes) 0.46 (truth: 0.50); Brier 0.508 (always 0.5 scores 0.250)
+P(yes) bin   items  mean P(yes)  actually correct
+[0.0, 0.2)      21         0.00              0.81
+[0.2, 0.4)       5         0.30              0.40
+[0.4, 0.6)       4         0.51              0.25
+[0.6, 0.8)      17         0.70              0.06
+[0.8, 1.0)      13         0.91              0.69
+expected calibration error (5 bins): 0.537
+accuracy at the best threshold in hindsight (0.83): 60%; ranking AUROC 0.38

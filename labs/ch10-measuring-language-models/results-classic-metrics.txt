@@ -1,0 +1,38 @@
+[ 1] The technician's message for the customer is: "E38 on the rooftop unit (Dayton), doors reopened repeatedly. Co
+[ 2] The technician's message for the customer is: "E24 on the boiler (Columbus) was replaced with a new part, and 
+[ 3] The technician's message for the customer is: "E52 on the hydraulic lift (Leeds), short cycles. Pump seal was 
+[ 4] Hi desk, Leeds job: the rooftop unit stops between floors, showing E17. Contactor swapped. 90 minutes on site.
+[ 5] The technician replaced the pressure switch at Leeds cooling tower and took 88 minutes to address the grinding
+[ 6] The technician has completed the work at Leeds, replacing the faulty pump seal and took 57 minutes.
+[ 7] The technician replaced the control board at the Dayton depot and took 41 minutes to complete the work.
+[ 8] The technician replaced the filter bank at Columbus and took 180 minutes to fix the heat pump, which is curren
+[ 9] The technician replaced the thermostat at Leeds and took 189 minutes to complete the escalator short cycle.
+[10] The technician's message for the customer is: "E17 on the escalator (Dayton) was replaced with a new brake coi
+[11] The technician's message for the customer is: "E52 on the escalator (Bradford) overheats after an hour. The fi
+[12] The technician has finished at Leeds, replaced the chiller, and the time taken is 74 minutes.
+[13] The technician has completed the work at Bradford, replacing the faulty condenser fan and has taken 80 minutes
+[14] The technician's message for the customer is: "E52 on the split system (Dayton) shows low suction pressure. Th
+[15] The technician replaced the relief valve at Columbus depot and took 65 minutes to complete the work.
+[16] The technician has completed the work at Bradford, replaced the air handler, and installed a new expansion val
+[17] The technician has completed the work at the Dayton depot, replacing the cooling tower pressure switch and has
+[18] The technician has finished the work at the Dayton depot, replaced the encoder, and the time taken is 120 minu
+[19] The technician replaced the thermostat at the Dayton site and took 120 minutes to address the cooling tower oi
+[20] The technician's message for the customer is: "E45 on the escalator (Dayton) will not reset. Encoder was the c
+[21] The technician's message for the customer is: "129 mins at the Dayton site. The rooftop unit will not reset an
+[22] The technician's message for the customer is: "60 minutes at the Leeds site. The cooling tower stops between f
+[23] The technician's message for the customer is: "E10 on the boiler (Leeds) was replaced, fixed in 154 minutes."
+[24] The technician has completed the work at Bradford, with the equipment, part replaced, and time taken as specif
+[25] The technician's message for the customer is: "E17 on the split system (Columbus), doors reopened repeatedly. 
+[26] The technician replaced the contactor at the Columbus depot and took 61 minutes to address the low suction pre
+[27] The technician's message for the customer is: "100 minutes at the Leeds site. The chiller runs but does not co
+[28] The technician has completed the work at Bradford, replaced the faulty compressor, and has identified a split 
+[29] Hi desk, Bradford job: the cooling tower trips on start, showing E24. Encoder swapped. 3 hours on site.
+[30] The technician identified the expansion valve as the cause of the grinding noise on the heat pump (Bradford), 
+
+summaries                  ROUGE-L   BLEU  facts right
+model-written                0.376  0.078        22/30
+reference, one fact wrong    0.917  0.812         0/30
+
+model summaries with all facts right: 22, mean ROUGE-L 0.408
+model summaries with a fact wrong or missing: 8, mean ROUGE-L 0.290
+pairs where a wrong-fact reference outscores a fully correct model summary on ROUGE-L: 22/22

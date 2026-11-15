@@ -1,0 +1,42 @@
+
+== judge qwen3-0.6b-local
+pairwise: right when correct is A 30/30, when correct is B 7/30; chose 'A' 53/60; same pick in both orders 7/30 (of which right 7)
+pointwise rubric: accuracy 60% on 60 summaries; said yes 50/60 (truth 30); Cohen's kappa vs truth 0.20
+Traceback (most recent call last):
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/judge_lab.py", line 43, in <module>
+    v1 = pick(judge, msg, good, bad)          # correct answer: A
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/judge_lab.py", line 28, in pick
+    out = ollama(judge, [{"role": "system", "content": PAIR_SYS},
+                         {"role": "user", "content": f"Message: {msg}\n\nSummary A: {first}\n\nSummary B: {second}"}],
+                 fmt=AB, num_predict=20)
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/common.py", line 21, in ollama
+    return json.loads(urllib.request.urlopen(req, timeout=300).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out

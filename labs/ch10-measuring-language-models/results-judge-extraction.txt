@@ -1,0 +1,2 @@
+extract-and-compare: accuracy 78% on 60 summaries; wrong summaries passed 0/30; correct summaries failed 13/30; Cohen's kappa vs truth 0.57
+(a correct summary fails when the message's own extraction is wrong: the check is only as good as its extractor)

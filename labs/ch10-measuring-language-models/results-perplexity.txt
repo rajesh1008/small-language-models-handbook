@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 8868.21it/s]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:01<08:42,  1.69s/it]Loading weights:  59%|█████▊    | 182/311 [00:01<00:00, 140.57it/s]Loading weights:  89%|████████▉ | 278/311 [00:02<00:00, 160.34it/s]Loading weights: 100%|██████████| 311/311 [00:02<00:00, 125.88it/s]
+model             text                tokens bytes/tok  ppl/token bits/byte
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (7874 > 1024). Running this sequence through the model will result in indexing errors
+gpt2              Fieldnote notes       7874      4.22      20.76     1.036
+Qwen3-0.6B        Fieldnote notes       9003      3.69      12.97     1.001
+Sparrow (2.8M)    Fieldnote notes       8550      3.89       2.23     0.298
+gpt2              English questions     3694      4.17      19.32     1.024
+Qwen3-0.6B        English questions     3816      4.04       8.21     0.752
+Sparrow (2.8M)    English questions    10369      1.49    4212.66     8.103
+
+windowing (Qwen3-0.6B, English questions):
+  context   32, no overlap  ppl   24.90  bits/byte 1.113
+  context  128, no overlap  ppl   11.34  bits/byte 0.861
+  context  128, stride 32   ppl    7.99  bits/byte 0.742
+  context  512, no overlap  ppl    8.31  bits/byte 0.755
+  context  512, stride 128  ppl    7.53  bits/byte 0.721

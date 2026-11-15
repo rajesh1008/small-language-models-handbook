@@ -1,0 +1,1 @@
+FROM /home/box/tools/gguf/gemma-3-270m-it-Q8_0.gguf

@@ -1,0 +1,85 @@
+# Fieldnote's model registry (Chapter 12). One entry per model the app may use.
+# Code reads models by role, never by name, so switching a model is a change to this file plus a
+# passing bake-off and template test, not a code change.
+roles:
+  extract: qwen3-0.6b-local          # chosen in Chapter 12's bake-off; see bakeoff results
+  route: qwen3-0.6b-local
+  summary: qwen3-1.7b
+  judge: qwen3-1.7b
+
+models:
+  qwen3-0.6b-local:
+    family: Qwen3
+    digest: 0c85f17479cf            # Ollama digest at the Chapter 12 bake-off
+    gguf: qwen3-0.6b-q8_0.gguf
+    hf_id: Qwen/Qwen3-0.6B
+    licence: apache-2.0
+    params_b: 0.6
+    quant: Q8_0
+    think_control: {think: false}
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  qwen3-1.7b:
+    family: Qwen3
+    digest: 7dd94ab7e6d1            # Ollama digest at the Chapter 12 bake-off
+    gguf: Qwen3-1.7B-Q4_K_M.gguf
+    hf_id: Qwen/Qwen3-1.7B
+    licence: apache-2.0
+    params_b: 1.7
+    quant: Q4_K_M
+    think_control: {think: false}
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  qwen3.5-0.8b:
+    family: Qwen3.5
+    digest: 61f7c95542f6            # Ollama digest at the Chapter 12 bake-off
+    gguf: Qwen3.5-0.8B-Q8_0.gguf
+    hf_id: Qwen/Qwen3.5-0.8B
+    licence: apache-2.0
+    params_b: 0.8
+    quant: Q8_0
+    think_control: {think: false}
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  qwen2.5-0.5b:
+    family: Qwen2.5
+    digest: 101690c10d02            # Ollama digest at the Chapter 12 bake-off
+    gguf: qwen2.5-0.5b-instruct-q8_0.gguf
+    hf_id: Qwen/Qwen2.5-0.5B-Instruct
+    licence: apache-2.0
+    params_b: 0.5
+    quant: Q8_0
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  llama3.2-1b:
+    family: Llama 3.2
+    digest: dde906e5f4fe            # Ollama digest at the Chapter 12 bake-off
+    gguf: Llama-3.2-1B-Instruct-Q4_K_M.gguf
+    hf_id: meta-llama/Llama-3.2-1B-Instruct
+    licence: llama3.2              # community licence + acceptable use policy; gated on Hugging Face
+    params_b: 1.2
+    quant: Q4_K_M
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  lfm2.5-1.2b:
+    family: LFM2.5
+    digest: 558536101213            # Ollama digest at the Chapter 12 bake-off
+    gguf: LFM2.5-1.2B-Instruct-Q4_K_M.gguf
+    hf_id: LiquidAI/LFM2.5-1.2B-Instruct
+    licence: lfm-open-license       # "other" on Hugging Face: read the terms before commercial use
+    params_b: 1.2
+    quant: Q4_K_M
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  smollm2-360m:
+    family: SmolLM2
+    digest: 0a54aa9021a2            # Ollama digest at the Chapter 12 bake-off
+    gguf: SmolLM2-360M-Instruct-Q8_0.gguf
+    hf_id: HuggingFaceTB/SmolLM2-360M-Instruct
+    licence: apache-2.0
+    params_b: 0.36
+    quant: Q8_0
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}
+  gemma3-270m:
+    family: Gemma 3
+    digest: fc51e866047d            # Ollama digest at the Chapter 12 bake-off
+    gguf: gemma-3-270m-it-Q8_0.gguf
+    hf_id: google/gemma-3-270m-it
+    licence: gemma                 # Gemma Terms of Use; gated on Hugging Face
+    params_b: 0.27
+    quant: Q8_0
+    options: {temperature: 0, num_ctx: 2048, repeat_penalty: 1.0}

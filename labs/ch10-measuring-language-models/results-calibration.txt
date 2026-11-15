@@ -1,0 +1,18 @@
+judge qwen3-0.6b-local: mean P(yes) 0.41 (truth: 0.50); Brier 0.616 (always 0.5 scores 0.250)
+P(yes) bin   items  mean P(yes)  actually correct
+[0.0, 0.2)      24         0.00              0.92
+[0.2, 0.4)       5         0.33              0.40
+[0.4, 0.6)       4         0.51              0.25
+[0.6, 0.8)      17         0.71              0.06
+[0.8, 1.0)      10         0.89              0.40
+expected calibration error (5 bins): 0.654
+accuracy at the best threshold in hindsight (0.83): 50%; ranking AUROC 0.18
+judge qwen3-1.7b: mean P(yes) 0.50 (truth: 0.50); Brier 0.568 (always 0.5 scores 0.250)
+P(yes) bin   items  mean P(yes)  actually correct
+[0.0, 0.2)      23         0.02              0.57
+[0.2, 0.4)       5         0.30              0.80
+[0.4, 0.6)       5         0.51              0.80
+[0.6, 0.8)       5         0.69              1.00
+[0.8, 1.0)      22         0.99              0.18
+expected calibration error (5 bins): 0.598
+accuracy at the best threshold in hindsight (0.01): 52%; ranking AUROC 0.36

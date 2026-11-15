@@ -1,0 +1,1 @@
+FROM /home/box/tools/gguf/SmolLM2-360M-Instruct-Q8_0.gguf

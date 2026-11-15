@@ -1,0 +1,49 @@
+example bank                                complete  fields
+clean bank (200 messages)                     35/40     98%
+leaked bank (200 + the 40 test messages)      40/40    100%
+
+decontamination scan of the leaked bank against the test set:
+   5-gram overlap: 205 bank items flagged (40 are test items, 165 are not)
+   8-gram overlap:  57 bank items flagged (40 are test items, 17 are not)
+  13-gram overlap:  41 bank items flagged (40 are test items, 1 are not)
+  exact-text match: 40 flagged
+Traceback (most recent call last):
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/lab_contaminated_benchmark.py", line 76, in <module>
+    evaluate([b for b in LEAKED if b["text"] not in test_texts], "leaked bank after removing exact matches")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/lab_contaminated_benchmark.py", line 47, in evaluate
+    s = score(parse_record(extract(m["text"], bank)), m["truth"])
+                           ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/lab_contaminated_benchmark.py", line 41, in extract
+    return ollama("qwen3-0.6b-local", msgs, fmt=SCHEMA, num_predict=120)
+  File "/workspace/newbook/repo/small-language-models-handbook/labs/ch10-measuring-language-models/common.py", line 21, in ollama
+    return json.loads(urllib.request.urlopen(req, timeout=300).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
