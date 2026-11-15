@@ -60,3 +60,18 @@ def test_moe_shapes_and_active_params():
     assert y.shape == (2, 5, 16)
     assert moe.last_load.sum().item() == 2 * 5 * 2
     assert moe.active_params() < sum(p.numel() for p in moe.parameters())
+
+
+def test_rope_scores_depend_only_on_offset():
+    from sparrow.model.attention import apply_rope, rope_tables
+    torch.manual_seed(1)
+    cos, sin = rope_tables(8, 64)
+    q, k = torch.randn(1, 1, 1, 8), torch.randn(1, 1, 1, 8)
+
+    def score(m, n):
+        qm = apply_rope(q.expand(1, 1, m + 1, 8), cos, sin)[..., m, :]
+        kn = apply_rope(k.expand(1, 1, n + 1, 8), cos, sin)[..., n, :]
+        return (qm * kn).sum().item()
+
+    assert abs(score(5, 2) - score(40, 37)) < 1e-4
+    assert abs(score(5, 2) - score(5, 4)) > 1e-3

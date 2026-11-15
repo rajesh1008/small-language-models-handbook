@@ -1,0 +1,9 @@
+flowchart LR
+    X["x<br/>(B, T, d)"] --> Q["q = x·W_Q<br/>(B, T, d_h)"]
+    X --> K["k = x·W_K<br/>(B, T, d_h)"]
+    X --> V["v = x·W_V<br/>(B, T, d_h)"]
+    Q --> S["scores = q·kᵀ<br/>(B, T, T)"]
+    K --> S
+    S --> M["÷ √d_h, causal mask,<br/>softmax → weights (B, T, T)"]
+    M --> O["out = weights·v<br/>(B, T, d_h)"]
+    V --> O

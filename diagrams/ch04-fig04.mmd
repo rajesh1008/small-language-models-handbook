@@ -1,0 +1,13 @@
+flowchart TB
+    subgraph NoCache["Without a cache"]
+        A1["step t: run model on tokens 1..t"] --> A2["recompute K, V for all t tokens"]
+        A2 --> A3["attend, emit token t+1"]
+        A3 -->|"t := t+1"| A1
+    end
+    subgraph Cache["With a KV cache"]
+        B0["prefill: run prompt once, store K, V"] --> B1["decode: compute q, k, v for the new token only"]
+        B1 --> B2["append k, v to the cache"]
+        B2 --> B3["attend with q over the cached K, V"]
+        B3 --> B4["emit next token"]
+        B4 --> B1
+    end

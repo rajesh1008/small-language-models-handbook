@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant Q as query("trips")
+    participant K0 as key("the")
+    participant K1 as key("chiller")
+    participant K2 as key("trips")
+    participant K3 as key("again")
+    participant S as softmax
+    participant V as values
+    Q->>K0: dot product = 1
+    Q->>K1: dot product = 2
+    Q->>K2: dot product = 2
+    Q--xK3: masked (future), score = -inf
+    Q->>S: scores ÷ √2 = [0.71, 1.41, 1.41, -inf]
+    S-->>Q: weights [0.198, 0.401, 0.401, 0]
+    Q->>V: 0.198·v(the) + 0.401·v(chiller) + 0.401·v(trips)
+    V-->>Q: output [0.599, 0.802]

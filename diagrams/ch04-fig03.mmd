@@ -1,0 +1,27 @@
+classDiagram
+    class SparrowConfig {
+        +d_model: int
+        +n_heads: int
+        +n_kv_heads: int
+        +context_length: int
+        +rope: bool
+        +scale_attention: bool
+        +head_dim: int
+    }
+    class CausalSelfAttention {
+        +n_heads: int
+        +n_kv: int
+        +q_proj: Linear(d, n_heads·hd)
+        +k_proj: Linear(d, n_kv·hd)
+        +v_proj: Linear(d, n_kv·hd)
+        +o_proj: Linear(n_heads·hd, d)
+        +cos, sin: buffers
+        +forward(x) Tensor
+    }
+    class attention_fns {
+        +rope_tables(head_dim, length)
+        +apply_rope(x, cos, sin)
+        +attention_weights(q, k, scale, causal)
+    }
+    CausalSelfAttention --> SparrowConfig : reads
+    CausalSelfAttention ..> attention_fns : uses
