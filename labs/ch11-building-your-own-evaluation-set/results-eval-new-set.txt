@@ -1,0 +1,4 @@
+(template results reused from items-3_examples_plus_rule.jsonl)
+qwen3-0.6b-local on template messages (100): complete 0.86 [0.79, 0.92]; equipment 95%, depot 100%, fault_code 100%, minutes 92%, part 98%
+qwen3-0.6b-local on extract-v1 test split (62): complete 0.42 [0.29, 0.55]; equipment 82%, depot 95%, fault_code 100%, minutes 53%, part 95%
+  slices: chatty 0.42 (n=12); dur:h+m 0.15 (n=27); dur:hours 0.46 (n=13); dur:minutes 0.73 (n=22); formal 0.50 (n=10); frustrated 0.50 (n=12); lift 0.32 (n=19); terse 0.17 (n=6); typos 0.50 (n=12); voice 0.30 (n=10)

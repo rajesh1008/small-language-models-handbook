@@ -1,0 +1,11 @@
+flowchart LR
+    I[("Item files<br/>id, input, truth, tags<br/>versioned + hashed")] --> RUN["Runner<br/>harness.run()"]
+    SUT["System under test<br/>prompt + client + decoding"] <--> RUN
+    RUN --> SC{"Scorer"}
+    SC --> S1["Exact match /<br/>field checks"]
+    SC --> S2["Classic metrics<br/>F1, BLEU, ROUGE"]
+    SC --> S3["Judge scorer<br/>+ calibration set"]
+    RUN --> RES[("Results JSONL<br/>id, output, score,<br/>details, seconds")]
+    RES --> AN["Analysis<br/>bootstrap, Wilson,<br/>paired diff, slices"]
+    AN --> SB["Scoreboard row"]
+    M[("Run manifest<br/>item hash, model,<br/>prompt, settings")] -.-> RES

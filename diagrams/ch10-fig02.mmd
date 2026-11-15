@@ -1,0 +1,27 @@
+sequenceDiagram
+    autonumber
+    participant H as Eval harness
+    participant J as Judge model
+    participant C as Calibration set (human labels)
+    participant R as Human reviewer
+    H->>C: load 60 labelled items
+    loop each calibration item, both orders
+        H->>J: source + rubric + candidate(s), JSON schema
+        J-->>H: verdict
+    end
+    H->>H: Cohen's kappa vs humans, position consistency
+    alt kappa below threshold
+        H-->>H: stop: judge not fit for this criterion
+    else judge fit
+        loop each item under test
+            H->>J: source + rubric + answer (A,B)
+            J-->>H: verdict 1
+            H->>J: same, order swapped (B,A)
+            J-->>H: verdict 2
+            alt verdicts disagree
+                H->>R: queue for review (or score as tie)
+            end
+        end
+        H->>H: aggregate + bootstrap interval
+        H-->>H: record judge, prompt version, calibration kappa
+    end

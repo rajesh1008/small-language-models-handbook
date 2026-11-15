@@ -15,6 +15,8 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 SCHEMA_VERSION = 1
+# A string that exists nowhere else. If a model ever completes it, an evaluation file was in its training data.
+CANARY = "fieldnote-eval-canary-7f3a91c2"
 
 
 @dataclass
@@ -62,7 +64,7 @@ def write(items: list[EvalItem], path: Path, name: str, version: str, notes: str
         "splits": dict(Counter(it.split for it in items)),
         "sources": dict(Counter(it.source for it in items)),
         "review": dict(Counter(it.review for it in items)),
-        "tags": dict(sorted(tags.items())), "notes": notes,
+        "tags": dict(sorted(tags.items())), "notes": notes, "canary": CANARY,
     }
     path.with_suffix(".manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     return manifest

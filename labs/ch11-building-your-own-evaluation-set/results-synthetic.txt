@@ -1,0 +1,14 @@
+generated 20
+generated 40
+generated 60
+generated 80
+generated 100
+generated 120
+generated 140
+generated 160
+generator qwen3-1.7b: 160 messages, 132 pass all checks, 28 rejected; near-duplicates removed 5; kept 127
+rejection reasons (a message can have several): {'equipment missing': 11, 'duration wrong or unreadable': 11, 'depot missing': 3, 'part missing or altered': 2, 'form-like labels': 1}
+rejected by style: {'terse': '14/27', 'chatty': '3/27', 'voice': '3/27', 'typos': '2/27', 'formal': '5/26', 'frustrated': '1/26'}
+distinct-2: template messages 0.34, kept synthetic messages 0.27
+mean length in words: template 17.7, synthetic 42.3
+manifest: {"items": 127, "splits": {"dev": 65, "test": 62}, "sha256": "772c1b7c4d5d80ac8f021f2441884344e0b90dca75b205392df099c670d20b87"}

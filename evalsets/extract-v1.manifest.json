@@ -1,0 +1,32 @@
+{
+  "name": "fieldnote-extract",
+  "version": "1.0",
+  "schema_version": 1,
+  "created": "2026-11-16",
+  "items": 127,
+  "sha256": "772c1b7c4d5d80ac8f021f2441884344e0b90dca75b205392df099c670d20b87",
+  "splits": {
+    "dev": 65,
+    "test": 62
+  },
+  "sources": {
+    "synthetic": 127
+  },
+  "review": {
+    "unreviewed": 127
+  },
+  "tags": {
+    "chatty": 24,
+    "dur:h+m": 48,
+    "dur:hours": 22,
+    "dur:minutes": 57,
+    "formal": 19,
+    "frustrated": 25,
+    "lift": 36,
+    "terse": 13,
+    "typos": 25,
+    "voice": 21
+  },
+  "notes": "synthetic messages from sampled records, rule-verified, near-duplicates removed; unreviewed",
+  "canary": "fieldnote-eval-canary-7f3a91c2"
+}

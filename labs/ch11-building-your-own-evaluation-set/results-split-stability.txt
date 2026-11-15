@@ -1,0 +1,6 @@
+split method                           moved     dev -> test
+shuffle with seed, cut in half        80/160              41
+hash-ordered within stratum           14/160              11
+hash threshold per item                0/160               0
+hash threshold: test share 135/320 (rank split: exactly 160)
+stratified: lift items in test 42/84
