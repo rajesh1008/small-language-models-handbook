@@ -1,0 +1,7 @@
+flowchart LR
+    A["ids<br/>shape (B, T)<br/>integers"] --> B["embedding lookup<br/>E: (V, d)"]
+    B --> C["token vectors<br/>shape (B, T, d)"]
+    C --> D["+ position information<br/>(Chapter 4)"]
+    D --> E["transformer blocks<br/>shape (B, T, d)"]
+    E --> F["output head<br/>(d, V), often tied to E"]
+    F --> G["logits<br/>shape (B, T, V)"]

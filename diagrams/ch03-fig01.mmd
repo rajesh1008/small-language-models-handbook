@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant U as Application
+    participant T as Tokenizer
+    participant E as Embedding table
+    participant M as Model layers
+    participant H as Output head
+    U->>T: "E31 on the CX-40"
+    T->>T: UTF-8 bytes, then merges
+    T-->>U: ids [69, 51, 49, 289, 302, ...]
+    U->>E: ids
+    E-->>M: one vector per id (d_model wide)
+    M->>H: contextual vectors
+    H-->>U: scores over the whole vocabulary
+    U->>U: choose next id (Chapter 8)
+    U->>T: decode(chosen ids)
+    T-->>U: text

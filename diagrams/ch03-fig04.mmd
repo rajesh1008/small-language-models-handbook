@@ -1,0 +1,24 @@
+classDiagram
+    class BPETokenizer {
+        +merges: dict~pair, int~
+        +vocab: dict~int, bytes~
+        +train(text, vocab_size)
+        +encode(text) list~int~
+        +decode(ids) str
+        +save(path)
+        +load(path)$ BPETokenizer
+    }
+    class Corpus {
+        +build_corpus(n_notes, seed) str
+    }
+    class DataUtils {
+        +train_val_split(ids, val_fraction) (Tensor, Tensor)
+        +get_batch(data, B, T, generator) (x, y)
+    }
+    class Bigram {
+        +table: Embedding(V, V)
+        +forward(x, y) (logits, loss)
+    }
+    Corpus ..> BPETokenizer : text to train on
+    BPETokenizer ..> DataUtils : token ids
+    DataUtils ..> Bigram : batches (B, T)

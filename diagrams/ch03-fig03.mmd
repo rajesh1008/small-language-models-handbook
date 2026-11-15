@@ -1,0 +1,12 @@
+flowchart LR
+    subgraph W["one window of T+1 = 6 real Sparrow tokens"]
+        t0["8"] --- t1["␣(Columbus).␣The␣"] --- t2["es"] --- t3["cal"] --- t4["at"] --- t5["or"]
+    end
+    subgraph X["inputs x (T = 5)"]
+        x0["8"] --- x1["␣(Columbus).␣The␣"] --- x2["es"] --- x3["cal"] --- x4["at"]
+    end
+    subgraph Y["targets y, shifted by one"]
+        y0["␣(Columbus).␣The␣"] --- y1["es"] --- y2["cal"] --- y3["at"] --- y4["or"]
+    end
+    W --> X
+    W --> Y

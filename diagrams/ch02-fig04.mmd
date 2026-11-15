@@ -1,0 +1,27 @@
+flowchart LR
+    subgraph Dev["Developer laptop"]
+        IDE[VS Code / Jupyter]
+        FN[fieldnote package]
+        SP[sparrow package]
+        LAB[labs/chNN scripts]
+        VENV[(.venv: Python 3.12,<br/>torch, numpy, pytest)]
+    end
+    subgraph Svc["Local services"]
+        OL[Ollama service<br/>:11434 /api/chat, /api/tags]
+        LS[llama-server<br/>OpenAI-compatible :8080]
+    end
+    subgraph Data["Local data"]
+        GG[(GGUF models)]
+        HF[(HF cache)]
+        SB[(scoreboard.csv)]
+    end
+    IDE --> LAB
+    LAB --> FN
+    LAB --> SP
+    FN -- "HTTP JSON" --> OL
+    FN -. "same client, other base URL" .-> LS
+    OL --> GG
+    LS --> GG
+    SP --> VENV
+    SP -.-> HF
+    FN --> SB
