@@ -1,0 +1,7 @@
+policy                    success  p50 s  p95 s  max s  requests sent
+no timeout, no retry        24/40   0.05  30.17  30.21             40
+timeout 5 s, no retry       18/40   0.05   5.01   5.01             40
+timeout 5 s, 1 retry        33/40   0.18   5.32   5.34             61
+timeout 5 s, 3 retries      39/40   0.15   6.08   7.01             68
+# proxy: 30% HTTP 503, 10% stall 30 s, seed 7; llama-server qwen2.5-0.5b behind it; 40 requests per policy
+# (BrokenPipeError tracebacks from the proxy, when a client gave up on a stalled request, removed)

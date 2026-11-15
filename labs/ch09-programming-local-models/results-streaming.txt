@@ -1,0 +1,2 @@
+non-streaming  first visible text: median  1.22 s | complete: median  1.22 s | output tokens 42
+streaming      first visible text: median  0.03 s | complete: median  1.08 s | output tokens 42 | chunks 41

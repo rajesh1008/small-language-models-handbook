@@ -1,0 +1,4 @@
+raw HTTP /api/chat           2859 ms  'refrigeration'
+ollama library                363 ms  'refrigeration'
+OpenAI SDK -> /v1            2428 ms  'refrigeration'
+LiteLLM ollama_chat/         2226 ms  'refrigeration'

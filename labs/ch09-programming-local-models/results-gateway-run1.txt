@@ -1,0 +1,39 @@
+
+== healthy primary (direct)
+  req  1    0.36 s  repaired       llama-server:ok
+  req  2    0.14 s  refrigeration  llama-server:ok
+  req  3    0.14 s  redundant      llama-server:ok
+  req  4    0.11 s  refrigeration  llama-server:ok
+  req  5    0.11 s  refrigeration  llama-server:ok
+  req  6    0.16 s  redundant      llama-server:ok
+  req  7    0.14 s  redundant      llama-server:ok
+  req  8    0.13 s  redundant      llama-server:ok
+  req  9    0.08 s  repair         llama-server:ok
+  req 10    0.12 s  refrigeration  llama-server:ok
+  answered by {'llama-server qwen2.5-0.5b': 10}; valid labels 4/10; median 0.13 s, max 0.36 s
+
+== scenario 1: primary port dead
+  req  1    2.22 s  refrigeration  llama-server:URLError -> llama-server:URLError -> ollama:ok
+  req  2    0.33 s  controls       llama-server:URLError -> llama-server:URLError -> ollama:ok
+  req  3    0.50 s  refrigeration  llama-server:URLError -> llama-server:URLError -> ollama:ok
+  req  4    0.10 s  controls       llama-server:skipped: circuit open -> ollama:ok
+  req  5    0.13 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  6    0.13 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  7    0.09 s  controls       llama-server:skipped: circuit open -> ollama:ok
+  req  8    0.08 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  9    0.12 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req 10    0.08 s  controls       llama-server:skipped: circuit open -> ollama:ok
+  answered by {'ollama qwen3-0.6b': 10}; valid labels 10/10; median 0.12 s, max 2.22 s
+
+== scenario 2b: primary stalls, 3 s timeout, breaker trips after 3 failures
+  req  1    6.44 s  refrigeration  llama-server:TimeoutError -> llama-server:TimeoutError -> ollama:ok
+  req  2    6.35 s  controls       llama-server:TimeoutError -> llama-server:TimeoutError -> ollama:ok
+  req  3   29.63 s  refrigeration  llama-server:TimeoutError -> llama-server:TimeoutError -> ollama:ok
+  req  4   17.12 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  5    0.16 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  6    0.07 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  7    0.06 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  8    0.09 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req  9    0.06 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  req 10    0.08 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok
+  answered by {'ollama qwen3-0.6b': 10}; valid labels 10/10; median 0.12 s, max 29.63 s

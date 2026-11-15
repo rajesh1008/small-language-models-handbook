@@ -1,0 +1,1 @@
+complete records 36/40; latency p50 1.88 s, p95 5.89 s, max 9.39 s; attempts 40

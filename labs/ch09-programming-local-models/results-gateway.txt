@@ -1,0 +1,44 @@
+
+== healthy primary (direct)
+  req  1    0.33 s  repaired       llama-server:ok (0.3 s)
+  req  2    0.23 s  refrigeration  llama-server:ok (0.2 s)
+  req  3    0.15 s  redundant      llama-server:ok (0.1 s)
+  req  4    0.13 s  refrigeration  llama-server:ok (0.1 s)
+  req  5    0.13 s  refrigeration  llama-server:ok (0.1 s)
+  req  6    0.12 s  redundant      llama-server:ok (0.1 s)
+  req  7    0.11 s  redundant      llama-server:ok (0.1 s)
+  req  8    0.14 s  redundant      llama-server:ok (0.1 s)
+  req  9    0.09 s  repair         llama-server:ok (0.1 s)
+  req 10    0.13 s  refrigeration  llama-server:ok (0.1 s)
+  answered by {'llama-server qwen2.5-0.5b': 10}; valid labels 4/10; median 0.13 s, max 0.33 s
+
+== scenario 1: primary port dead
+  req  1   16.73 s  refrigeration  llama-server:URLError -> llama-server:URLError -> ollama:ok (16.4 s)
+  req  2    0.77 s  controls       llama-server:URLError -> llama-server:URLError -> ollama:ok (0.4 s)
+  req  3    2.07 s  refrigeration  llama-server:URLError -> llama-server:URLError -> ollama:ok (1.9 s)
+  req  4    1.51 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (1.5 s)
+  req  5    2.42 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (2.4 s)
+  req  6    3.29 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (3.3 s)
+  req  7    1.64 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (1.6 s)
+  req  8    7.01 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (7.0 s)
+  req  9    0.17 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (0.2 s)
+  req 10    0.95 s  controls       llama-server:skipped: circuit open -> ollama:ok (0.9 s)
+  answered by {'ollama qwen3-0.6b': 10}; valid labels 10/10; median 1.86 s, max 16.73 s
+
+== scenario 2b: primary stalls, 3 s timeout, breaker trips after 3 failures
+  req  1    7.71 s  refrigeration  llama-server:TimeoutError (3.0 s) -> llama-server:TimeoutError (3.0 s) -> ollama:ok (1.5 s)
+  req  2    6.88 s  controls       llama-server:TimeoutError (3.0 s) -> llama-server:TimeoutError (3.0 s) -> ollama:ok (0.7 s)
+  req  3    7.12 s  refrigeration  llama-server:TimeoutError (3.0 s) -> llama-server:TimeoutError (3.0 s) -> ollama:ok (0.9 s)
+  req  4    0.12 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (0.1 s)
+  req  5    0.18 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (0.2 s)
+  req  6    1.11 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (1.1 s)
+  req  7    0.13 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (0.1 s)
+  req  8    0.76 s  controls       llama-server:skipped: circuit open -> ollama:ok (0.8 s)
+  req  9    0.93 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (0.9 s)
+  req 10    0.16 s  refrigeration  llama-server:skipped: circuit open -> ollama:ok (0.2 s)
+  answered by {'ollama qwen3-0.6b': 10}; valid labels 10/10; median 0.85 s, max 7.71 s
+
+# scored afterwards with the rule now in gateway_fallback.py:
+# healthy primary (direct): lift jobs routed to lifts 0/5 (of 10 answers)
+# scenario 1: primary port dead: lift jobs routed to lifts 0/5 (of 10 answers)
+# scenario 2b: primary stalls, 3 s timeout, breaker trips after 3 failures: lift jobs routed to lifts 0/5 (of 10 answers)

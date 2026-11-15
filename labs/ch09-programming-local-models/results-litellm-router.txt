@@ -1,0 +1,4 @@
+req 1:  4.89 s  answered by 'ollama_chat/qwen3-0.6b-local'   -> 'refrigeration'
+req 2:  1.29 s  answered by 'ollama_chat/qwen3-0.6b-local'   -> 'refrigeration'
+req 3:  5.07 s  answered by 'ollama_chat/qwen3-0.6b-local'   -> 'refrigeration'
+req 4: 27.05 s  answered by 'ollama_chat/qwen3-0.6b-local'   -> 'refrigeration'

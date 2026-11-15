@@ -1,0 +1,7 @@
+client behaviour                      right   [FN] min tok max tok
+stateless (latest message only)      0/10    10/10      56      56
+full history, short conversation    10/10    10/10      97     105
+long shift, num_ctx 8192 (fits)      1/10    10/10    2845    2853
+long shift, num_ctx 2048 (overflow)   0/10    10/10    2036    2036
+long shift, budget 600 + pinned record  10/10    10/10     714     716
+# 60 filler jobs in the long shift; qwen3-0.6b-local, T=0, 2 threads

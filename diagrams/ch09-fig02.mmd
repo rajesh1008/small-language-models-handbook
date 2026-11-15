@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph App["Fieldnote application"]
+        UI["Dispatch UI"]
+        EX["Extraction service"]
+        SU["Summary service"]
+    end
+    GW["«component»<br/>Gateway<br/>chat(messages, params)"]
+    subgraph Conf["Provider configs (ordered)"]
+        P1["Provider: name, base, model,<br/>timeout, retries, params,<br/>failures, open_until"]
+    end
+    subgraph Prov["Providers (OpenAI-compatible)"]
+        L1["llama-server :8091<br/>primary"]
+        L2["Ollama /v1 :11434<br/>local fallback"]
+        H1["Hosted API via OpenRouter<br/>paid fallback, policy-gated"]
+    end
+    LOG[("Metrics log<br/>provider, attempts, seconds")]
+    UI --> GW
+    EX --> GW
+    SU --> GW
+    GW --- P1
+    GW -->|1| L1
+    GW -->|2| L2
+    GW -.->|3 if allowed| H1
+    GW --> LOG

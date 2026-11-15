@@ -1,0 +1,8 @@
+truth: 'filter bank'          reply: 'The air handler was replaced. [FN]'
+   matches part of later job(s) #: []
+truth: 'encoder'              reply: 'The hydraulic lift was replaced. [FN]'
+   matches part of later job(s) #: []
+truth: 'thermostat'           reply: '[FN] Hydraulic lift.'
+   matches part of later job(s) #: []
+truth: 'relief valve'         reply: 'The hydraulic lift was replaced. [FN]'
+   matches part of later job(s) #: []

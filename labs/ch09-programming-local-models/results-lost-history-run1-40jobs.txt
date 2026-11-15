@@ -1,0 +1,6 @@
+client behaviour                      right   [FN] min tok max tok
+stateless (latest message only)      0/10    10/10      56      56
+full history, short conversation    10/10    10/10      97     105
+long shift, num_ctx 8192 (fits)      1/10    10/10    1940    1948
+long shift, num_ctx 2048 (overflow)   1/10    10/10    1940    1948
+long shift, budget 1500 + pinned job   3/10    10/10    1765    1773

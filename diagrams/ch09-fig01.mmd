@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    actor D as Dispatcher
+    participant UI as Fieldnote UI
+    participant H as History
+    participant C as ollama_client.chat
+    participant R as Runtime (Ollama)
+    D->>UI: "Which part was replaced at Dayton?"
+    UI->>H: add(user, question), then messages()
+    H-->>UI: system + pinned facts + newest turns within budget
+    UI->>C: chat(model, messages, stream=True, timeout=60)
+    C->>R: POST /api/chat {messages, options, stream:true}
+    Note over R: chat template, then prefill of the whole prompt
+    loop each generated token
+        R-->>C: {"message":{"content":"…"},"done":false}
+        C-->>UI: on_token(piece)
+        UI-->>D: text appears
+    end
+    R-->>C: {"done":true, prompt_eval_count, eval_count, durations}
+    C-->>UI: Reply(text, ttft_s, total_s, tokens)
+    UI->>H: add(assistant, full reply)
