@@ -1,0 +1,16 @@
+model                                     created     licence                     gated   languages
+Qwen/Qwen3-0.6B                           2025-04-27  apache-2.0                  False   -
+Qwen/Qwen3-1.7B                           2025-04-27  apache-2.0                  False   -
+Qwen/Qwen3.5-0.8B                         2026-02-28  apache-2.0                  False   -
+Qwen/Qwen2.5-0.5B-Instruct                2024-09-16  apache-2.0                  False   en
+meta-llama/Llama-3.2-1B-Instruct          2024-09-18  llama3.2                    manual  en,de,fr,it,pt,hi,es,th  <- read the terms
+google/gemma-3-270m-it                    2025-07-30  gemma                       manual  -  <- read the terms
+google/gemma-4-E2B-it                     2026-03-02  apache-2.0                  False   -
+HuggingFaceTB/SmolLM2-360M-Instruct       2024-10-31  apache-2.0                  False   en
+HuggingFaceTB/SmolLM3-3B                  2025-07-08  apache-2.0                  False   en,fr,es,it,pt,zh,ar,ru
+microsoft/Phi-4-mini-instruct             2025-02-19  mit                         False   multilingual,ar,zh,cs,da,nl,en,fi…
+LiquidAI/LFM2.5-1.2B-Instruct             2026-01-06  lfm1.0                      False   en,ar,zh,fr,de,ja,ko,es  <- read the terms
+ibm-granite/granite-4.0-micro             2025-09-16  apache-2.0                  False   -
+mistralai/Ministral-3-3B-Instruct-2512    2025-10-31  apache-2.0                  False   en,fr,es,de,it,pt,nl,zh…
+nvidia/NVIDIA-Nemotron-Nano-9B-v2         2025-08-12  nvidia-open-model-license   False   en,es,fr,de,it,ja  <- read the terms
+openai/gpt-oss-20b                        2025-08-04  apache-2.0                  False   -

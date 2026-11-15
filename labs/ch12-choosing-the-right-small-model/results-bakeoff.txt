@@ -1,0 +1,2 @@
+qwen3-0.6b-local   extract 0.39 [0.26,0.52] n=62 | fields equi 82% depo 95% faul 100% minu 50% part 95% | lift recall 0.00 lift-vs-not 0.72 | p50 11.29s p95 23.17s | mem None MB | template gguf_chat_template, stops 5/5, schema 10/10
+qwen3.5-0.8b       extract 0.71 [0.60,0.82] n=62 | fields equi 100% depo 100% faul 100% minu 71% part 100% | lift recall 0.36 lift-vs-not 0.82 | p50 12.40s p95 17.44s | mem None MB | template gguf_chat_template, stops 5/5, schema 10/10

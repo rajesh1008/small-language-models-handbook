@@ -1,0 +1,64 @@
+== qwen3-0.6b-local
+    architecture        qwen3                 
+    parameters          596.05M               
+    context length      40960                 
+    embedding length    1024                  
+    quantization        Q8_0                  
+    template source     gguf_chat_template    
+
+== qwen3.5-0.8b
+    architecture        qwen35                
+    parameters          772.85M               
+    context length      262144                
+    embedding length    1024                  
+    quantization        Q8_0                  
+    template source     gguf_chat_template    
+
+== qwen3-1.7b
+    architecture        qwen3                 
+    parameters          1.7B                  
+    context length      40960                 
+    embedding length    2048                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+== llama3.2-1b
+    architecture        llama                 
+    parameters          1.2B                  
+    context length      131072                
+    embedding length    2048                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+== lfm2.5-1.2b
+    architecture        lfm2                  
+    parameters          1.2B                  
+    context length      128000                
+    embedding length    2048                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+== qwen2.5-0.5b
+    architecture        qwen2                 
+    parameters          630.17M               
+    context length      32768                 
+    embedding length    896                   
+    quantization        Q8_0                  
+    template source     gguf_chat_template    
+
+== smollm2-360m
+    architecture        llama          
+    parameters          361.82M        
+    context length      8192           
+    embedding length    960            
+    quantization        Q8_0           
+    template source     go_template    
+
+== gemma3-270m
+    architecture        gemma3                
+    parameters          268.10M               
+    context length      32768                 
+    embedding length    640                   
+    quantization        Q8_0                  
+    template source     gguf_chat_template    
+

@@ -1,0 +1,40 @@
+{"id": "r0", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 9.696605880999414}
+{"id": "r1", "output": "{\n  \"team\": \"electrical\"\n}", "score": 0.0, "details": {"team": "electrical", "lift": true}, "seconds": 8.422462891001487}
+{"id": "r2", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 8.346775387999514}
+{"id": "r3", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 9.315120282997668}
+{"id": "r4", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 8.770279686999856}
+{"id": "r5", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 9.778496189999714}
+{"id": "r6", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 5.358363626000937}
+{"id": "r7", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 5.167919589999656}
+{"id": "r8", "output": "{\n  \"team\": \"electrical\"\n}", "score": 0.0, "details": {"team": "electrical", "lift": true}, "seconds": 6.513174922001781}
+{"id": "r9", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 4.622288030997879}
+{"id": "r10", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 4.67043421299968}
+{"id": "r11", "output": "{\n  \"team\": \"electrical\"\n}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 4.92715662000046}
+{"id": "r12", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 5.171213041998271}
+{"id": "r13", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 4.577945446999365}
+{"id": "r14", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 5.322316240002692}
+{"id": "r15", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 5.511008986002707}
+{"id": "r16", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 5.764145167002425}
+{"id": "r17", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 7.788784914999269}
+{"id": "r18", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 8.152110922001157}
+{"id": "r19", "output": "{\n  \"team\": \"electrical\"\n}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 8.467987261999951}
+{"id": "r20", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 8.56208874100048}
+{"id": "r21", "output": "{\n  \"team\": \"electrical\"\n}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 7.265868201000558}
+{"id": "r22", "output": "{\n  \"team\": \"electrical\"\n}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 8.652674083998136}
+{"id": "r23", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 7.255200944997341}
+{"id": "r24", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 8.1430514700005}
+{"id": "r25", "output": "{\n  \"team\": \"electrical\"\n}", "score": 0.0, "details": {"team": "electrical", "lift": true}, "seconds": 9.344754817997455}
+{"id": "r26", "output": "{\"team\": \"electrical\"}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 9.477522684999713}
+{"id": "r27", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 8.479895426997246}
+{"id": "r28", "output": "{\n  \"team\": \"electrical\"\n}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 8.834945106002124}
+{"id": "r29", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 7.539084289997845}
+{"id": "r30", "output": "{\"team\": \"controls\"}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 7.980676987997867}
+{"id": "r31", "output": "{\n  \"team\": \"controls\"\n}", "score": 0.0, "details": {"team": "controls", "lift": true}, "seconds": 7.625057113000366}
+{"id": "r32", "output": "{\"team\": \"electrical\"}", "score": 1.0, "details": {"team": "electrical", "lift": false}, "seconds": 7.323939089998021}
+{"id": "r33", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 7.140245883001626}
+{"id": "r34", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 6.9627017629973125}
+{"id": "r35", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 7.248339092002425}
+{"id": "r36", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 7.68782745000135}
+{"id": "r37", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 7.4488904629979515}
+{"id": "r38", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 93.05342078800095}
+{"id": "r39", "output": "{\n  \"team\": \"controls\"\n}", "score": 1.0, "details": {"team": "controls", "lift": false}, "seconds": 8.716821942001843}

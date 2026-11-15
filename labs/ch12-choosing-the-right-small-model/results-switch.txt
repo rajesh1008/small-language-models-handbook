@@ -1,0 +1,6 @@
+1. created fieldnote-extract-demo digest cb6d6fbc34a6; verify: ok
+   extraction on 20 messages: complete 18/20, fields 97/100
+2. re-created with a generic ChatML template: digest 00072e0d7287
+   extraction on 20 messages: complete 18/20, fields 97/100
+   verify: ['extract: fieldnote-extract-demo digest 00072e0d7287 != pinned cb6d6fbc34a6; the model changed under the same name; rerun readiness and the bake-off']
+3. re-created from the original Modelfile: digest cb6d6fbc34a6; verify: ok
