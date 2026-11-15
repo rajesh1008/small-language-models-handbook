@@ -1,0 +1,10 @@
+name: slm-handbook
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch>=2.3
+      - numpy
+      - pytest
+      - matplotlib

@@ -1,0 +1,32 @@
+classDiagram
+    class BPETokenizer {
+        +merges: dict
+        +train(text, vocab_size)
+        +encode(text) list~int~
+        +decode(ids) str
+    }
+    class SparrowConfig {
+        +vocab_size: int
+        +context: int
+        +d_model: int
+        +n_layers: int
+        +n_heads: int
+        +n_kv_heads: int
+        +norm: str
+        +mlp: str
+        +rope: bool
+    }
+    class Sparrow {
+        +forward(idx, targets)
+        +generate(idx, n, temperature, top_k)
+        +num_params()
+    }
+    class Block {
+        +attn: CausalSelfAttention
+        +mlp: SwiGLU or GeluMLP
+    }
+    class CausalSelfAttention
+    Sparrow "1" *-- "n_layers" Block
+    Block *-- CausalSelfAttention
+    Sparrow ..> SparrowConfig : configured by
+    Sparrow ..> BPETokenizer : ids from

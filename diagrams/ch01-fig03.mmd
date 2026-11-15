@@ -1,0 +1,13 @@
+flowchart TD
+    A[Describe the task and its volume] --> B{Hard constraint?<br/>offline, residency, contract}
+    B -- yes --> O[Must own: find the smallest model that is good enough]
+    B -- no --> C{Volume above crossover?}
+    C -- no --> R[Rent: revisit when volume grows]
+    C -- yes --> D{Does a candidate fit the target hardware?}
+    D -- no --> E[Bigger tier, more compression, or rent]
+    D -- yes --> F{Fast enough at expected concurrency?}
+    F -- no --> E
+    F -- yes --> G{Good enough on a representative test set?}
+    G -- no --> H[Specialise: prompt, retrieve, adapt, distil]
+    H --> G
+    G -- yes --> I[Own, with a fallback route and a scoreboard]

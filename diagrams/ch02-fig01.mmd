@@ -1,0 +1,28 @@
+flowchart TB
+    subgraph You["Your code"]
+        A[Fieldnote client<br/>Python, standard library]
+        B[Sparrow and the labs<br/>Python, PyTorch]
+    end
+    subgraph Env["Project environment"]
+        C[Virtual environment<br/>.venv managed by uv]
+        D[Python 3.12 interpreter]
+    end
+    subgraph Sys["System tools"]
+        E[Package manager<br/>Homebrew, apt, winget]
+        F[git, curl, compilers]
+    end
+    subgraph Rt["Model runtime"]
+        G[Ollama service<br/>HTTP on port 11434]
+        H[llama.cpp engine]
+    end
+    subgraph Store["Files on disk"]
+        I[Model weights<br/>~/.ollama/models]
+        J[Hugging Face cache<br/>~/.cache/huggingface]
+    end
+    A -- HTTP --> G
+    G --> H --> I
+    B --> C --> D
+    B -. downloads .-> J
+    E --> D
+    E --> G
+    E --> F

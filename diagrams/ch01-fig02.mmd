@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    participant T as Technician app
+    participant R as Router
+    participant S as Small model (depot)
+    participant K as Tools
+    participant L as Large model (rented)
+    T->>R: "Book a return visit for E31 at Riverside House"
+    R->>S: Plan and choose tool
+    S-->>R: call parts.check(model="CX-40", part="EEV")
+    R->>K: parts.check
+    K-->>R: in stock, Leeds depot
+    R->>S: Choose next tool with result
+    S-->>R: call calendar.find_slot(site, skill="chiller")
+    R->>K: calendar.find_slot
+    K-->>R: Thu 09:00
+    R->>S: Draft confirmation note
+    S-->>R: note (schema valid)
+    alt Schema invalid twice or confidence low
+        R->>L: Same step, escalated
+        L-->>R: note
+    end
+    R-->>T: Visit booked Thu 09:00, note attached

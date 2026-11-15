@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "small-language-models-handbook"
+version = "0.1.0"
+description = "Companion code for The Small Language Models Handbook: Sparrow (a GPT from scratch) and Fieldnote (a private field-service assistant)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Rajesh Ranjan Mahapatra" }]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.3", "numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib"]
+hub = ["transformers>=4.45"]
+
+[tool.setuptools.packages.find]
+include = ["sparrow*", "fieldnote*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

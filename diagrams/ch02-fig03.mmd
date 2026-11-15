@@ -1,0 +1,13 @@
+flowchart LR
+    subgraph Home["Your home directory"]
+        O["~/.ollama/models<br/>Ollama blobs and manifests"]
+        H["~/.cache/huggingface<br/>HF hub downloads (HF_HOME)"]
+        P["~/code/small-language-models-handbook<br/>repository, .venv, runs/"]
+    end
+    subgraph Sys["System locations"]
+        B["/opt/homebrew (macOS arm64)<br/>/usr/local (macOS Intel)"]
+        L["/usr/share/ollama/.ollama (Linux service user)"]
+        W["\\wsl$\\Ubuntu\\home (WSL from Windows)"]
+    end
+    O -. "override with OLLAMA_MODELS" .-> X[(Larger disk)]
+    H -. "override with HF_HOME" .-> X

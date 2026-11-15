@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    actor U as You
+    participant CLI as ollama CLI
+    participant S as ollama service (port 11434)
+    participant E as llama.cpp engine
+    participant D as Model files on disk
+    U->>CLI: ollama run qwen3:4b "question"
+    CLI->>S: POST /api/chat
+    alt model not loaded
+        S->>D: read GGUF weights (memory-mapped)
+        D-->>S: tensors
+        S->>E: load model, allocate KV cache
+    end
+    S->>E: apply chat template, tokenize prompt
+    E->>E: prefill (all prompt tokens at once)
+    loop until end-of-sequence or limit
+        E->>E: decode one token
+        E-->>S: token
+        S-->>CLI: streamed text
+    end
+    CLI-->>U: answer, with timings if --verbose
+    Note over S,E: model stays loaded for a few minutes, then unloads

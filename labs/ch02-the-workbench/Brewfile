@@ -1,0 +1,6 @@
+brew "git"
+brew "python@3.12"
+brew "uv"
+brew "ollama"
+brew "llama.cpp"
+cask "visual-studio-code"
