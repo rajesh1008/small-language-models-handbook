@@ -1,0 +1,22 @@
+flowchart LR
+    subgraph Q["Qwen3-0.6B (dense)"]
+        direction TB
+        q1["28 x dense block<br/>GQA 16q / 8kv<br/>SwiGLU MLP"]
+    end
+    subgraph G["gpt-oss-20b (MoE)"]
+        direction TB
+        g1["24 blocks, attention alternates<br/>full / sliding-window"] --> g2["MoE MLP<br/>32 experts, 4 active"]
+    end
+    subgraph L["LFM2 (short-conv hybrid)"]
+        direction TB
+        l1["mostly gated<br/>short-conv blocks"] --> l2["minority of<br/>GQA blocks"]
+    end
+    subgraph N["Nemotron Nano 2 (SSM hybrid)"]
+        direction TB
+        n1["mostly Mamba-2<br/>blocks"] --> n2["few attention<br/>blocks"]
+    end
+    subgraph E["Gemma E-series (elastic)"]
+        direction TB
+        e1["transformer blocks<br/>nested MLP widths"] --> e2["per-layer embeddings<br/>outside fast memory"]
+    end
+    Q ~~~ G ~~~ L ~~~ N ~~~ E

@@ -88,3 +88,15 @@ def test_moe_balance_loss_bounds():
         moe.router.weight[0] += 10.0
     moe(torch.ones(2, 64, 16))
     assert moe.aux_loss.item() > 3.9      # collapsed onto one expert
+
+
+def test_attention_weights_are_causal_rows():
+    """Chapter 4: rows sum to one, nothing above the diagonal, the diagonal itself non-zero."""
+    import torch
+    from sparrow.model.attention import attention_weights
+    torch.manual_seed(0)
+    q, k = torch.randn(1, 2, 8, 16), torch.randn(1, 2, 8, 16)
+    w = attention_weights(q, k)
+    assert torch.allclose(w.sum(-1), torch.ones(1, 2, 8))
+    assert torch.all(w.triu(diagonal=1) == 0)
+    assert torch.all(w.diagonal(dim1=-2, dim2=-1) > 0)

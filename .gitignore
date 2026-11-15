@@ -7,3 +7,4 @@ scoreboard.csv
 *.gguf
 *.pt
 labs/ch05-building-sparrow/runs-*/
+labs/ch06-inside-a-modern-small-model/runs-long/

@@ -1,0 +1,23 @@
+classDiagram
+    class TopKMoE {
+        +k: int
+        +router: Linear d to n_experts
+        +experts: ModuleList~SwiGLU~
+        +last_load: Tensor
+        +aux_loss: Tensor
+        +forward(x) Tensor
+        +active_params() int
+    }
+    class SwiGLU {
+        +gate: Linear d to hidden
+        +up: Linear d to hidden
+        +down: Linear hidden to d
+        +forward(x) Tensor
+    }
+    class Block {
+        +attn: CausalSelfAttention
+        +mlp: SwiGLU or GeluMLP
+    }
+    TopKMoE "1" *-- "n_experts" SwiGLU : experts
+    Block ..> TopKMoE : MoE alternative to mlp (Lab 6b)
+    Block o-- SwiGLU : mlp (dense)

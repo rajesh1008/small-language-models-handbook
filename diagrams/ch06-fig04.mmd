@@ -1,0 +1,7 @@
+flowchart LR
+    subgraph AR["Autoregressive: 4 passes"]
+        a1["Fault"] --> a2["Fault code"] --> a3["Fault code E24"] --> a4["Fault code E24 ."]
+    end
+    subgraph DF["Diffusion: 2 passes"]
+        d0["[M] [M] [M] [M]"] --> d1["Fault [M] E24 [M]"] --> d2["Fault code E24 ."]
+    end

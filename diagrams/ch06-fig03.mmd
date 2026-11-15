@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant E as Deployment engineer
+    participant X as Extraction tool
+    participant C as Full checkpoint
+    participant V as Evaluation set
+    E->>X: extract for memory budget 1.5 GB
+    X->>C: read weights and granularity table
+    X->>X: choose MLP width per layer to fit budget
+    X->>C: slice first m rows / columns of each MLP
+    X-->>E: sub-model checkpoint
+    E->>V: run task evaluation on sub-model
+    alt score passes
+        E->>E: ship to device tier
+    else score fails
+        E->>X: raise budget or widen weakest layers
+    end
