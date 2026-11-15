@@ -1,6 +1,6 @@
 """Chapter 5: train Sparrow on the Fieldnote corpus on a CPU.
 
-python train_sparrow.py --steps 600            # about 3-6 minutes on 8 CPU cores
+python train_sparrow.py --steps 798            # the Chapter 5 run: 20-60 minutes on 8 CPU cores
 python train_sparrow.py --steps 60 --tiny      # smoke test used by CI
 """
 import argparse

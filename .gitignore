@@ -6,3 +6,4 @@ __pycache__/
 scoreboard.csv
 *.gguf
 *.pt
+labs/ch05-building-sparrow/runs-*/

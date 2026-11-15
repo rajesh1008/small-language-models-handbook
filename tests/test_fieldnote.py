@@ -28,3 +28,11 @@ def test_cost_model_v2_flags_slow_laptop():
     assert rows["2B on technician laptop"][4] == "TOO SLOW"
     rows = {r[0]: r for r in v2.main(["--requests", "3600", "--in-tokens", "900", "--out-tokens", "80"])}
     assert rows["2B on technician laptop"][4] == "ok"
+
+
+def test_note_validator():
+    from fieldnote.corpus import build_corpus
+    from fieldnote.validate import is_valid_note
+    lines = build_corpus(50).splitlines()
+    assert all(is_valid_note(x) for x in lines)
+    assert not is_valid_note("Work order 983 minutes. Follow-up visit booked.")

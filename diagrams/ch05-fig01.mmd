@@ -1,0 +1,38 @@
+classDiagram
+    class SparrowConfig {
+        +vocab_size = 512
+        +context_length = 128
+        +d_model = 192
+        +n_layers = 6
+        +n_heads = 6
+        +n_kv_heads = None
+        +norm = "rms"
+        +mlp = "swiglu"
+        +rope = True
+        +tie_embeddings = True
+    }
+    class Sparrow {
+        +tok_emb: Embedding(V, d)
+        +pos_emb: Embedding or None
+        +blocks: ModuleList~Block~
+        +norm: RMSNorm
+        +lm_head: Linear(d, V)
+        +forward(idx, targets) logits, loss
+        +generate(idx, n, temperature, top_k)
+        +num_params() int
+    }
+    class Block {
+        +norm1, norm2
+        +attn: CausalSelfAttention
+        +mlp: SwiGLU or GeluMLP
+        +forward(x)
+    }
+    class CausalSelfAttention
+    class SwiGLU
+    class RMSNorm
+    Sparrow --> SparrowConfig
+    Sparrow "1" *-- "n_layers" Block
+    Block *-- CausalSelfAttention
+    Block *-- SwiGLU
+    Block *-- RMSNorm
+    Sparrow ..> Sparrow : lm_head.weight = tok_emb.weight

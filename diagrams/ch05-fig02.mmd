@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    participant L as training loop
+    participant S as lr schedule
+    participant D as get_batch
+    participant M as Sparrow
+    participant O as AdamW
+    participant C as checkpoint
+    L->>S: lr_at(step)
+    S-->>L: learning rate
+    L->>D: batch of 32 windows
+    D-->>L: x (32×128), y = x shifted by 1
+    L->>M: forward(x, y)
+    M-->>L: logits, loss
+    L->>O: zero_grad()
+    L->>M: loss.backward()
+    L->>L: clip_grad_norm_(1.0), record norm
+    L->>O: step()
+    opt every 133 steps
+        L->>M: estimate val loss (no grad)
+        M-->>L: val loss
+        L->>C: save if best val so far
+    end
