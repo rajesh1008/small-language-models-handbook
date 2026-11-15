@@ -1,23 +1,16 @@
 sequenceDiagram
     autonumber
-    participant L as training loop
-    participant S as lr schedule
-    participant D as get_batch
-    participant M as Sparrow
-    participant O as AdamW
-    participant C as checkpoint
-    L->>S: lr_at(step)
-    S-->>L: learning rate
-    L->>D: batch of 32 windows
-    D-->>L: x (32×128), y = x shifted by 1
-    L->>M: forward(x, y)
-    M-->>L: logits, loss
-    L->>O: zero_grad()
-    L->>M: loss.backward()
-    L->>L: clip_grad_norm_(1.0), record norm
-    L->>O: step()
-    opt every 133 steps
-        L->>M: estimate val loss (no grad)
-        M-->>L: val loss
-        L->>C: save if best val so far
-    end
+    participant S as Residual stream x
+    participant N1 as RMSNorm 1
+    participant A as Attention
+    participant N2 as RMSNorm 2
+    participant F as SwiGLU MLP
+    S->>N1: copy of x
+    N1->>A: x rescaled to unit RMS, times gain
+    Note over A: reads keys/values of earlier positions
+    A-->>S: update a, then x = x + a
+    S->>N2: copy of x
+    N2->>F: rescaled copy
+    Note over F: per position: gate, up, multiply, down
+    F-->>S: update m, then x = x + m
+    Note over S: x passes to the next block (never replaced, only added to)

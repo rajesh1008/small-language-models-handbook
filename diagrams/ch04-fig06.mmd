@@ -1,0 +1,10 @@
+flowchart TB
+    X["residual stream x (B, T, d)"] --> N1["RMSNorm"]
+    N1 --> A["causal self-attention<br/>(mixes positions)"]
+    A --> P1(("+"))
+    X --> P1
+    P1 --> N2["RMSNorm"]
+    N2 --> F["SwiGLU feed-forward<br/>(per position)"]
+    F --> P2(("+"))
+    P1 --> P2
+    P2 --> Y["to next block"]
