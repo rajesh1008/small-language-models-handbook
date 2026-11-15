@@ -75,3 +75,16 @@ def test_rope_scores_depend_only_on_offset():
 
     assert abs(score(5, 2) - score(40, 37)) < 1e-4
     assert abs(score(5, 2) - score(5, 4)) > 1e-3
+
+
+def test_moe_balance_loss_bounds():
+    from sparrow.model.moe import TopKMoE
+    torch.manual_seed(0)
+    moe = TopKMoE(16, 32, n_experts=4, k=1)
+    moe(torch.randn(2, 64, 16))
+    assert 1.0 <= moe.aux_loss.item() < 4.0
+    with torch.no_grad():
+        moe.router.weight.zero_()
+        moe.router.weight[0] += 10.0
+    moe(torch.ones(2, 64, 16))
+    assert moe.aux_loss.item() > 3.9      # collapsed onto one expert

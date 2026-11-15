@@ -24,7 +24,14 @@ class TopKMoE(nn.Module):
             rows, slot = (chosen == e).nonzero(as_tuple=True)
             if rows.numel():
                 out[rows] += weights[rows, slot, None] * expert(flat[rows])
-        self.last_load = torch.bincount(chosen.flatten(), minlength=len(self.experts))
+        n_e = len(self.experts)
+        self.last_load = torch.bincount(chosen.flatten(), minlength=n_e)
+        # Load-balancing loss (Switch-Transformer style): n_e * sum_i f_i * P_i, where f_i is the
+        # fraction of routed slots sent to expert i and P_i its mean router probability.
+        # Equals 1.0 when routing is perfectly uniform, up to n_e when it collapses onto one expert.
+        f = self.last_load.float() / chosen.numel()
+        P = F.softmax(gate_logits, dim=-1).mean(0)
+        self.aux_loss = n_e * (f * P).sum()
         return out.view(B, T, D)
 
     def active_params(self) -> int:

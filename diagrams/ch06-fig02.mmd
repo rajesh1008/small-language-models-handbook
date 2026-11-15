@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant X as token hidden state
+    participant R as router
+    participant E3 as expert 3
+    participant E6 as expert 6
+    participant O as other 6 experts
+    participant B as load counter
+    X->>R: scores for 8 experts
+    R-->>X: top-2 = {3, 6}, softmax weights 0.7 / 0.3
+    X->>E3: process
+    X->>E6: process
+    E3-->>X: y3
+    E6-->>X: y6
+    X->>X: out = 0.7·y3 + 0.3·y6, add to residual
+    Note over O: not computed for this token,<br/>but must be resident in memory
+    R->>B: count routed slots (f) and mean probabilities (P)

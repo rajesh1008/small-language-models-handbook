@@ -1,0 +1,9 @@
+flowchart TB
+    R["shared recipe:<br/>pre-norm RMSNorm, SwiGLU, RoPE,<br/>no biases, tied embeddings"] --> A{"attention<br/>layout?"}
+    R --> C{"context<br/>strategy?"}
+    R --> F{"feed-forward?"}
+    R --> H{"every layer<br/>attention?"}
+    A --> A1["MHA / GQA / MQA / MLA<br/>decides KV bytes per token"]
+    C --> C1["all global, or sliding-window<br/>+ periodic global layers"]
+    F --> F1["dense, or mixture-of-experts<br/>(total vs active parameters)"]
+    H --> H1["hybrid: some layers are<br/>state-space, DeltaNet or short-conv"]
