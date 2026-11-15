@@ -1,0 +1,230 @@
+{
+ "qwen2.5-0.5b": [
+  {
+   "title": "Elevator",
+   "source": "The Roman Colosseum, completed in 80 AD, had roughly 25 elevators that were used for raising animals up to the floor. Each elevator could carry about 600 pounds (270 kg) (roughly the weight of two lions) 23 feet (7.0 m) up when powered by up to eight men. In 1000, the Book of Secrets by Ibn Khalaf al-Muradi in Islamic Spain described the use of an elevator-like lifting device to raise a large battering ram to destroy a fortress.",
+   "output": "Q: How many elevators were used for raising animals in the Roman Colosseum?\nA: About 25 elevators were used for raising animals up to the floor.\n\nQ: How heavy could each elevator carry?\nA: Each elevator could carry about 600 pounds (270 kg).\n\nQ: How tall could each elevator be when powered by up to eight men?\nA: Each elevator could be up to 23 feet (7.0 m) tall when powered by up to eight men.",
+   "invented_numbers": 0,
+   "numbers": 5,
+   "examples": [],
+   "copied_4grams": 0.27,
+   "length_ratio": 0.96,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Car elevator",
+   "source": "The Porsche Design Tower, a high-rise residential building with 132 units in Sunny Isles Beach, Florida, near Miami, contains three car elevators. The elevators, named \"Dezervators\" after building developer Gil Dezer, transport cars up to parking spaces directly connected to each apartment unit. The elevators are in circular glass structures and rotate to align with the correct car parking space, allowing residents to exit directly from their cars to their apartments. The building opened in 2017. Another nearby building in Sunny Isles Beach, the Bentley Residences, uses the same technology in a slightly larger building. It will have more automobile capacity with four car elevators and be the tallest building in Sunny Isles Beach.",
+   "output": "Q: How many car elevators are in the Porsche Design Tower?\nA: The building contains three car elevators.\n\nQ: What are the names of the car elevators in the Porsche Design Tower?\nA: The elevators are named \"Dezervators\" after building developer Gil Dezer.\n\nQ: What is the purpose of the car elevators in the Porsche Design Tower?\nA: The elevators are in circular glass structures and rotate to align with the correct car parking space, allowing residents to exit directly from their cars to their apartments.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.46,
+   "length_ratio": 0.75,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Destination dispatch",
+   "source": "The idea of a destination dispatch elevator was first conceived in 1961 by then-future Lord Mayor of Sydney Leo Port. The system was dubbed Port-El, a play on the words \u201cportal\u201d \u201celevator\u201d, and his last name. It was patented in 1961. It did not come to full fruition at the time, as the mechanical relays that controlled elevators were not well suited for complex algorithms, and the patent expired in 1977. Port-El systems were installed in the Law School at the University of Sydney, as well as in the Australian Milk Marketing Board offices. Port allowed his invention's patent to expire in 1977, though he is recognised as the first inventor to propose and design the first destination dispatch elevators.",
+   "output": "Q: When was the destination dispatch elevator first conceived?\nA: In 1961.\n\nQ: Who was the first inventor to propose and design the first destination dispatch elevators?\nA: Leo Port, the founder of the destination dispatch elevator.\n\nQ: Where was Port-El installed?\nA: In the Law School at the University of Sydney and in the Australian Milk Marketing Board offices.",
+   "invented_numbers": 0,
+   "numbers": 1,
+   "examples": [],
+   "copied_4grams": 0.33,
+   "length_ratio": 0.5,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Dumbwaiter",
+   "source": "The term seems to have been popularized in the United States in the 1840s, after the model of earlier \"dumbwaiters\" now known as serving trays and lazy Susans. The mechanical dumbwaiter was invented by George W. Cannon, a New York City inventor. He first filed for the patent of a brake system (US Patent no. 260776) that could be used for a dumbwaiter on January 6, 1883, then for the patent on the mechanical dumbwaiter (US Patent No. 361268) on February 17, 1887. He reportedly generated vast royalties from the patents until his death in 1897.",
+   "output": "Q: When was the mechanical dumbwaiter first filed for?\nA: In January 6, 1883.\n\nQ: When was the mechanical dumbwaiter first patented?\nA: On February 17, 1887.\n\nQ: Who first filed for the patent of a brake system?\nA: George W. Cannon.",
+   "invented_numbers": 0,
+   "numbers": 4,
+   "examples": [],
+   "copied_4grams": 0.2,
+   "length_ratio": 0.44,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Elevator music",
+   "source": "This style of music is sometimes used to comedic effect in mass media such as film, where intense or dramatic scenes may be interrupted or interspersed with such anodyne music while characters use an elevator. Some video games have used music similarly: Metal Gear Solid 4 where a few elevator music-themed tracks are accessible on the in-game iPod, as well as System Shock, Rise of the Triad: Dark War, GoldenEye 007, Mass Effect, and Earthworm Jim.",
+   "output": "Q: What is the purpose of using elevator music in film and video games?\nA: Elevator music is used to create a comedic effect by interrupting or interspersing intense or dramatic scenes with a light-hearted or relaxing soundtrack. It is often used to make characters feel at ease in elevator scenes.\n\nQ: How does elevator music in film and video games differ from other types of music?\nA: Elevator music differs from other types of music in that it is used to make characters feel at ease in elevator scenes, while other types of music may interrupt or disrupt the characters' emotions. It is designed to create an engaging and humorous atmosphere, which is often achieved through the use of light-hearted or relaxing music.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.01,
+   "length_ratio": 1.63,
+   "qa_pairs": 2
+  },
+  {
+   "title": "Elevator paradox",
+   "source": "If you were on the first floor and walked up randomly to the elevator, chances are the next elevator would be heading down. The next elevator would be heading up only during the first two minutes at each hour, e.g., at 9:00 and 9:01. The number of elevator stops going upwards and downwards are the same, but the probability that the next elevator is going up is only 2 in 60.",
+   "output": "Q: Why do the first floors have more elevator stops going up than down?\nA: The first floors are usually closer to the ground floor and have more people walking up them compared to the second floors.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.0,
+   "length_ratio": 0.52,
+   "qa_pairs": 1
+  },
+  {
+   "title": "Elevator pitch",
+   "source": "However, there is another known potential origin story that dates back before the story of Rosenzweig and Caruso. Philip Crosby, author of The Art of Getting Your Own Sweet Way (1972) and Quality Is Still Free (1996) suggested individuals should have a pre-prepared speech that can deliver information regarding themselves or a quality that they can provide within a short period of time, namely the amount of time of an elevator ride for if an individual finds themselves on an elevator with a prominent figure. Essentially, an elevator pitch is meant to allow an individual to, with very limited time, pitch themselves or an idea to a person who is high up in a company.",
+   "output": "Q: What is an elevator pitch? \nA: An elevator pitch is a brief description of yourself or your idea that allows you to pitch yourself or an idea to a high-up person in a company within a limited time.\n\nQ: Who is Philip Crosby? \nA: Philip Crosby is a writer and author who wrote two books on the topic of elevator pitches.\n\nQ: What is the concept of a pre-prepared speech? \nA: A pre-prepared speech is a type of speech that is designed to allow someone to deliver information or a quality within a short period of time, specifically the amount of time of an elevator ride.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.11,
+   "length_ratio": 0.93,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Home lift",
+   "source": "The driving system for a home lift can be built inside the lift structure itself and features a screw, an electric motor, and a nut mounted behind the control panel of the lift's platform; it is thus referred to as a \"screw and nut\" system. When the lift is operated, the engine forces the nut to rotate around the screw, pushing the lift up and down. Most home lifts come with an open platform structure to free even more space and grant access from 3 different sides of the platform. This requires all producers to include specific safety mechanisms and, in some countries, to limit the travel speed..",
+   "output": "Q: What is a screw and nut system in a home lift?\nA: A screw and nut system is a type of drive system used in home lifts, consisting of a screw, an electric motor, and a nut mounted behind the control panel of the lift's platform.\n\nQ: Is the screw and nut system used in all home lifts?\nA: Yes, the screw and nut system is used in most home lifts, particularly those designed for open platforms to provide access from three sides of the platform.\n\nQ: How do home lifts with an open platform structure differ from those with a closed platform structure?\nA: Home lifts with an open platform structure provide more space and access from three sides of the platform, whereas those with a closed platform structure do not. This is due to the need to free even more space and access from all sides.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.18,
+   "length_ratio": 1.38,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Love in an Elevator",
+   "source": "\"Love in an Elevator\" is a song performed by American rock band Aerosmith, written by Steven Tyler and Joe Perry. It was released in August 1989 as the lead single from their third album with Geffen Records, Pump, released the following month. It peaked at No. 5 on the US Billboard Hot 100 chart and reached No. 1 on the Billboard Album Rock Tracks chart. The Recording Industry Association of America (RIAA) certified the song gold.",
+   "output": "Q: What is the song \"Love in an Elevator\" by Aerosmith?\nA: It is a song performed by American rock band Aerosmith.\n\nQ: When was the song \"Love in an Elevator\" released?\nA: It was released in August 1989.\n\nQ: Who wrote the song \"Love in an Elevator\"?\nA: It was written by Steven Tyler and Joe Perry.\n\nQ: Where was the song \"Love in an Elevator\" released?\nA: It was released as the lead single from their third album with Geffen Records.",
+   "invented_numbers": 0,
+   "numbers": 1,
+   "examples": [],
+   "copied_4grams": 0.34,
+   "length_ratio": 1.09,
+   "qa_pairs": 4
+  },
+  {
+   "title": "Elevator mechanic",
+   "source": "Mechanics in the United States make an average annual wage of US$109,910 as of 2025. It is one of the highest paying occupations that does not require a college degree. Elevator mechanic jobs are expected to grow 6% in the U.S. from 2025 to 2035. In San Francisco and New York City, where many elevators may be 100 years old or older, elevator technicians with expertise in antiquated systems are in high demand.",
+   "output": "Q: How much does an elevator mechanic make on average per year in the United States in 2025?\nA: US$109,910\n\nQ: Why is it one of the highest paying occupations that does not require a college degree?\nA: The occupation requires no college degree, making it one of the highest paid occupations.\n\nQ: What is the growth rate of elevator mechanic jobs in the U.S. from 2025 to 2035?\nA: Expected to grow 6% in the U.S. from 2025 to 2035.",
+   "invented_numbers": 0,
+   "numbers": 7,
+   "examples": [],
+   "copied_4grams": 0.27,
+   "length_ratio": 1.11,
+   "qa_pairs": 3
+  }
+ ],
+ "qwen3.5-0.8b": [
+  {
+   "title": "Elevator",
+   "source": "The Roman Colosseum, completed in 80 AD, had roughly 25 elevators that were used for raising animals up to the floor. Each elevator could carry about 600 pounds (270 kg) (roughly the weight of two lions) 23 feet (7.0 m) up when powered by up to eight men. In 1000, the Book of Secrets by Ibn Khalaf al-Muradi in Islamic Spain described the use of an elevator-like lifting device to raise a large battering ram to destroy a fortress.",
+   "output": "Q: What is the estimated weight of a single elevator described in the passage?\nA: The passage states that each elevator could carry about 600 pounds (270 kg).\n\nQ: How many people were required to operate the elevators mentioned in the text?\nA: The passage notes that the elevators were powered by up to eight men.\n\nQ: How many elevators are described as existing in the Roman Colosseum?\nA: There are roughly 25 elevators in the Colosseum mentioned in the passage.",
+   "invented_numbers": 0,
+   "numbers": 3,
+   "examples": [],
+   "copied_4grams": 0.12,
+   "length_ratio": 1.03,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Car elevator",
+   "source": "The Porsche Design Tower, a high-rise residential building with 132 units in Sunny Isles Beach, Florida, near Miami, contains three car elevators. The elevators, named \"Dezervators\" after building developer Gil Dezer, transport cars up to parking spaces directly connected to each apartment unit. The elevators are in circular glass structures and rotate to align with the correct car parking space, allowing residents to exit directly from their cars to their apartments. The building opened in 2017. Another nearby building in Sunny Isles Beach, the Bentley Residences, uses the same technology in a slightly larger building. It will have more automobile capacity with four car elevators and be the tallest building in Sunny Isles Beach.",
+   "output": "Q: Which building features the Porsche Design Tower with three elevators?\nA: It is the Porsche Design Tower, a high-rise residential building with 132 units in Sunny Isles Beach, Florida, near Miami.\n\nQ: What technology does the Bentley Residences, a nearby building, use?\nA: It uses the same technology that the Porsche Design Tower employs, allowing it to have more automobile capacity with four car elevators.\n\nQ: How do the car elevators transport cars to their destinations?\nA: They rotate to align with the correct car parking space, allowing residents to exit directly from their cars to their apartments.",
+   "invented_numbers": 0,
+   "numbers": 1,
+   "examples": [],
+   "copied_4grams": 0.41,
+   "length_ratio": 0.87,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Destination dispatch",
+   "source": "The idea of a destination dispatch elevator was first conceived in 1961 by then-future Lord Mayor of Sydney Leo Port. The system was dubbed Port-El, a play on the words \u201cportal\u201d \u201celevator\u201d, and his last name. It was patented in 1961. It did not come to full fruition at the time, as the mechanical relays that controlled elevators were not well suited for complex algorithms, and the patent expired in 1977. Port-El systems were installed in the Law School at the University of Sydney, as well as in the Australian Milk Marketing Board offices. Port allowed his invention's patent to expire in 1977, though he is recognised as the first inventor to propose and design the first destination dispatch elevators.",
+   "output": "Q: What was the original name given to the destination dispatch elevator system?\nA: It was dubbed Port-El, a play on the words \"portal\" and \"elevator.\"\n\nQ: When was the destination dispatch elevator patent first granted?\nA: The patent was originally granted in 1961.\n\nQ: In which year did the destination dispatch elevator patent officially expire?\nA: The patent expired in 1977.",
+   "invented_numbers": 0,
+   "numbers": 2,
+   "examples": [],
+   "copied_4grams": 0.16,
+   "length_ratio": 0.52,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Dumbwaiter",
+   "source": "The term seems to have been popularized in the United States in the 1840s, after the model of earlier \"dumbwaiters\" now known as serving trays and lazy Susans. The mechanical dumbwaiter was invented by George W. Cannon, a New York City inventor. He first filed for the patent of a brake system (US Patent no. 260776) that could be used for a dumbwaiter on January 6, 1883, then for the patent on the mechanical dumbwaiter (US Patent No. 361268) on February 17, 1887. He reportedly generated vast royalties from the patents until his death in 1897.",
+   "output": "Q: In what year did the term \"dumbwaiter\" first become popular in the United States?\nA: The term was popularized in the 1840s after the model of earlier \"dumbwaiters\" now known as serving trays and lazy Susans.\n\nQ: Who invented the mechanical dumbwaiter?\nA: George W. Cannon, a New York City inventor.\n\nQ: In what year did George W. Cannon file the patent for the mechanical dumbwaiter?\nA: He filed for the patent on the mechanical dumbwaiter on February 17, 1887.",
+   "invented_numbers": 0,
+   "numbers": 2,
+   "examples": [],
+   "copied_4grams": 0.35,
+   "length_ratio": 0.84,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Elevator music",
+   "source": "This style of music is sometimes used to comedic effect in mass media such as film, where intense or dramatic scenes may be interrupted or interspersed with such anodyne music while characters use an elevator. Some video games have used music similarly: Metal Gear Solid 4 where a few elevator music-themed tracks are accessible on the in-game iPod, as well as System Shock, Rise of the Triad: Dark War, GoldenEye 007, Mass Effect, and Earthworm Jim.",
+   "output": "Q: How can intense or dramatic scenes in film be interrupted or interspersed with such anodyne music?\nA: This style of music is sometimes used to comedic effect in mass media such as film.\n\nQ: Which video games have used music similarly, including using elevator music-themed tracks?\nA: Metal Gear Solid 4, System Shock, Rise of the Triad: Dark War, GoldenEye 007, Mass Effect, and Earthworm Jim all have used music similarly.",
+   "invented_numbers": 0,
+   "numbers": 2,
+   "examples": [],
+   "copied_4grams": 0.52,
+   "length_ratio": 0.95,
+   "qa_pairs": 2
+  },
+  {
+   "title": "Elevator paradox",
+   "source": "If you were on the first floor and walked up randomly to the elevator, chances are the next elevator would be heading down. The next elevator would be heading up only during the first two minutes at each hour, e.g., at 9:00 and 9:01. The number of elevator stops going upwards and downwards are the same, but the probability that the next elevator is going up is only 2 in 60.",
+   "output": "Q: When does the probability of the next elevator being going up increase?\nA: It increases during the first two minutes at each hour, specifically at 9:00 and 9:01.\n\nQ: What is the probability that the next elevator is heading up and the number of stops going up and down are equal?\nA: The probability is 2 in 60.\n\nQ: If you were on the first floor and walked up randomly to the elevator, what was the likelihood that the next elevator would go down?\nA: It was 1 in 6, or roughly 16.6%.",
+   "invented_numbers": 3,
+   "numbers": 9,
+   "examples": [
+    "1",
+    "6",
+    "16.6"
+   ],
+   "copied_4grams": 0.26,
+   "length_ratio": 1.32,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Elevator pitch",
+   "source": "However, there is another known potential origin story that dates back before the story of Rosenzweig and Caruso. Philip Crosby, author of The Art of Getting Your Own Sweet Way (1972) and Quality Is Still Free (1996) suggested individuals should have a pre-prepared speech that can deliver information regarding themselves or a quality that they can provide within a short period of time, namely the amount of time of an elevator ride for if an individual finds themselves on an elevator with a prominent figure. Essentially, an elevator pitch is meant to allow an individual to, with very limited time, pitch themselves or an idea to a person who is high up in a company.",
+   "output": "Q: Who suggested individuals should have a pre-prepared elevator pitch?\nA: Philip Crosby, author of The Art of Getting Your Own Sweet Way and Quality Is Still Free.\n\nQ: What is the main purpose of the elevator pitch mentioned in the passage?\nA: To deliver information regarding oneself or a quality within a short period of time using very limited time.\n\nQ: Under what specific conditions does an elevator pitch become applicable according to the text?\nA: It becomes applicable when an individual finds themselves on an elevator with a prominent figure.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.29,
+   "length_ratio": 0.8,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Home lift",
+   "source": "The driving system for a home lift can be built inside the lift structure itself and features a screw, an electric motor, and a nut mounted behind the control panel of the lift's platform; it is thus referred to as a \"screw and nut\" system. When the lift is operated, the engine forces the nut to rotate around the screw, pushing the lift up and down. Most home lifts come with an open platform structure to free even more space and grant access from 3 different sides of the platform. This requires all producers to include specific safety mechanisms and, in some countries, to limit the travel speed..",
+   "output": "Q: How is the screw and nut system for a home lift described?\nA: It is referred to as a \"screw and nut\" system, where the engine forces the nut to rotate around the screw, pushing the lift up and down.\n\nQ: What makes most home lifts have an open platform structure?\nA: They include it to free up more space and allow access from three different sides of the platform.\n\nQ: What safety mechanisms are required for many home lifts?\nA: They must include specific safety mechanisms in most producers, and some countries limit the travel speed.",
+   "invented_numbers": 0,
+   "numbers": 0,
+   "examples": [],
+   "copied_4grams": 0.27,
+   "length_ratio": 0.91,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Love in an Elevator",
+   "source": "\"Love in an Elevator\" is a song performed by American rock band Aerosmith, written by Steven Tyler and Joe Perry. It was released in August 1989 as the lead single from their third album with Geffen Records, Pump, released the following month. It peaked at No. 5 on the US Billboard Hot 100 chart and reached No. 1 on the Billboard Album Rock Tracks chart. The Recording Industry Association of America (RIAA) certified the song gold.",
+   "output": "Q: When was \"Love in an Elevator\" released as a single?\nA: It was released in August 1989.\n\nQ: What chart position did the song reach on the Billboard Hot 100?\nA: It peaked at No. 5 on the US Billboard Hot 100 chart.\n\nQ: What certification did the song achieve on the RIAA?\nA: The RIAA certified the song gold.",
+   "invented_numbers": 0,
+   "numbers": 4,
+   "examples": [],
+   "copied_4grams": 0.26,
+   "length_ratio": 0.8,
+   "qa_pairs": 3
+  },
+  {
+   "title": "Elevator mechanic",
+   "source": "Mechanics in the United States make an average annual wage of US$109,910 as of 2025. It is one of the highest paying occupations that does not require a college degree. Elevator mechanic jobs are expected to grow 6% in the U.S. from 2025 to 2035. In San Francisco and New York City, where many elevators may be 100 years old or older, elevator technicians with expertise in antiquated systems are in high demand.",
+   "output": "Q: What is the average annual wage for mechanics in the United States as of 2025?\nA: The average annual wage for mechanics in the United States is US$109,910.\n\nQ: How many elevator jobs are expected to grow between 2025 and 2035?\nA: Elevator jobs are expected to grow 6% in the United States from 2025 to 2035.\n\nQ: What are the current demand conditions for elevator technicians in San Francisco and New York City?\nA: In those areas, many elevators are 100 years old or older, and there is a high demand for elevator technicians with expertise in antiquated systems.",
+   "invented_numbers": 0,
+   "numbers": 8,
+   "examples": [],
+   "copied_4grams": 0.2,
+   "length_ratio": 1.38,
+   "qa_pairs": 3
+  }
+ ]
+}

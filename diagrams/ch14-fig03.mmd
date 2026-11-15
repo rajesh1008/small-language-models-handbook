@@ -1,0 +1,7 @@
+flowchart TB
+    subgraph W[One packed window of 512 tokens]
+        direction LR
+        A[end of doc A] --> E1(EOT) --> B[doc B, whole] --> E2(EOT) --> C[start of doc C]
+    end
+    W --> M1[Causal mask only:<br/>B can attend to A,<br/>C can attend to A and B]
+    W --> M2[Document mask:<br/>each token attends within its own document;<br/>positions restart after each EOT]

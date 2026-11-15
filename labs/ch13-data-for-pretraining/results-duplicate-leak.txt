@@ -1,0 +1,9 @@
+145 articles: 18 held out as test; 127 in the pool, 237 documents after mirroring
+
+=== failure: random split ===
+validation docs whose article is also in train: 15/24
+val loss 1.137 | held-out test loss 1.438 | gap +0.301 | 1871s
+
+=== recovery: MinHash dedup, then split by cluster ===
+{'candidates': 301, 'confirmed': 288, 'clusters': 127, 'docs': 237}; true articles 127
+val loss 1.399 | held-out test loss 1.372 | gap -0.027 | 2078s

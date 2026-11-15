@@ -1,0 +1,19 @@
+predicted scores on test: min 0.54 median 1.26 max 2.13
+calibrated threshold: 1.65
+threshold 3.0: precision 0.00 recall 0.00 F1 0.00 | passes 0.0% (true rate 10.0%)
+threshold 2.5: precision 0.00 recall 0.00 F1 0.00 | passes 0.0% (true rate 10.0%)
+threshold 1.65: precision 0.31 recall 0.38 F1 0.34 | passes 12.5% (true rate 10.0%)
+Spearman rank correlation with the annotator: 0.63
+annotator score 0:  382 docs, Gopher rules pass 98%
+annotator score 1: 1678 docs, Gopher rules pass 100%
+annotator score 2:  683 docs, Gopher rules pass 100%
+annotator score 3:  211 docs, Gopher rules pass 100%
+annotator score 4:   46 docs, Gopher rules pass 100%
+most positive features: people, often, students, can, in the, of the, such, learning, which, such as, energy, by, water, however, important
+most negative features: my, our, your, we, me, game, you, clients, email, please, contact, free, perfect, fun, looking for
+Wikipedia HVAC/lifts     mean score 1.77 | share passing calibrated threshold: 63%
+FineWeb sample           mean score 1.21 | share passing calibrated threshold: 6%
+Fieldnote work orders    mean score 1.03 | share passing calibrated threshold: 0%
+probe 'real lesson': 1.35
+probe 'vocabulary only': 1.51
+probe 'work order': 0.93

@@ -1,0 +1,67 @@
+=== failure: WordPiece with an uncased BERT normaliser ===
+wordpiece-uncased-8192             round-trip 0.0% | unknown tokens 0.019% | tokens/word 1.45
+624 of 624 held-out texts do not survive encode -> decode. First difference:
+  original: 'Brachymetatarsia is a condition in which'
+  decoded:  'brachymetatarsia is a condition in which'
+  'R-410A'           -> 'r - 410a'
+  'Fault code E31.'  -> 'fault code e31.'
+  'Work order 48213' -> 'work order 48213'
+  'superheat 6 K'    -> 'superheat 6 k'
+  "Müller's café"    -> "muller ' s cafe"
+  'ΔT = 12 °C'       -> 'δt = 12 °c'
+
+=== recovery: byte-level BPE, NFC only, digits split ===
+bpe-bytelevel-8192                 round-trip 100.0% | unknown tokens 0.000% | tokens/word 1.60
+first-character check: unseen script -> 'Kälte 冷却 ✓'
+
+=== three algorithms, same text, same size ===
+bpe-8192 (cased)                   round-trip 100.0% | unknown tokens 0.000% | tokens/word 1.60
+    'R-410A'           ['R', '-', '4', '1', '0', 'A']
+    'Fault code E31.'  ['F', 'ault', 'Ġcode', 'ĠE', '3', '1', '.']
+    'Work order 48213' ['Work', 'Ġorder', 'Ġ4', '8', '2', '1', '3']
+    'superheat 6 K'    ['s', 'up', 'er', 'heat', 'Ġ6', 'ĠK']
+    "Müller's café"    ['M', 'Ã¼', 'll', 'er', "'s", 'Ġc', 'af', 'Ã©']
+    'ΔT = 12 °C'       ['Î', 'Ķ', 'T', 'Ġ=', 'Ġ1', '2', 'ĠÂ°', 'C']
+    '443682'           ['4', '4', '3', '6', '8', '2']
+    '<|endoftext|>'    ['<|endoftext|>']
+unigram-naive-8192 (cased)         round-trip 0.0% | unknown tokens 0.016% | tokens/word 2.03
+    'R-410A'           ['▁R', '▁', '-', '▁', '4', '▁', '1', '▁', '0', '▁A']
+    'Fault code E31.'  ['▁Faul', 't', '▁code', '▁E', '▁', '3', '▁', '1', '▁', '.']
+    'Work order 48213' ['▁Work', '▁order', '▁', '4', '▁', '8', '▁', '2', '▁', '1', '▁', '3']
+    'superheat 6 K'    ['▁super', 'heat', '▁', '6', '▁K']
+    "Müller's café"    ['▁M', 'ü', 'll', 'er', '▁', "'", 's', '▁ca', 'f', 'é']
+    'ΔT = 12 °C'       ['▁', 'Δ', 'T', '▁', '=', '▁', '1', '▁', '2', '▁°', '▁C']
+    '443682'           ['▁', '4', '▁', '4', '▁', '3', '▁', '6', '▁', '8', '▁', '2']
+    '<|endoftext|>'    ['<|endoftext|>']
+unigram-8192 (cased)               round-trip 99.0% | unknown tokens 0.021% | tokens/word 1.56
+    'R-410A'           ['▁R-', '4', '1', '0', 'A']
+    'Fault code E31.'  ['▁Faul', 't', '▁code', '▁E', '3', '1', '.']
+    'Work order 48213' ['▁Work', '▁order', '▁', '4', '8', '2', '1', '3']
+    'superheat 6 K'    ['▁super', 'heat', '▁', '6', '▁K']
+    "Müller's café"    ['▁M', 'ü', 'll', 'er', "'s", '▁ca', 'f', 'é']
+    'ΔT = 12 °C'       ['▁', 'Δ', 'T', '▁=', '▁', '1', '2', '▁°C']
+    '443682'           ['▁', '4', '4', '3', '6', '8', '2']
+    '<|endoftext|>'    ['<|endoftext|>']
+wordpiece-8192 (cased)             round-trip 0.2% | unknown tokens 0.021% | tokens/word 1.54
+    'R-410A'           ['R', '-', '41', '##0', '##A']
+    'Fault code E31.'  ['Fault', 'code', 'E31', '.']
+    'Work order 48213' ['Work', 'order', '48', '##21', '##3']
+    'superheat 6 K'    ['super', '##he', '##at', '6', 'K']
+    "Müller's café"    ['M', '##ü', '##ll', '##er', "'", 's', 'ca', '##f', '##é']
+    'ΔT = 12 °C'       ['Δ', '##T', '=', '12', '°C']
+    '443682'           ['44', '##36', '##8', '##2']
+    '<|endoftext|>'    ['<|endoftext|>']
+sentencepiece-unigram-8192 (bytes) round-trip 100.0% | tokens/word 1.62
+    'R-410A'           ['▁R', '-', '4', '1', '0', 'A']
+    'Fault code E31.'  ['▁Faul', 't', '▁code', '▁E', '3', '1', '.']
+    'Work order 48213' ['▁Work', '▁order', '▁', '4', '8', '2', '1', '3']
+    'superheat 6 K'    ['▁super', 'heat', '▁', '6', '▁K']
+    "Müller's café"    ['▁M', '<0xC3>', '<0xBC>', 'll', 'er', "'", 's', '▁c', 'af', 'é']
+    'ΔT = 12 °C'       ['▁', '<0xCE>', '<0x94>', 'T', '▁=', '▁', '1', '2', '▁°', 'C']
+    '443682'           ['▁', '4', '4', '3', '6', '8', '2']
+    '<|endoftext|>'    ['▁', '<|endoftext|>']
+{"bpe": {"web": 1.556, "wiki": 1.784, "notes": 1.533}, "unigram-naive": {"web": 1.91, "wiki": 2.312, "notes": 2.379}, "unigram": {"web": 1.516, "wiki": 1.73, "notes": 1.557}, "wordpiece": {"web": 1.517, "wiki": 1.692, "notes": 1.384}, "sentencepiece": {"web": 1.563, "wiki": 1.78, "notes": 1.69}}
+
+=== digits: merged versus split ===
+digits merged  7 different splits of 1,286 four-digit numbers; commonest [((2, 2), 611), ((1, 2, 1), 502), ((1, 1, 2), 84)]
+digits split   1 different splits of 1,286 four-digit numbers; commonest [((1, 1, 1, 1), 1286)]

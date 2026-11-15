@@ -1,0 +1,23 @@
+evaluation items: 127; distinct 8-grams indexed: 3,576
+source       docs     MB non-ascii  eval 8-gram hits  probe hits
+web          2721   7.57     0.29%                 0           0
+wiki          184   1.52     0.13%                 0           0
+notes        3000   0.50     0.00%                 0           0
+
+most repeated web lines after cleaning:
+    2 x Information contained on this page is provided by companies via press release distributed 
+    2 x Mashable (May 15, 2012) - Can Facebook Ads Ever Beat Google?
+    2 x Our new comment system is not supported in IE 7. Please upgrade your browser here.
+    2 x Separate names with a comma.
+    2 x Four other books were finalists for the award:
+most repeated Wikipedia lines:
+  179 x == References ==
+   99 x == See also ==
+   98 x == External links ==
+   44 x == History ==
+   22 x == Uses ==
+
+work orders: 3000 lines, 2996 distinct after masking digits; top template share 0.07%
+work-order vocabulary: 127 distinct words
+
+Wikipedia headings: 1785; empty (nothing before the next heading or the end): 317 in 178 articles; empty 'References' headings: 165

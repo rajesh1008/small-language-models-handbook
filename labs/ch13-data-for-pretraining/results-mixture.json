@@ -1,0 +1,32 @@
+[
+ {
+  "domain_fraction": 0.0,
+  "web": 2.281,
+  "wiki_hvac": 2.399,
+  "notes": 2.481
+ },
+ {
+  "domain_fraction": 0.05,
+  "web": 2.311,
+  "wiki_hvac": 2.431,
+  "notes": 2.297
+ },
+ {
+  "domain_fraction": 0.2,
+  "web": 2.333,
+  "wiki_hvac": 2.436,
+  "notes": 1.851
+ },
+ {
+  "domain_fraction": 0.5,
+  "web": 2.456,
+  "wiki_hvac": 2.547,
+  "notes": 1.218
+ },
+ {
+  "domain_fraction": 0.8,
+  "web": 2.738,
+  "wiki_hvac": 2.83,
+  "notes": 0.667
+ }
+]

@@ -1,0 +1,18 @@
+stateDiagram-v2
+    direction LR
+    [*] --> Noticed
+    Noticed --> Candidate : licence + card review
+    Noticed --> Rejected : licence excludes us
+    Candidate --> Ready : readiness checks pass
+    Candidate --> Rejected : template / stops / schema fail
+    Ready --> Shadow : bake-off, paired, within interval
+    Ready --> Rejected : clearly worse
+    Shadow --> Canary : a week of checks hold
+    Canary --> Live : canary metrics hold
+    Live --> Standby : replaced
+    Standby --> Live : rollback
+    Live --> Blocked : digest mismatch
+    Blocked --> Ready : rerun readiness + bake-off
+    Standby --> Retired
+    Rejected --> [*]
+    Retired --> [*]

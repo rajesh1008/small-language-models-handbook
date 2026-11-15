@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant R as synthetic_rephrase.py
+    participant W as Wikipedia cache
+    participant O as Ollama (local model)
+    participant C as Checker
+    participant J as results-synthetic.json
+    R->>W: passage of 70-140 words containing a number
+    R->>O: prompt: three Q/A pairs, only stated facts (T 0.7, seed 13)
+    O-->>R: rephrased text
+    R->>C: source + output
+    C->>C: numbers in output not in source
+    C->>C: share of copied 4-grams
+    C->>C: count of Q: lines
+    C-->>R: checks
+    R->>J: source, output, checks, model
+    Note over R,J: admit only outputs with no invented numbers and valid format

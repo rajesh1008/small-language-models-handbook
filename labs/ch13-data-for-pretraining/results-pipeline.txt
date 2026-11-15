@@ -1,0 +1,19 @@
+step             docs       chars    kept
+input            3000   9,169,032  100.0%
+normalise        3000   9,168,870  100.0%
+lines            3000   7,669,150   83.6%
+quality          2721   7,536,395   82.2%
+pii              2721   7,534,070   82.2%
+
+rejections by rule:
+  quality:word_count            224
+  quality:ellipsis_lines         38
+  quality:bullet_lines           10
+  quality:alpha_words             4
+  quality:stopwords               3
+PII replacements: 364 in 215 documents
+
+exact duplicates among survivors: 0
+near-duplicate stats: {'candidates': 0, 'confirmed': 0, 'clusters': 2721, 'docs': 2721}
+
+distinct hosts among survivors: 2616; most common: [('www.theguardian.com', 4), ('www.cnet.com', 4), ('articles.chicagotribune.com', 3)]

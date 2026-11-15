@@ -1,0 +1,8 @@
+1960 documents; tokens: median 378, p90 1564, max 27006; longer than 512: 40%
+truncating each document to 512 tokens discards 815,829 of 1,510,271 tokens (54%)
+pad, random order      batches  123 | padding  30.8%
+pad, length-sorted     batches  123 | padding   0.5%
+packed (concat+chunk)  windows 2949 | padding   0.0% | windows spanning a document boundary 46%
+best-fit packing       windows 2974 | padding   0.8% | documents split only when longer than 512
+failure: pads in the loss    train loss 0.540 | held-out loss, all positions 0.538 | real tokens only 0.844 | pad share of targets 36%
+recovery: pads masked        train loss 0.829 | held-out loss, all positions 3.932 | real tokens only 0.849 | pad share of targets 36%

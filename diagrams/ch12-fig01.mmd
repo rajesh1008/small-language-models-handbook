@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    participant B as bakeoff.py
+    participant Y as models.yaml
+    participant O as Ollama
+    participant H as Eval harness
+    participant J as bakeoff.json
+    B->>Y: read entry (options, think control, licence)
+    B->>O: show model
+    O-->>B: architecture, template source
+    loop 5 short prompts
+        B->>O: chat (num_predict 64)
+        O-->>B: reply + done_reason
+    end
+    Note over B: readiness = template source, stops
+    B->>H: run extraction on extract-v1 test split
+    H->>O: one request per item
+    H-->>B: per-item scores (items-model-extract.jsonl)
+    B->>H: run 40 routing messages
+    H-->>B: per-item teams (items-model-route.jsonl)
+    B->>O: ps (resident memory)
+    B->>J: extract rate + bootstrap interval, fields, lift recall, p50, p95, memory

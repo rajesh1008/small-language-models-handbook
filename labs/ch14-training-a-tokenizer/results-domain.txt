@@ -1,0 +1,23 @@
+tokenizer       web   wiki  notes   tokens/word on held-out text
+web-only      1.545  1.951  2.050
+mixture       1.556  1.784  1.533
+
+how each splits the domain terms (with a leading space, as in running text):
+  compressor     web-only 3 ['Ġcomp', 'ress', 'or']  | mixture 1 ['Ġcompressor']
+  contactor      web-only 2 ['Ġcontact', 'or']  | mixture 1 ['Ġcontactor']
+  superheat      web-only 3 ['Ġsuper', 'he', 'at']  | mixture 2 ['Ġsuper', 'heat']
+  refrigerant    web-only 2 ['Ġrefriger', 'ant']  | mixture 1 ['Ġrefrigerant']
+  condenser      web-only 3 ['Ġcond', 'ens', 'er']  | mixture 1 ['Ġcondenser']
+  evaporator     web-only 4 ['Ġev', 'ap', 'or', 'ator']  | mixture 1 ['Ġevaporator']
+  escalator      web-only 3 ['Ġesc', 'al', 'ator']  | mixture 1 ['Ġescalator']
+  thermostat     web-only 4 ['Ġthe', 'r', 'most', 'at']  | mixture 1 ['Ġthermostat']
+  R-410A         web-only 6 ['ĠR', '-', '4', '1', '0', 'A']  | mixture 6 ['ĠR', '-', '4', '1', '0', 'A']
+  chiller        web-only 2 ['Ġch', 'iller']  | mixture 1 ['Ġchiller']
+  recalibrated   web-only 4 ['Ġrec', 'al', 'ibr', 'ated']  | mixture 1 ['Ġrecalibrated']
+  hydraulic      web-only 5 ['Ġhy', 'd', 'ra', 'ul', 'ic']  | mixture 1 ['Ġhydraulic']
+single-token domain terms: {'web-only': 0, 'mixture': 10}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Qwen3 pieces per term: {'compressor': 1, 'contactor': 2, 'superheat': 2, 'refrigerant': 2, 'condenser': 2, 'evaporator': 2, 'escalator': 2, 'thermostat': 1, 'R-410A': 6, 'chiller': 2, 'recalibrated': 2, 'hydraulic': 1}
+added 9 tokens: vocabulary 151669 -> 151678; new embedding rows to train at d_model 1024: 9,216 parameters (x2 if untied)
+now: {'compressor': 1, 'contactor': 1, 'superheat': 1, 'refrigerant': 1, 'condenser': 1, 'evaporator': 1, 'escalator': 1, 'thermostat': 1, 'R-410A': 1, 'chiller': 1, 'recalibrated': 1, 'hydraulic': 1}

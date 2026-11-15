@@ -1,0 +1,27 @@
+{
+ "bpe": {
+  "web": 1.556,
+  "wiki": 1.784,
+  "notes": 1.533
+ },
+ "unigram-naive": {
+  "web": 1.91,
+  "wiki": 2.312,
+  "notes": 2.379
+ },
+ "unigram": {
+  "web": 1.516,
+  "wiki": 1.73,
+  "notes": 1.557
+ },
+ "wordpiece": {
+  "web": 1.517,
+  "wiki": 1.692,
+  "notes": 1.384
+ },
+ "sentencepiece": {
+  "web": 1.563,
+  "wiki": 1.78,
+  "notes": 1.69
+ }
+}

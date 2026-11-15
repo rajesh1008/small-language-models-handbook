@@ -1,0 +1,47 @@
+classDiagram
+    direction LR
+    class EvalSet {
+      name
+      version
+      schema_version
+      created
+      sha256
+    }
+    class EvalItem {
+      id = hash(task, text)
+      task
+      input
+      truth : dict
+      tags : list
+      source
+      provenance : dict
+      split : dev | test
+      review : status
+    }
+    class Manifest {
+      items
+      splits
+      sources
+      review
+      tags
+    }
+    class Rubric {
+      task
+      criteria : list
+    }
+    class Criterion {
+      id
+      question (yes/no)
+      pass_example
+      fail_example
+    }
+    class ScoreRecord {
+      evalset_sha256
+      system_config
+      results : per item
+    }
+    EvalSet "1" *-- "many" EvalItem
+    EvalSet "1" -- "1" Manifest
+    Rubric "1" *-- "many" Criterion
+    ScoreRecord --> EvalSet : scored on
+    ScoreRecord ..> Rubric : judged tasks

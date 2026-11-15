@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    participant N as Normaliser
+    participant S as Shingler
+    participant M as MinHasher
+    participant L as LSH index
+    participant D as Deduplicator
+    participant C as Cluster table
+    N->>S: cleaned text
+    S->>M: set of 5-word shingles
+    M-->>D: 128-value signature
+    D->>L: insert 32 bands x 4 rows
+    L-->>D: candidates sharing any band
+    loop each candidate
+        D->>D: estimate similarity from signatures
+        alt estimate >= 0.7
+            D->>C: union clusters
+        else below threshold
+            D->>D: discard candidate
+        end
+    end
+    C-->>D: representative for split

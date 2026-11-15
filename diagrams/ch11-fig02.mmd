@@ -1,0 +1,25 @@
+sequenceDiagram
+    autonumber
+    participant B as Builder
+    participant P as Slice plan
+    participant G as Generator model
+    participant V as Verifier (rules)
+    participant D as Dedup
+    participant R as Human reviewer
+    participant S as evalsets/ (items + manifest)
+    B->>P: next record + style (balanced over slices)
+    P-->>B: {equipment, depot, code, minutes, part}, "voice"
+    B->>G: write a message that states this record, in this style
+    G-->>B: message text
+    B->>V: check(message, record)
+    alt any check fails
+        V-->>B: reasons (e.g. "duration wrong")
+        B->>B: log and drop
+    else all checks pass
+        B->>D: compare with kept items (3-gram Jaccard)
+        D-->>B: keep or drop
+        B->>B: id = hash(text), tags, provenance, split
+    end
+    B->>R: sample for review
+    R-->>B: accepted / corrected / rejected
+    B->>S: write items.jsonl + manifest (sha256, counts)

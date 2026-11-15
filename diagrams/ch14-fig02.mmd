@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    participant S as train.py
+    participant T as Tokenizer
+    participant N as Normalizer + PreTokenizer
+    participant R as BpeTrainer
+    S->>T: train_from_iterator(corpus, trainer)
+    loop every document
+        T->>N: NFC, split, byte-map
+        N-->>R: pre-tokens
+        R->>R: count distinct pre-tokens
+    end
+    R->>R: seed vocab: specials + 256 byte symbols
+    loop until vocab_size
+        R->>R: count adjacent pairs (weighted by pre-token counts)
+        R->>R: merge most frequent pair, record merge
+    end
+    R-->>T: vocabulary + ordered merges
+    S->>T: held-out checks: round trip, fertility, specials
+    S->>S: save tokenizer.json with data snapshot hash

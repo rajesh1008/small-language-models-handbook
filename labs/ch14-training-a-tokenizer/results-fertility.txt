@@ -1,0 +1,24 @@
+train bytes: {'web': 7097596, 'wiki': 1379495, 'notes': 499219}
+{"name": "sparrow-bpe-512", "vocab": 512, "emb_share": 0.009170204001217918, "web_tpw": 2.917, "wiki_tpw": 3.349, "notes_tpw": 3.261, "web_bpt": 2.01, "wiki_bpt": 1.92, "notes_bpt": 1.9, "roundtrip": 1.0, "train_s": 4.3}
+{"name": "sparrow-bpe-1024", "vocab": 1024, "emb_share": 0.018173750998313958, "web_tpw": 2.353, "wiki_tpw": 2.749, "notes_tpw": 2.336, "web_bpt": 2.5, "wiki_bpt": 2.34, "notes_bpt": 2.66, "roundtrip": 1.0, "train_s": 5.2}
+{"name": "sparrow-bpe-2048", "vocab": 2048, "emb_share": 0.035698722306472135, "web_tpw": 2.011, "wiki_tpw": 2.359, "notes_tpw": 1.629, "web_bpt": 2.92, "wiki_bpt": 2.73, "notes_bpt": 3.81, "roundtrip": 1.0, "train_s": 6.0}
+{"name": "sparrow-bpe-4096", "vocab": 4096, "emb_share": 0.0689364996549809, "web_tpw": 1.745, "wiki_tpw": 2.023, "notes_tpw": 1.533, "web_bpt": 3.37, "wiki_bpt": 3.19, "notes_bpt": 4.05, "roundtrip": 1.0, "train_s": 5.5}
+{"name": "sparrow-bpe-8192", "vocab": 8192, "emb_share": 0.128981468360808, "web_tpw": 1.556, "wiki_tpw": 1.784, "notes_tpw": 1.533, "web_bpt": 3.78, "wiki_bpt": 3.61, "notes_bpt": 4.05, "roundtrip": 1.0, "train_s": 5.5}
+{"name": "sparrow-bpe-16384", "vocab": 16384, "emb_share": 0.22849173697789554, "web_tpw": 1.428, "wiki_tpw": 1.608, "notes_tpw": 1.533, "web_bpt": 4.11, "wiki_bpt": 4.01, "notes_bpt": 4.05, "roundtrip": 1.0, "train_s": 5.1}
+{"name": "sparrow-bpe-32768", "vocab": 32768, "emb_share": 0.37198742181203104, "web_tpw": 1.35, "wiki_tpw": 1.516, "notes_tpw": 1.533, "web_bpt": 4.35, "wiki_bpt": 4.25, "notes_bpt": 4.05, "roundtrip": 1.0, "train_s": 5.2}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"name": "gpt2", "vocab": 50257, "web_tpw": 1.308, "wiki_tpw": 1.498, "notes_tpw": 1.442, "web_bpt": 4.49, "wiki_bpt": 4.3, "notes_bpt": 4.3, "roundtrip": 1.0}
+{"name": "smollm2", "vocab": 49152, "web_tpw": 1.325, "wiki_tpw": 1.562, "notes_tpw": 1.739, "web_bpt": 4.43, "wiki_bpt": 4.13, "notes_bpt": 3.57, "roundtrip": 1.0}
+{"name": "qwen3", "vocab": 151669, "web_tpw": 1.269, "wiki_tpw": 1.542, "notes_tpw": 1.691, "web_bpt": 4.63, "wiki_bpt": 4.18, "notes_bpt": 3.67, "roundtrip": 1.0}
+
+tokenizer            vocab    web   wiki  notes  emb share
+sparrow-bpe-512        512   2.92   3.35   3.26       0.9%
+sparrow-bpe-1024      1024   2.35   2.75   2.34       1.8%
+sparrow-bpe-2048      2048   2.01   2.36   1.63       3.6%
+sparrow-bpe-4096      4096   1.75   2.02   1.53       6.9%
+sparrow-bpe-8192      8192   1.56   1.78   1.53      12.9%
+sparrow-bpe-16384    16384   1.43   1.61   1.53      22.8%
+sparrow-bpe-32768    32768   1.35   1.52   1.53      37.2%
+gpt2                 50257   1.31   1.50   1.44          -
+smollm2              49152   1.32   1.56   1.74          -
+qwen3               151669   1.27   1.54   1.69          -

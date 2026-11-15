@@ -1,0 +1,15 @@
+flowchart TD
+    S[Source snapshots] --> R[Rights and provenance gate]
+    R --> P[Parse and normalise]
+    P --> Q[Privacy and quality checks]
+    Q --> D[Duplicate graph]
+    E[Evaluation exclusion index] --> D
+    D --> A[Accepted records and assigned splits]
+    A --> M[Versioned mixture sampler]
+    M --> T[Train-only tokenizer fit]
+    M --> K[Tokenize and pack by split]
+    T --> K
+    R -. decisions .-> L[Audit ledger]
+    Q -. decisions .-> L
+    D -. decisions .-> L
+    K --> V[Versioned training snapshot]

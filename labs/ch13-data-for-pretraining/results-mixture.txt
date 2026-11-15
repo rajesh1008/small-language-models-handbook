@@ -1,0 +1,6 @@
+general 7,100,116 bytes | domain 1,336,728 bytes | steps 300 x 32 x 128 bytes
+domain   0% | web 2.281 | wiki_hvac 2.399 | notes 2.481 | 1048s
+domain   5% | web 2.311 | wiki_hvac 2.431 | notes 2.297 | 189s
+domain  20% | web 2.333 | wiki_hvac 2.436 | notes 1.851 | 189s
+domain  50% | web 2.456 | wiki_hvac 2.547 | notes 1.218 | 168s
+domain  80% | web 2.738 | wiki_hvac 2.830 | notes 0.667 | 131s

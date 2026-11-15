@@ -1,0 +1,17 @@
+{
+ "random_split": {
+  "val": 1.137,
+  "test": 1.438,
+  "leaked": 15,
+  "val_docs": 24,
+  "train_docs": 213
+ },
+ "dedup_cluster_split": {
+  "val": 1.399,
+  "test": 1.372,
+  "clusters": 127,
+  "true_articles": 127,
+  "val_docs": 13,
+  "train_docs": 114
+ }
+}

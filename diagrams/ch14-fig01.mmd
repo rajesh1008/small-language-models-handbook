@@ -1,0 +1,9 @@
+flowchart LR
+    T[Raw text] --> N[Normalizer<br/>NFC, optional lowercase]
+    N --> P[PreTokenizer<br/>split words, digits, punctuation<br/>byte-level mapping]
+    P --> M[Model<br/>BPE / Unigram / WordPiece<br/>vocabulary + merges or scores]
+    M --> PP[PostProcessor<br/>special tokens, templates]
+    PP --> I[Token ids]
+    I --> D[Decoder<br/>undo byte mapping, join pieces]
+    D --> T2[Text again]
+    A[Added and special tokens] -. matched first .-> M

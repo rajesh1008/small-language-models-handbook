@@ -1,0 +1,21 @@
+classDiagram
+    class Doc {
+      +str id
+      +str text
+      +str source
+      +dict meta
+    }
+    class Pipeline {
+      +list steps
+      +list funnel
+      +Counter rejected
+      +run(docs) list~Doc~
+      +report() str
+    }
+    class Step {
+      <<function>>
+      +__call__(Doc) Doc|str
+    }
+    Pipeline "1" o-- "*" Step : ordered
+    Step ..> Doc : transforms or rejects
+    Pipeline ..> Doc : records funnel

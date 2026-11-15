@@ -1,0 +1,15 @@
+  retry 1 after HTTPError
+  retry 2 after HTTPError
+{
+ "fetched": "2026-11-16 03:36 IST",
+ "wikipedia_articles": 184,
+ "wikidata_rows": 180,
+ "fineweb_docs": 3000,
+ "edu_annotations": 3000,
+ "licences": {
+  "wikipedia": "CC BY-SA 4.0",
+  "wikidata": "CC0 1.0",
+  "fineweb": "ODC-By 1.0 (plus Common Crawl terms of use)",
+  "edu_annotations": "ODC-By 1.0"
+ }
+}
