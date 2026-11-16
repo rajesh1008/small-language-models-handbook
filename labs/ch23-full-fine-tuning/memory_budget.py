@@ -4,7 +4,7 @@ Per parameter, with fp32 weights and AdamW: 4 bytes weight + 4 gradient + 8 opti
 With bf16 weights and fp32 master copy ("mixed precision"): 2 + 2 + 4 (master) + 8 = 16 as well; the saving
 is in activations, not in the per-parameter state.
 Activations depend on batch, length, width and layers; the estimate below is the usual rough upper bound
-for a transformer without checkpointing: bytes ~ batch * seq * width * layers * k, with k ~ 34 for fp32
+for a transformer without checkpointing: bytes ~ batch * seq * width * layers * k, with k ~ 34 as a rough coefficient
 (a deliberately rough planning coefficient; not an architecture-specific allocation measurement).
 
     python memory_budget.py

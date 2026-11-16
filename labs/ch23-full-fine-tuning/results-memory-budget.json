@@ -1,0 +1,38 @@
+[
+ {
+  "model": "150M-parameter example",
+  "params_M": 150,
+  "weights_grads_adam_GB": 2.4,
+  "activations_GB": 1.18,
+  "activations_checkpointed_GB": 0.19,
+  "total_GB": 3.58,
+  "total_checkpointed_GB": 2.59
+ },
+ {
+  "model": "360M-parameter example",
+  "params_M": 360,
+  "weights_grads_adam_GB": 5.76,
+  "activations_GB": 2.14,
+  "activations_checkpointed_GB": 0.32,
+  "total_GB": 7.9,
+  "total_checkpointed_GB": 6.08
+ },
+ {
+  "model": "800M-parameter example",
+  "params_M": 800,
+  "weights_grads_adam_GB": 12.8,
+  "activations_GB": 1.71,
+  "activations_checkpointed_GB": 0.27,
+  "total_GB": 14.51,
+  "total_checkpointed_GB": 13.07
+ },
+ {
+  "model": "1.7B-parameter example",
+  "params_M": 1700,
+  "weights_grads_adam_GB": 27.2,
+  "activations_GB": 3.99,
+  "activations_checkpointed_GB": 0.61,
+  "total_GB": 31.19,
+  "total_checkpointed_GB": 27.81
+ }
+]
