@@ -40,7 +40,7 @@ class LoopTests(unittest.TestCase):
     """A toy vocabulary of characters and a few multi-character pieces, with logits that prefer junk."""
     VOCAB = list('{}":, ') + list("abcdefghijklmnopqrstuvwxyz_E0123456789") + ['"equipment"', ': "', "null", "<stop>", "```", "\n"]
 
-    def run_loop(self, seed, max_candidates=None, grammar=FIELDNOTE):
+    def run_loop(self, seed, max_candidates=None, grammar=FIELDNOTE, filtered=False):
         rng = random.Random(seed)
         stop = self.VOCAB.index("<stop>")
 
@@ -50,8 +50,15 @@ class LoopTests(unittest.TestCase):
             lg[self.VOCAB.index("\n")] += 4
             return lg
         dec = lambda t: "" if t == stop else self.VOCAB[t]      # noqa: E731
+        vt = [dec(t) for t in range(len(self.VOCAB))] if filtered else None
         return constrained_greedy(step, dec, len(self.VOCAB), Matcher(grammar), stop, max_new=400,
-                                  max_candidates=max_candidates)
+                                  max_candidates=max_candidates, vocab_text=vt)
+
+    def test_first_char_filter_changes_cost_not_choice(self):
+        for seed in range(10):
+            a, b = self.run_loop(seed), self.run_loop(seed, filtered=True)
+            self.assertEqual(a[1], b[1])
+            self.assertLessEqual(b[2], a[2])
 
     def test_output_always_valid_and_parses(self):
         for seed in range(20):

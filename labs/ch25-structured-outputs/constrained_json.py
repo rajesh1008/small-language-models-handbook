@@ -108,23 +108,38 @@ class Matcher:
 
 
 def constrained_greedy(step_logits, decode_token, vocab_size: int, matcher: Matcher, stop_id: int,
-                       max_new: int = 80, max_candidates: int | None = None):
+                       max_new: int = 80, max_candidates: int | None = None, vocab_text: list[str] | None = None):
     """Generic loop. step_logits(ids) -> 1-D sequence of logits for the next token after the generated ids;
-    decode_token(id) -> its text. Returns (text, ids, checked) where checked counts candidate tests."""
+    decode_token(id) -> its text. Returns (text, ids, checked) where checked counts full candidate tests.
+
+    vocab_text (every token's text, decoded once) enables a first-character filter: a token whose first
+    character already makes the output invalid is skipped without a full check. Invalid prefixes stay invalid
+    whatever follows, so the filter never changes the choice, only the cost."""
     ids, text, checked = [], "", 0
+    first = None
+    if vocab_text is not None:
+        decode_token = vocab_text.__getitem__
+        first = [t[:1] for t in vocab_text]
+        chars = sorted(set(first) - {""})
     for _ in range(max_new):
         logits = step_logits(ids)
         if hasattr(logits, "argsort"):                       # a torch tensor: rank on the tensor, not in Python
-            order = logits.argsort(descending=True)[:max_candidates or vocab_size].tolist()
+            order = logits.argsort(descending=True).tolist()
         else:
-            order = sorted(range(vocab_size), key=lambda t: -float(logits[t]))[:max_candidates or vocab_size]
+            order = sorted(range(vocab_size), key=lambda t: -float(logits[t]))
+        if max_candidates:                                   # strict cap: give up after max_candidates tests
+            order = order[:max_candidates]
+        ok_first = None if first is None else {c for c in chars if matcher.check(text + c) != INVALID}
         chosen = None
         for t in order:
-            checked += 1
             if t == stop_id:
+                checked += 1
                 if matcher.check(text) == COMPLETE:
                     return text, ids, checked
                 continue
+            if ok_first is not None and first[t] not in ok_first:
+                continue
+            checked += 1
             piece = decode_token(t)
             if piece and matcher.check(text + piece) != INVALID:
                 chosen = t
@@ -138,22 +153,27 @@ def constrained_greedy(step_logits, decode_token, vocab_size: int, matcher: Matc
     return text, ids, checked
 
 
-def hf_constrained_extract(model, tok, messages, matcher=None, max_new=80, top=500):
-    """Constrained greedy extraction with a Hugging Face causal LM. Re-encodes the prompt each step (no cache):
-    slow, simple and exact. Returns the record text and the number of candidate tokens tested."""
+def hf_constrained_extract(model, tok, messages=None, matcher=None, max_new=80, top=None, prompt_ids=None):
+    """Constrained greedy extraction with a Hugging Face causal LM, using the KV cache (each step feeds only the
+    token chosen last). top=None walks the whole ranking, so the choice is always the most probable allowed token. Pass prompt_ids to use your own prompt format; otherwise the tokenizer's chat template.
+    Returns (record text, finished, candidates tested)."""
     import torch
     matcher = matcher or Matcher(FIELDNOTE)
-    prompt = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
-    base = tok(prompt, return_tensors="pt").input_ids[0].tolist()
+    if prompt_ids is None:
+        prompt_ids = tok(tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)).input_ids
     stop = tok.convert_tokens_to_ids("<|im_end|>")
+    state = {"past": None, "fed": 0}
 
     @torch.no_grad()
     def step(ids):
-        x = torch.tensor([base + ids])
-        return model(input_ids=x).logits[0, -1]
+        seq = list(prompt_ids) + ids
+        out = model(input_ids=torch.tensor([seq[state["fed"]:]]), past_key_values=state["past"], use_cache=True)
+        state["past"], state["fed"] = out.past_key_values, len(seq)
+        return out.logits[0, -1]
 
-    def dec(t):
-        return tok.decode([t])
+    if not hasattr(tok, "_vocab_text"):                   # decode every token once per tokenizer
+        tok._vocab_text = [tok.decode([t]) for t in range(len(tok))]
 
-    text, _, checked = constrained_greedy(step, dec, len(tok), matcher, stop, max_new=max_new, max_candidates=top)
-    return text, checked
+    text, ids, checked = constrained_greedy(step, None, len(tok), matcher, stop, max_new=max_new, max_candidates=top,
+                                            vocab_text=tok._vocab_text)
+    return text, matcher.check(text) == COMPLETE, checked
