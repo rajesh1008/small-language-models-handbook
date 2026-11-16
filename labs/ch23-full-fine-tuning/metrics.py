@@ -62,3 +62,19 @@ def paired_bootstrap(correct_a, correct_b, n=10000, seed=0):
     a_only = sum(x == 1 for x in d)
     b_only = sum(x == -1 for x in d)
     return sum(d) / k, stats[int(0.025 * n)], stats[int(0.975 * n) - 1], a_only, b_only
+
+
+def fit_temperature(logits, gold_idx, grid=None):
+    """Temperature scaling: choose T minimising the development NLL of softmax(logits / T).
+    One parameter, fitted on held-out data; it changes confidence, never the argmax."""
+    import math
+    grid = grid or [0.25 + 0.05 * i for i in range(96)]          # 0.25 .. 5.0
+
+    def nll(t):
+        tot = 0.0
+        for z, y in zip(logits, gold_idx):
+            m = max(v / t for v in z)
+            lse = m + math.log(sum(math.exp(v / t - m) for v in z))
+            tot += lse - z[y] / t
+        return tot / len(logits)
+    return min(grid, key=nll)

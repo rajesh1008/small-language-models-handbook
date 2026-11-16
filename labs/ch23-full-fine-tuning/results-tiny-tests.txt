@@ -6,8 +6,9 @@ test_encoder_full_update (test_tiny.TinyTests.test_encoder_full_update) ... ok
 test_metrics (test_tiny.TinyTests.test_metrics) ... ok
 test_overlap (test_tiny.TinyTests.test_overlap) ... ok
 test_schedule_and_budget (test_tiny.TinyTests.test_schedule_and_budget) ... ok
+test_temperature (test_tiny.TinyTests.test_temperature) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.102s
+Ran 6 tests in 0.027s
 
 OK
