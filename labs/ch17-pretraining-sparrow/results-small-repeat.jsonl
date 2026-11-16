@@ -1,0 +1,31 @@
+{"step": 0, "loss": 9.7526, "lr": 3e-05, "grad_norm": 1.539, "skipped": false, "tokens_per_s": 2202, "bpb_web": 3.3743, "bpb_notes": 3.5552, "bpb_train": 3.4162}
+{"step": 50, "loss": 7.4227, "lr": 0.00153, "grad_norm": 0.677, "skipped": false, "tokens_per_s": 2048}
+{"step": 100, "loss": 6.5905, "lr": 0.003, "grad_norm": 0.618, "skipped": false, "tokens_per_s": 2207, "bpb_web": 2.4191, "bpb_notes": 2.6526, "bpb_train": 2.3556}
+{"step": 150, "loss": 6.2085, "lr": 0.003, "grad_norm": 0.557, "skipped": false, "tokens_per_s": 1786}
+{"step": 200, "loss": 6.0451, "lr": 0.003, "grad_norm": 0.514, "skipped": false, "tokens_per_s": 2086, "bpb_web": 2.2516, "bpb_notes": 2.6333, "bpb_train": 2.1242}
+{"step": 250, "loss": 5.7067, "lr": 0.003, "grad_norm": 0.524, "skipped": false, "tokens_per_s": 1902}
+{"step": 300, "loss": 5.9409, "lr": 0.003, "grad_norm": 0.519, "skipped": false, "tokens_per_s": 2271, "bpb_web": 2.1872, "bpb_notes": 2.7344, "bpb_train": 1.9834}
+{"step": 350, "loss": 5.6669, "lr": 0.003, "grad_norm": 0.503, "skipped": false, "tokens_per_s": 2265}
+{"step": 400, "loss": 5.2806, "lr": 0.003, "grad_norm": 0.536, "skipped": false, "tokens_per_s": 2535, "bpb_web": 2.1681, "bpb_notes": 2.841, "bpb_train": 1.8723}
+{"step": 450, "loss": 5.1898, "lr": 0.003, "grad_norm": 0.558, "skipped": false, "tokens_per_s": 2232}
+{"step": 500, "loss": 4.8576, "lr": 0.003, "grad_norm": 0.615, "skipped": false, "tokens_per_s": 2527, "bpb_web": 2.1445, "bpb_notes": 2.8883, "bpb_train": 1.7511}
+{"step": 550, "loss": 4.6096, "lr": 0.003, "grad_norm": 0.61, "skipped": false, "tokens_per_s": 2278}
+{"step": 600, "loss": 4.8528, "lr": 0.003, "grad_norm": 0.543, "skipped": false, "tokens_per_s": 2608, "bpb_web": 2.1425, "bpb_notes": 2.9252, "bpb_train": 1.6545}
+{"step": 650, "loss": 4.568, "lr": 0.003, "grad_norm": 0.545, "skipped": false, "tokens_per_s": 2227}
+{"step": 700, "loss": 4.7666, "lr": 0.003, "grad_norm": 0.568, "skipped": false, "tokens_per_s": 2451, "bpb_web": 2.1457, "bpb_notes": 2.9706, "bpb_train": 1.6054}
+{"step": 750, "loss": 4.8496, "lr": 0.003, "grad_norm": 0.632, "skipped": false, "tokens_per_s": 2109}
+{"step": 800, "loss": 4.2857, "lr": 0.003, "grad_norm": 0.588, "skipped": false, "tokens_per_s": 2493, "bpb_web": 2.1589, "bpb_notes": 2.9796, "bpb_train": 1.5306}
+{"step": 850, "loss": 4.461, "lr": 0.003, "grad_norm": 0.636, "skipped": false, "tokens_per_s": 2094}
+{"step": 900, "loss": 4.565, "lr": 0.003, "grad_norm": 0.696, "skipped": false, "tokens_per_s": 2493, "bpb_web": 2.1643, "bpb_notes": 2.9255, "bpb_train": 1.4434}
+{"step": 950, "loss": 4.1414, "lr": 0.003, "grad_norm": 0.64, "skipped": false, "tokens_per_s": 2132}
+{"step": 1000, "loss": 3.7217, "lr": 0.003, "grad_norm": 0.63, "skipped": false, "tokens_per_s": 2228, "bpb_web": 2.1881, "bpb_notes": 2.9758, "bpb_train": 1.4051}
+{"step": 1050, "loss": 4.0297, "lr": 0.003, "grad_norm": 0.685, "skipped": false, "tokens_per_s": 1872}
+{"step": 1100, "loss": 3.851, "lr": 0.003, "grad_norm": 0.687, "skipped": false, "tokens_per_s": 1943, "bpb_web": 2.2075, "bpb_notes": 3.0343, "bpb_train": 1.3233}
+{"step": 1150, "loss": 3.8094, "lr": 0.003, "grad_norm": 0.759, "skipped": false, "tokens_per_s": 2388}
+{"step": 1200, "loss": 3.856, "lr": 0.003, "grad_norm": 0.72, "skipped": false, "tokens_per_s": 2532, "bpb_web": 2.2465, "bpb_notes": 3.0237, "bpb_train": 1.2488}
+{"step": 1250, "loss": 3.6257, "lr": 0.00255, "grad_norm": 0.731, "skipped": false, "tokens_per_s": 2368}
+{"step": 1300, "loss": 3.6777, "lr": 0.0021, "grad_norm": 0.742, "skipped": false, "tokens_per_s": 2652, "bpb_web": 2.2517, "bpb_notes": 3.1232, "bpb_train": 1.1605}
+{"step": 1350, "loss": 2.8799, "lr": 0.00165, "grad_norm": 0.738, "skipped": false, "tokens_per_s": 2399}
+{"step": 1400, "loss": 2.8546, "lr": 0.0012, "grad_norm": 0.737, "skipped": false, "tokens_per_s": 2514, "bpb_web": 2.2742, "bpb_notes": 3.1547, "bpb_train": 1.0045}
+{"step": 1450, "loss": 2.7858, "lr": 0.00075, "grad_norm": 0.712, "skipped": false, "tokens_per_s": 2181}
+{"step": 1499, "loss": 2.5156, "lr": 0.000309, "grad_norm": 0.719, "skipped": false, "tokens_per_s": 2400, "bpb_web": 2.2849, "bpb_notes": 3.1583, "bpb_train": 0.9342}

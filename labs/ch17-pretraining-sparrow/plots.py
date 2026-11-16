@@ -11,7 +11,7 @@ plt.rcParams.update({"font.size": 13, "axes.spines.top": False, "axes.spines.rig
 
 
 def rows(name):
-    return [json.loads(l) for l in (HERE / "runs" / f"{name}.jsonl").read_text().splitlines() if l.strip()]
+    return [json.loads(l) for l in (HERE / f"results-{name}.jsonl").read_text().splitlines() if l.strip()]
 
 
 def tokens_per_step(name):
@@ -42,7 +42,7 @@ def pilot():
 def repeat():
     fig, ax = plt.subplots(figsize=(9, 6), dpi=300)
     for name, c in [("small-repeat", "#b5321f"), ("small-full", "#1f5fa8")]:
-        p = HERE / "runs" / f"{name}.jsonl"
+        p = HERE / f"results-{name}.jsonl"
         if not p.exists():
             continue
         ev = [x for x in rows(name) if "bpb_web" in x]

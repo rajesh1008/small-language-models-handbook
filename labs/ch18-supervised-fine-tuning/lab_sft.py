@@ -106,6 +106,9 @@ def main():
         rows = train(model, train_ex, SFTConfig(steps=a.steps, batch_size=8, lr=5e-5, warmup=20, eval_every=50, log=str(log)),
                      pad_id, evaluate=ev, replay=replay, replay_frac=0.25 if replay else 0.0)
     train_s = time.time() - t0
+    (HERE / f"results-curve-{name}.json").write_text(json.dumps(rows, indent=1))
+    if name in ("masked", "replay"):          # kept for the off-task test and the GGUF export (not committed)
+        model.save_pretrained(HERE / "runs" / f"{name}-model"); tok.save_pretrained(HERE / "runs" / f"{name}-model")
     items = load(ROOT / "evalsets" / "extract-v1.jsonl", "test")
     model.config.use_cache = True
     per_item, summ = extraction(model, tok, items, stop_id)

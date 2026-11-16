@@ -13,3 +13,4 @@ labs/ch14-training-a-tokenizer/tok-*.json
 labs/ch16-the-training-loop/runs-resume/
 labs/ch17-pretraining-sparrow/data/
 *.safetensors
+labs/ch18-supervised-fine-tuning/runs/*-model/
