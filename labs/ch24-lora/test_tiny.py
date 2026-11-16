@@ -55,6 +55,15 @@ class T(unittest.TestCase):
         adapt(m, "lora", 2, 4, False, "qv", False)
         self.assertEqual(adapter_bytes(m), 2 * trainable(m)[0])
 
+    def test_sweep_series_filters_and_sorts(self):
+        from plots24 import sweep_series
+        row = lambda r, rs, v="lora", t="all", q=False: {"rank": r, "rslora": rs, "variant": v, "targets": t,  # noqa: E731
+                                                       "qlora": q, "complete": 0.0, "end": {"bpb_web": 0.0}}
+        s = sweep_series([row(16, False), row(4, False), row(4, True), row(8, False, "dora"), row(8, False, t="qv"),
+                          row(8, False, q=True)])
+        self.assertEqual([p[0] for p in s["LoRA, alpha = 2r"]], [4, 16])
+        self.assertEqual([p[0] for p in s["rsLoRA, alpha = r"]], [4])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -25,7 +25,7 @@ import torch
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(ROOT / "labs/ch18-supervised-fine-tuning"))
+sys.path.append(str(ROOT / "labs/ch18-supervised-fine-tuning"))   # appended so its plots.py cannot shadow this lab's
 from sparrow.adapt.lora import LoRALinear, apply_lora, merge_all, trainable  # noqa: E402
 from sparrow.adapt.nf4 import quantise_model  # noqa: E402
 
