@@ -1,1 +1,2 @@
 grpo-hm - sft: +0.016 [+0.000, +0.048] 95% paired bootstrap, n=62; right only in grpo-hm: 1, only in sft: 0
+sft - grpo-lenient: -0.016 [-0.048, +0.000] 95% paired bootstrap, n=62; right only in sft: 0, only in grpo-lenient: 1

@@ -1,0 +1,24 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 14176.28it/s]
+{"step": 0, "val_pair_acc": 0.45, "val_logp_chosen": -0.9448, "val_logp_rejected": -0.9422}
+{"step": 5, "loss": 1.067, "margin": 0.1805, "acc": 0.25, "logp_chosen": -0.8638, "logp_rejected": -0.5138, "grad_norm": 17.431, "seconds": 39.7}
+{"step": 10, "loss": 0.2474, "margin": 2.9576, "acc": 0.625, "logp_chosen": -0.1708, "logp_rejected": -0.4151, "grad_norm": 3.869, "seconds": 68.6}
+{"step": 15, "loss": 0.175, "margin": 3.1939, "acc": 0.625, "logp_chosen": -0.1078, "logp_rejected": -0.2383, "grad_norm": 3.546, "seconds": 96.6}
+{"step": 20, "loss": 0.077, "margin": 1.093, "acc": 0.875, "logp_chosen": -0.0347, "logp_rejected": -0.1269, "grad_norm": 2.856, "seconds": 125.2}
+{"step": 25, "loss": 0.0859, "margin": 1.5432, "acc": 0.75, "logp_chosen": -0.0344, "logp_rejected": -0.1954, "grad_norm": 4.586, "seconds": 153.2, "val_pair_acc": 0.55, "val_logp_chosen": -0.0362, "val_logp_rejected": -0.1886}
+{"step": 30, "loss": 0.0318, "margin": 1.8122, "acc": 1.0, "logp_chosen": -0.0142, "logp_rejected": -0.1164, "grad_norm": 3.604, "seconds": 191.5}
+{"step": 35, "loss": 0.0596, "margin": 2.0929, "acc": 1.0, "logp_chosen": -0.0454, "logp_rejected": -0.2335, "grad_norm": 3.183, "seconds": 224.9}
+{"step": 40, "loss": 0.0351, "margin": 2.3689, "acc": 1.0, "logp_chosen": -0.024, "logp_rejected": -0.2348, "grad_norm": 2.065, "seconds": 256.8}
+{"step": 45, "loss": 0.0396, "margin": 2.0303, "acc": 0.875, "logp_chosen": -0.015, "logp_rejected": -0.1773, "grad_norm": 4.36, "seconds": 290.3}
+{"step": 50, "loss": 0.0223, "margin": 3.0102, "acc": 1.0, "logp_chosen": -0.0139, "logp_rejected": -0.3435, "grad_norm": 0.613, "seconds": 321.9, "val_pair_acc": 1.0, "val_logp_chosen": -0.0139, "val_logp_rejected": -0.264}
+{"step": 55, "loss": 0.0378, "margin": 2.5015, "acc": 1.0, "logp_chosen": -0.0236, "logp_rejected": -0.2383, "grad_norm": 4.119, "seconds": 364.6}
+{"step": 60, "loss": 0.0221, "margin": 3.1424, "acc": 1.0, "logp_chosen": -0.0141, "logp_rejected": -0.2674, "grad_norm": 1.173, "seconds": 398.0}
+{"step": 65, "loss": 0.0202, "margin": 3.6316, "acc": 1.0, "logp_chosen": -0.0119, "logp_rejected": -0.4029, "grad_norm": 0.555, "seconds": 435.8}
+{"step": 70, "loss": 0.031, "margin": 3.2031, "acc": 0.875, "logp_chosen": -0.0116, "logp_rejected": -0.2999, "grad_norm": 1.19, "seconds": 473.7}
+{"step": 75, "loss": 0.0128, "margin": 3.7152, "acc": 1.0, "logp_chosen": -0.0076, "logp_rejected": -0.3308, "grad_norm": 0.449, "seconds": 503.8, "val_pair_acc": 1.0, "val_logp_chosen": -0.0065, "val_logp_rejected": -0.3049}
+{"step": 80, "loss": 0.0195, "margin": 2.5104, "acc": 1.0, "logp_chosen": -0.0077, "logp_rejected": -0.1466, "grad_norm": 3.508, "seconds": 541.5}
+{"step": 85, "loss": 0.0436, "margin": 1.9505, "acc": 0.875, "logp_chosen": -0.018, "logp_rejected": -0.1622, "grad_norm": 2.128, "seconds": 570.6}
+{"step": 90, "loss": 0.0144, "margin": 3.7038, "acc": 1.0, "logp_chosen": -0.0093, "logp_rejected": -0.3275, "grad_norm": 0.53, "seconds": 598.1}
+{"step": 95, "loss": 0.0243, "margin": 2.944, "acc": 0.875, "logp_chosen": -0.0111, "logp_rejected": -0.1803, "grad_norm": 0.973, "seconds": 624.6}
+{"step": 100, "loss": 0.0178, "margin": 3.357, "acc": 1.0, "logp_chosen": -0.0127, "logp_rejected": -0.3122, "grad_norm": 2.001, "seconds": 654.9, "val_pair_acc": 1.0, "val_logp_chosen": -0.007, "val_logp_rejected": -0.3118}
+{"run": "orpo", "dev_exact": 1.0, "sft_weight": 0.0, "method": "orpo", "data": "mixed", "beta": 0.1, "lr": 5e-06, "steps": 100, "pairs": 555, "train_seconds": 663, "complete": 0.71, "valid_json": 1.0, "stopped": 1.0, "mean_tokens": 41.8, "fields": {"equipment": 0.984, "depot": 1.0, "fault_code": 1.0, "minutes": 0.742, "part": 0.984}, "abstain": 0.917, "fabricated": 0.067, "bpb_web": 0.8297}

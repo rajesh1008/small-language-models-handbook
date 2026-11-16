@@ -1,0 +1,25 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7418.53it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10692.33it/s]
+{"step": 0, "val_pair_acc": 0.45, "val_logp_chosen": -0.9448, "val_logp_rejected": -0.9422}
+{"step": 5, "loss": 1.3439, "margin": 3.044, "acc": 0.75, "logp_chosen": -0.8814, "logp_rejected": -0.5287, "grad_norm": 18.53, "seconds": 53.9}
+{"step": 10, "loss": 0.7612, "margin": -7.6241, "acc": 0.375, "logp_chosen": -0.1837, "logp_rejected": -0.478, "grad_norm": 2.84, "seconds": 94.0}
+{"step": 15, "loss": 0.7273, "margin": -12.9424, "acc": 0.375, "logp_chosen": -0.1191, "logp_rejected": -0.296, "grad_norm": 2.376, "seconds": 130.4}
+{"step": 20, "loss": 0.548, "margin": -0.2878, "acc": 0.5, "logp_chosen": -0.0455, "logp_rejected": -0.1165, "grad_norm": 2.684, "seconds": 166.4}
+{"step": 25, "loss": 0.362, "margin": 21.0936, "acc": 0.75, "logp_chosen": -0.0307, "logp_rejected": -0.1736, "grad_norm": 2.107, "seconds": 201.8, "val_pair_acc": 0.55, "val_logp_chosen": -0.0368, "val_logp_rejected": -0.1649}
+{"step": 30, "loss": 0.6354, "margin": -16.0406, "acc": 0.375, "logp_chosen": -0.019, "logp_rejected": -0.1068, "grad_norm": 2.316, "seconds": 250.9}
+{"step": 35, "loss": 0.4151, "margin": 14.2523, "acc": 0.625, "logp_chosen": -0.0259, "logp_rejected": -0.1939, "grad_norm": 2.055, "seconds": 287.4}
+{"step": 40, "loss": 0.3998, "margin": 15.3086, "acc": 0.625, "logp_chosen": -0.0139, "logp_rejected": -0.2336, "grad_norm": 1.34, "seconds": 321.9}
+{"step": 45, "loss": 0.6196, "margin": -10.9726, "acc": 0.375, "logp_chosen": -0.0151, "logp_rejected": -0.1865, "grad_norm": 1.232, "seconds": 357.9}
+{"step": 50, "loss": 0.3752, "margin": 24.3704, "acc": 0.625, "logp_chosen": -0.0096, "logp_rejected": -0.4112, "grad_norm": 0.344, "seconds": 395.9, "val_pair_acc": 0.975, "val_logp_chosen": -0.009, "val_logp_rejected": -0.3163}
+{"step": 55, "loss": 0.2808, "margin": 34.8973, "acc": 0.75, "logp_chosen": -0.0139, "logp_rejected": -0.3036, "grad_norm": 2.035, "seconds": 438.0}
+{"step": 60, "loss": 0.3835, "margin": 20.0023, "acc": 0.625, "logp_chosen": -0.0085, "logp_rejected": -0.3472, "grad_norm": 0.721, "seconds": 476.2}
+{"step": 65, "loss": 0.2593, "margin": 41.4908, "acc": 0.75, "logp_chosen": -0.0089, "logp_rejected": -0.5112, "grad_norm": 0.648, "seconds": 518.0}
+{"step": 70, "loss": 0.3188, "margin": 31.7545, "acc": 0.75, "logp_chosen": -0.0097, "logp_rejected": -0.4222, "grad_norm": 0.505, "seconds": 552.5}
+{"step": 75, "loss": 0.2613, "margin": 39.014, "acc": 0.75, "logp_chosen": -0.0054, "logp_rejected": -0.4604, "grad_norm": 0.346, "seconds": 588.1, "val_pair_acc": 0.975, "val_logp_chosen": -0.006, "val_logp_rejected": -0.4229}
+{"step": 80, "loss": 0.7242, "margin": -23.6717, "acc": 0.25, "logp_chosen": -0.0098, "logp_rejected": -0.1805, "grad_norm": 1.763, "seconds": 630.4}
+{"step": 85, "loss": 0.5555, "margin": -1.7273, "acc": 0.375, "logp_chosen": -0.0168, "logp_rejected": -0.2214, "grad_norm": 0.891, "seconds": 672.5}
+{"step": 90, "loss": 0.4821, "margin": 12.4744, "acc": 0.5, "logp_chosen": -0.0071, "logp_rejected": -0.4444, "grad_norm": 0.284, "seconds": 711.8}
+{"step": 95, "loss": 0.5471, "margin": -0.3807, "acc": 0.5, "logp_chosen": -0.0091, "logp_rejected": -0.2621, "grad_norm": 0.358, "seconds": 751.0}
+{"step": 100, "loss": 0.2608, "margin": 40.0662, "acc": 0.75, "logp_chosen": -0.0078, "logp_rejected": -0.4679, "grad_norm": 1.107, "seconds": 789.6, "val_pair_acc": 1.0, "val_logp_chosen": -0.0048, "val_logp_rejected": -0.4376}
+{"run": "kto", "dev_exact": 1.0, "sft_weight": 1.0, "method": "kto", "data": "mixed", "beta": 0.1, "lr": 5e-06, "steps": 100, "pairs": 555, "train_seconds": 797, "complete": 0.71, "valid_json": 1.0, "stopped": 1.0, "mean_tokens": 41.8, "fields": {"equipment": 0.984, "depot": 1.0, "fault_code": 1.0, "minutes": 0.742, "part": 0.984}, "abstain": 0.983, "fabricated": 0.017, "bpb_web": 0.8299}

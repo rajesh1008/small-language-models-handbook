@@ -1,0 +1,18 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11344.98it/s]
+{"step": 10, "loss": 0.8647, "seconds": 35.1}
+{"step": 20, "loss": 0.1576, "seconds": 56.4}
+{"step": 30, "loss": 0.0332, "seconds": 77.6}
+{"step": 40, "loss": 0.045, "seconds": 99.3}
+{"step": 50, "loss": 0.0275, "seconds": 121.6}
+{"step": 60, "loss": 0.0465, "seconds": 142.2}
+{"step": 70, "loss": 0.032, "seconds": 164.8}
+{"step": 80, "loss": 0.0026, "seconds": 187.0}
+{"step": 90, "loss": 0.0067, "seconds": 209.3}
+{"step": 100, "loss": 0.0167, "seconds": 232.0}
+{"step": 110, "loss": 0.0037, "seconds": 255.6}
+{"step": 120, "loss": 0.0071, "seconds": 277.0}
+{"step": 130, "loss": 0.0023, "seconds": 305.7}
+{"step": 140, "loss": 0.0085, "seconds": 330.8}
+{"step": 150, "loss": 0.0095, "seconds": 360.1}
+{"run": "prune10-sft", "removed": [2, 3, 6, 7, 9, 12, 13, 14, 16, 17], "layers": 20, "params": 99114048, "heal": "sft", "which": "low", "steps": 150, "heal_seconds": 360, "complete": 0.581, "valid_json": 1.0, "stopped": 1.0, "mean_tokens": 41.8, "fields": {"equipment": 0.968, "depot": 1.0, "fault_code": 1.0, "minutes": 0.629, "part": 0.903}, "bpb_web": 1.6136, "p50_s": 0.82}

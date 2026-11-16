@@ -1,0 +1,19 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10619.48it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10966.98it/s]
+{"step": 10, "loss": 4.2064, "kl": 6.4093, "ce": 2.0035, "seconds": 33.3}
+{"step": 20, "loss": 0.6745, "kl": 1.0937, "ce": 0.2554, "seconds": 67.3}
+{"step": 30, "loss": 0.1818, "kl": 0.3361, "ce": 0.0275, "seconds": 99.5}
+{"step": 40, "loss": 0.1497, "kl": 0.2551, "ce": 0.0442, "seconds": 131.5}
+{"step": 50, "loss": 0.1153, "kl": 0.2076, "ce": 0.0231, "seconds": 164.9}
+{"step": 60, "loss": 0.107, "kl": 0.1683, "ce": 0.0457, "seconds": 201.2}
+{"step": 70, "loss": 0.0772, "kl": 0.1291, "ce": 0.0253, "seconds": 233.4}
+{"step": 80, "loss": 0.0526, "kl": 0.1011, "ce": 0.0041, "seconds": 264.1}
+{"step": 90, "loss": 0.047, "kl": 0.0873, "ce": 0.0066, "seconds": 297.4}
+{"step": 100, "loss": 0.0523, "kl": 0.0876, "ce": 0.0171, "seconds": 329.1}
+{"step": 110, "loss": 0.0394, "kl": 0.0738, "ce": 0.0049, "seconds": 363.1}
+{"step": 120, "loss": 0.0383, "kl": 0.0704, "ce": 0.0061, "seconds": 396.3}
+{"step": 130, "loss": 0.0321, "kl": 0.0618, "ce": 0.0023, "seconds": 429.0}
+{"step": 140, "loss": 0.0405, "kl": 0.0733, "ce": 0.0078, "seconds": 464.8}
+{"step": 150, "loss": 0.0345, "kl": 0.0619, "ce": 0.0071, "seconds": 499.2}
+{"run": "prune10-kd", "removed": [2, 3, 6, 7, 9, 12, 13, 14, 16, 17], "layers": 20, "params": 99114048, "heal": "kd", "which": "low", "steps": 150, "heal_seconds": 499, "complete": 0.581, "valid_json": 1.0, "stopped": 1.0, "mean_tokens": 41.8, "fields": {"equipment": 0.952, "depot": 1.0, "fault_code": 1.0, "minutes": 0.677, "part": 0.887}, "bpb_web": 1.6499, "p50_s": 0.82}
