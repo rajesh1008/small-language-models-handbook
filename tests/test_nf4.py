@@ -61,3 +61,12 @@ def test_merge_and_pissa_refuse_quantised_base():
         layer.merge()
     with pytest.raises(TypeError):
         LoRALinear(NF4Linear(nn.Linear(16, 8)), r=2, variant="pissa")
+
+
+def test_apply_lora_finds_quantised_layers():
+    from sparrow.adapt.lora import apply_lora
+    from sparrow.adapt.nf4 import quantise_model
+    m = nn.Sequential()
+    m.add_module("q_proj", nn.Linear(16, 16))
+    assert quantise_model(m, ("q_proj",)) == 1
+    assert apply_lora(m, targets=("q_proj",), r=2) == ["q_proj"]

@@ -12,6 +12,10 @@ import math
 import torch
 import torch.nn as nn
 
+from sparrow.adapt.nf4 import NF4Linear
+
+ADAPTABLE = (nn.Linear, NF4Linear)     # a QLoRA base is an NF4Linear
+
 
 class LoRALinear(nn.Module):
     def __init__(self, base: nn.Linear, r: int = 8, alpha: float = 16.0, dropout: float = 0.0,
@@ -81,13 +85,14 @@ class LoRALinear(nn.Module):
 
 
 def apply_lora(model: nn.Module, targets=("q_proj", "v_proj"), **kw) -> list[str]:
-    """Replace every nn.Linear whose attribute name is in `targets` with a LoRALinear. Freezes everything else."""
+    """Replace every nn.Linear (or NF4Linear) whose attribute name is in `targets` with a LoRALinear.
+    Freezes everything else."""
     for p in model.parameters():
         p.requires_grad_(False)
     replaced = []
     for name, module in list(model.named_modules()):
         for child_name, child in list(module.named_children()):
-            if isinstance(child, nn.Linear) and child_name in targets:
+            if isinstance(child, ADAPTABLE) and child_name in targets:
                 setattr(module, child_name, LoRALinear(child, **kw))
                 replaced.append(f"{name}.{child_name}" if name else child_name)
     return replaced
