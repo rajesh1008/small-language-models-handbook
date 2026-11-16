@@ -43,7 +43,7 @@ class T(unittest.TestCase):
             for _ in range(15):
                 loss = m(self.ids, labels=self.ids).loss
                 opt.zero_grad(); loss.backward(); opt.step()
-                losses.append(float(loss))
+                losses.append(float(loss.detach()))
             self.assertLess(losses[-1], losses[0], (variant, q))
             if not q:
                 before = m(self.ids).logits.detach()
@@ -63,6 +63,43 @@ class T(unittest.TestCase):
                           row(8, False, q=True)])
         self.assertEqual([p[0] for p in s["LoRA, alpha = 2r"]], [4, 16])
         self.assertEqual([p[0] for p in s["rsLoRA, alpha = r"]], [4])
+
+    def _trained(self, variant="lora", rslora=False):
+        m = tiny()
+        adapt(m, variant, 2, 4, rslora, "all", False)
+        for n, p in m.named_parameters():
+            if n.endswith((".A", ".B", ".m")):
+                torch.nn.init.normal_(p, std=0.05)          # stand-in for training: nonzero factors
+        return m
+
+    def test_merged_export_is_a_plain_model_with_same_outputs(self):
+        from export_adapter import merged
+        from lab_lora import adapter_state
+        for variant in ("lora", "dora"):
+            m = self._trained(variant)
+            ref = m(self.ids).logits.detach()
+            state = {k: v.float() for k, v in adapter_state(m).items()}
+            out = merged(tiny(), state, TARGETS["all"], r=2, alpha=4, variant=variant)
+            self.assertFalse(any(hasattr(x, "merged") for x in out.modules()))
+            # bf16 storage of the factors costs a little precision
+            self.assertLess(float((out(self.ids).logits - ref).abs().max()), 2e-2, variant)
+
+    def test_peft_layout_loads_in_peft(self):
+        try:
+            from peft import PeftModel
+        except ImportError:
+            self.skipTest("peft not installed (run with /home/box/venvs/peft/bin/python)")
+        import tempfile
+        from export_adapter import write_peft
+        from lab_lora import adapter_state
+        for rs in (False, True):
+            m = self._trained(rslora=rs)
+            ref = m(self.ids).logits.detach()
+            with tempfile.TemporaryDirectory() as d:
+                write_peft({k: v.float() for k, v in adapter_state(m).items()}, d, base="tiny", r=2, alpha=4,
+                           targets=TARGETS["all"], rslora=rs)
+                pm = PeftModel.from_pretrained(tiny(), d).eval()
+                self.assertLess(float((pm(self.ids).logits - ref).abs().max()), 2e-2, rs)
 
 
 if __name__ == "__main__":
