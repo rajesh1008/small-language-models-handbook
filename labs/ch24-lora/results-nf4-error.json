@@ -1,0 +1,49 @@
+{
+ "src": "HuggingFaceTB/SmolLM2-135M",
+ "block": 64,
+ "matrices": 210,
+ "by_projection": {
+  "down": {
+   "uniform4": 0.1062,
+   "nf4": 0.0936,
+   "nf4_dq": 0.0937,
+   "bits_dq": 4.127
+  },
+  "gate": {
+   "uniform4": 0.1045,
+   "nf4": 0.0932,
+   "nf4_dq": 0.0933,
+   "bits_dq": 4.127
+  },
+  "up": {
+   "uniform4": 0.104,
+   "nf4": 0.093,
+   "nf4_dq": 0.0931,
+   "bits_dq": 4.127
+  },
+  "k": {
+   "uniform4": 0.1076,
+   "nf4": 0.0942,
+   "nf4_dq": 0.0943,
+   "bits_dq": 4.1319
+  },
+  "o": {
+   "uniform4": 0.1038,
+   "nf4": 0.0931,
+   "nf4_dq": 0.0932,
+   "bits_dq": 4.1318
+  },
+  "q": {
+   "uniform4": 0.1083,
+   "nf4": 0.0945,
+   "nf4_dq": 0.0946,
+   "bits_dq": 4.1318
+  },
+  "v": {
+   "uniform4": 0.1094,
+   "nf4": 0.0947,
+   "nf4_dq": 0.0947,
+   "bits_dq": 4.1319
+  }
+ }
+}

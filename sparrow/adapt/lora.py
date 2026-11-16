@@ -28,6 +28,7 @@ class LoRALinear(nn.Module):
         self.A = nn.Parameter(torch.empty(r, in_f, dtype=base.weight.dtype, device=base.weight.device))
         self.B = nn.Parameter(torch.zeros(out_f, r, dtype=base.weight.dtype, device=base.weight.device))
         if variant == "pissa":
+            self._writable_base("PiSSA initialisation (run it before quantising: quantise the residual)")
             self._pissa_init()
         else:
             nn.init.kaiming_uniform_(self.A, a=math.sqrt(5))      # same default as nn.Linear; B = 0 keeps dW = 0
@@ -35,6 +36,10 @@ class LoRALinear(nn.Module):
             # magnitude per output row, initialised to the base weight's row norms so W' = W at the start
             self.m = nn.Parameter(base.weight.detach().norm(dim=1, keepdim=True).clone())
         self.merged = False
+
+    def _writable_base(self, what):
+        if not isinstance(getattr(self.base, "weight", None), nn.Parameter):
+            raise TypeError(f"{what} needs a full-precision base weight; this base is quantised")
 
     @torch.no_grad()
     def _pissa_init(self):
@@ -70,6 +75,7 @@ class LoRALinear(nn.Module):
     def merge(self):
         """Fold the adapter into the base weight, so inference costs nothing extra. Irreversible for DoRA."""
         if not self.merged:
+            self._writable_base("merge (dequantise into an nn.Linear first)")
             self.base.weight.copy_(self.weight())
             self.merged = True
 
