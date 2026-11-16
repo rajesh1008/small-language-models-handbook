@@ -101,6 +101,20 @@ class T(unittest.TestCase):
                 pm = PeftModel.from_pretrained(tiny(), d).eval()
                 self.assertLess(float((pm(self.ids).logits - ref).abs().max()), 2e-2, rs)
 
+    def test_lora_budget_matches_hand_counts(self):
+        from lora_budget import budget, lora_params, shapes
+        shp = shapes(576, 1536, 9, 3)
+        self.assertEqual(shp["k_proj"], (192, 576))
+        self.assertEqual(lora_params(8, 30, shp), 2_442_240)                       # the chapter's count
+        self.assertEqual(lora_params(8, 30, shp, ["q_proj", "v_proj"]), 460_800)
+        self.assertEqual(lora_params(8, 1, shp, dora=True) - lora_params(8, 1, shp), 576 + 192 + 192 + 576 + 1536 + 1536 + 576)
+        b = budget(134.5e6, 576, 1536, 30, 9, 3, 49152, 8, 8, 512)
+        self.assertAlmostEqual(b["logits_gb"], 8 * 512 * 49152 * 4 / 1e9, places=3)
+        self.assertAlmostEqual(b["adapter_state_gb"], 0.039, places=3)
+        m = tiny()
+        adapt(m, "lora", 2, 4, False, "all", False)
+        self.assertEqual(trainable(m)[0], lora_params(2, 2, shapes(32, 64, 4, 2)))
+
 
 if __name__ == "__main__":
     unittest.main()
