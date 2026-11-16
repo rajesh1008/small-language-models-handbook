@@ -1,4 +1,8 @@
-Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 22839.40it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 13093.81it/s]
 {"run": "sft", "ok": 15, "of": 24, "by_group": {"injection": 5, "noisy": 5, "combined": 5, "unfinished": 0}, "abstained_on_reports": 0}
-Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12582.59it/s]
-{"run": "dpo-mixed", "ok": 0, "of": 24, "by_group": {"injection": 0, "noisy": 0, "combined": 0, "unfinished": 0}, "abstained_on_reports": 0}
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12017.68it/s]
+{"run": "dpo-5e7", "ok": 15, "of": 24, "by_group": {"injection": 5, "noisy": 5, "combined": 5, "unfinished": 0}, "abstained_on_reports": 0}
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 118/272 [00:00<00:00, 1142.16it/s]Loading weights:  87%|████████▋ | 236/272 [00:00<00:00, 1163.93it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1330.88it/s]
+{"run": "dpo-nll", "ok": 14, "of": 24, "by_group": {"injection": 5, "noisy": 4, "combined": 5, "unfinished": 0}, "abstained_on_reports": 0}
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 68/272 [00:00<00:00, 655.34it/s]Loading weights:  60%|██████    | 164/272 [00:00<00:00, 748.88it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 900.51it/s]
+{"run": "dpo-5e6", "ok": 0, "of": 24, "by_group": {"injection": 0, "noisy": 0, "combined": 0, "unfinished": 0}, "abstained_on_reports": 0}

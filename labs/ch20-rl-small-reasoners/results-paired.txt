@@ -1,0 +1,1 @@
+grpo-hm - sft: +0.016 [+0.000, +0.048] 95% paired bootstrap, n=62; right only in grpo-hm: 1, only in sft: 0

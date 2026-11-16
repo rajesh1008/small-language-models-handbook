@@ -1,0 +1,21 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8241.95it/s]
+{"step": 1, "reward": 0.75, "mean_len": 45.0, "groups_used": 3, "rollout_s": 16.3, "valid": 0.906, "minutes_ok": 0.656, "true_exact": 0.656, "numbers": 2.0, "grad_norm": 0.666, "surprisal": 0.0372, "seconds": 32.1}
+{"step": 2, "reward": 0.8438, "mean_len": 43.0, "groups_used": 1, "rollout_s": 11.2, "valid": 0.969, "minutes_ok": 0.812, "true_exact": 0.812, "numbers": 2.0, "grad_norm": 2.275, "surprisal": 0.042, "seconds": 46.9}
+{"step": 3, "reward": 0.5, "mean_len": 43.8, "groups_used": 3, "rollout_s": 13.7, "valid": 0.938, "minutes_ok": 0.469, "true_exact": 0.469, "numbers": 2.0, "grad_norm": 0.772, "surprisal": 0.0316, "seconds": 75.5}
+{"step": 4, "reward": 0.75, "mean_len": 45.2, "groups_used": 2, "rollout_s": 13.2, "valid": 0.938, "minutes_ok": 0.719, "true_exact": 0.719, "numbers": 2.0, "grad_norm": 0.654, "surprisal": 0.05, "seconds": 96.7}
+{"step": 5, "reward": 0.5625, "mean_len": 44.3, "groups_used": 3, "rollout_s": 13.4, "valid": 0.938, "minutes_ok": 0.531, "true_exact": 0.531, "numbers": 2.0, "grad_norm": 0.636, "surprisal": 0.0381, "seconds": 121.3}
+{"step": 6, "reward": 0.375, "mean_len": 44.7, "groups_used": 1, "rollout_s": 13.2, "valid": 0.938, "minutes_ok": 0.375, "true_exact": 0.375, "numbers": 2.0, "grad_norm": 1.066, "surprisal": 0.0366, "seconds": 138.4}
+{"step": 7, "reward": 0.4688, "mean_len": 43.9, "groups_used": 2, "rollout_s": 13.0, "valid": 0.969, "minutes_ok": 0.469, "true_exact": 0.469, "numbers": 2.0, "grad_norm": 0.821, "surprisal": 0.0353, "seconds": 158.1}
+{"step": 8, "reward": 0.2812, "mean_len": 42.4, "groups_used": 4, "rollout_s": 10.8, "valid": 1.0, "minutes_ok": 0.281, "true_exact": 0.281, "numbers": 2.0, "grad_norm": 0.86, "surprisal": 0.0338, "seconds": 182.8}
+{"step": 9, "reward": 0.5938, "mean_len": 43.7, "groups_used": 3, "rollout_s": 11.7, "valid": 0.969, "minutes_ok": 0.562, "true_exact": 0.562, "numbers": 2.0, "grad_norm": 0.599, "surprisal": 0.036, "seconds": 204.6}
+{"step": 10, "reward": 0.4062, "mean_len": 44.3, "groups_used": 3, "rollout_s": 11.5, "valid": 0.969, "minutes_ok": 0.375, "true_exact": 0.375, "numbers": 2.0, "grad_norm": 0.827, "surprisal": 0.0523, "seconds": 226.4}
+{"step": 11, "reward": 0.5, "mean_len": 42.8, "groups_used": 3, "rollout_s": 10.3, "valid": 1.0, "minutes_ok": 0.5, "true_exact": 0.5, "numbers": 2.0, "grad_norm": 0.664, "surprisal": 0.0424, "seconds": 248.0}
+{"step": 12, "reward": 0.625, "mean_len": 43.8, "groups_used": 3, "rollout_s": 12.2, "valid": 0.906, "minutes_ok": 0.594, "true_exact": 0.594, "numbers": 2.0, "grad_norm": 0.602, "surprisal": 0.0254, "seconds": 270.1}
+{"step": 13, "reward": 0.4375, "mean_len": 43.9, "groups_used": 4, "rollout_s": 11.4, "valid": 0.969, "minutes_ok": 0.406, "true_exact": 0.406, "numbers": 2.0, "grad_norm": 0.671, "surprisal": 0.0474, "seconds": 295.4}
+{"step": 14, "reward": 0.3438, "mean_len": 44.0, "groups_used": 4, "rollout_s": 10.9, "valid": 0.938, "minutes_ok": 0.312, "true_exact": 0.312, "numbers": 2.0, "grad_norm": 0.407, "surprisal": 0.0651, "seconds": 320.7}
+{"step": 15, "reward": 0.5938, "mean_len": 43.9, "groups_used": 3, "rollout_s": 13.3, "valid": 0.938, "minutes_ok": 0.594, "true_exact": 0.594, "numbers": 2.0, "grad_norm": 0.62, "surprisal": 0.0463, "seconds": 344.6}
+{"step": 16, "reward": 0.3438, "mean_len": 43.7, "groups_used": 4, "rollout_s": 12.6, "valid": 0.938, "minutes_ok": 0.312, "true_exact": 0.312, "numbers": 2.0, "grad_norm": 0.689, "surprisal": 0.0449, "seconds": 372.5}
+{"step": 17, "reward": 0.75, "mean_len": 43.2, "groups_used": 2, "rollout_s": 11.8, "valid": 0.969, "minutes_ok": 0.75, "true_exact": 0.75, "numbers": 2.0, "grad_norm": 1.092, "surprisal": 0.037, "seconds": 392.7}
+{"step": 18, "reward": 0.4688, "mean_len": 43.2, "groups_used": 3, "rollout_s": 11.9, "valid": 0.969, "minutes_ok": 0.438, "true_exact": 0.438, "numbers": 2.0, "grad_norm": 0.888, "surprisal": 0.0338, "seconds": 416.1}
+{"step": 19, "reward": 0.5625, "mean_len": 43.5, "groups_used": 4, "rollout_s": 12.0, "valid": 0.969, "minutes_ok": 0.562, "true_exact": 0.562, "numbers": 2.0, "grad_norm": 0.851, "surprisal": 0.0324, "seconds": 442.4}

@@ -1,2 +1,4 @@
 complete sft - dpo-5e6: +0.565 [+0.435, +0.677] n=62; only sft: 35, only dpo-5e6: 0
 abstain sft - dpo-5e6: +0.000 [+0.000, +0.000] n=60; only sft: 0, only dpo-5e6: 0
+complete sft - dpo-nll: +0.048 [-0.048, +0.145] n=62; only sft: 6, only dpo-nll: 3
+abstain sft - dpo-nll: -0.867 [-0.950, -0.783] n=60; only sft: 0, only dpo-nll: 52
