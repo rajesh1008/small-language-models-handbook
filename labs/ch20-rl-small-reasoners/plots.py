@@ -16,7 +16,7 @@ def roll(xs, k=10):
     return [sum(xs[max(0, i - k + 1):i + 1]) / len(xs[max(0, i - k + 1):i + 1]) for i in range(len(xs))]
 
 
-fig, (a, b) = plt.subplots(1, 2, figsize=(10, 4.2), dpi=300)
+fig, (a, b) = plt.subplots(1, 2, figsize=(9, 6), dpi=300)
 for run, label, c, ls in RUNS:
     p = HERE / "runs" / f"{run}.jsonl"
     if not p.exists():

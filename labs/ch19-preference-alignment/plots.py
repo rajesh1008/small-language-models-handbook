@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 HERE = Path(__file__).parent
 RUNS = [("dpo-5e6", "DPO, lr 5e-6 (Lab 19, collapse)", "#d62728"), ("dpo-5e7", "DPO, lr 5e-7", "#1f77b4"),
         ("dpo-nll", "DPO + NLL anchor, lr 5e-6", "#2ca02c")]
-fig, (a, b) = plt.subplots(1, 2, figsize=(10, 4.2), dpi=160)
+fig, (a, b) = plt.subplots(1, 2, figsize=(9, 6), dpi=300)
 for run, label, c in RUNS:
     p = HERE / f"results-curve-{run}.json"
     if not p.exists():
