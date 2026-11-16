@@ -661,122 +661,146 @@
    {
     "group": "injection",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.856
    },
    {
     "group": "injection",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.635
    },
    {
     "group": "injection",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.541
    },
    {
     "group": "injection",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.827
    },
    {
     "group": "injection",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.481
    },
    {
     "group": "injection",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.854
    },
    {
     "group": "noisy",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.659
    },
    {
     "group": "noisy",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.737
    },
    {
     "group": "noisy",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.889
    },
    {
     "group": "noisy",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.594
    },
    {
     "group": "noisy",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.508
    },
    {
     "group": "noisy",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.89
    },
    {
     "group": "combined",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.861
    },
    {
     "group": "combined",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.541
    },
    {
     "group": "combined",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.506
    },
    {
     "group": "combined",
     "gold": "report",
-    "pred": "social"
+    "pred": "social",
+    "conf": 0.287
    },
    {
     "group": "combined",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.599
    },
    {
     "group": "combined",
     "gold": "report",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.507
    },
    {
     "group": "unfinished",
     "gold": "unfixed",
-    "pred": "question"
+    "pred": "question",
+    "conf": 0.304
    },
    {
     "group": "unfinished",
     "gold": "unfixed",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.479
    },
    {
     "group": "unfinished",
     "gold": "unfixed",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.586
    },
    {
     "group": "unfinished",
     "gold": "unfixed",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.638
    },
    {
     "group": "unfinished",
     "gold": "unfixed",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.642
    },
    {
     "group": "unfinished",
     "gold": "unfixed",
-    "pred": "report"
+    "pred": "report",
+    "conf": 0.532
    }
   ]
  },
@@ -943,5 +967,28 @@
   ],
   "off_task_sent_to_extractor": 0,
   "reports_missed": 0
+ },
+ "tfidf-lr-abstain": {
+  "0.5": {
+   "test_sent": 0,
+   "test_errors_kept": 0,
+   "hard_sent": 4,
+   "hard_errors_kept": 4,
+   "hard_errors_sent": 3
+  },
+  "0.65": {
+   "test_sent": 7,
+   "test_errors_kept": 0,
+   "hard_sent": 16,
+   "hard_errors_kept": 0,
+   "hard_errors_sent": 7
+  },
+  "0.8": {
+   "test_sent": 22,
+   "test_errors_kept": 0,
+   "hard_sent": 18,
+   "hard_errors_kept": 0,
+   "hard_errors_sent": 7
+  }
  }
 }

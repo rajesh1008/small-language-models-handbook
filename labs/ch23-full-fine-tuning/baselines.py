@@ -44,7 +44,18 @@ def run():
     hp = clf.predict([r["text"] for r in hard])
     out["tfidf-lr-hard"]["by_group"] = {g: f"{sum(p == r['label'] for p, r in zip(hp, hard) if r['group'] == g)}/{sum(r['group'] == g for r in hard)}"
                                         for g in ("injection", "noisy", "combined", "unfinished")}
-    out["tfidf-lr-hard"]["predictions"] = [{"group": r["group"], "gold": r["label"], "pred": p} for r, p in zip(hard, hp)]
+    hc = clf.predict_proba([r["text"] for r in hard]).max(1)
+    tc = clf.predict_proba([r["text"] for r in te]).max(1)
+    tp_ = clf.predict([r["text"] for r in te])
+    out["tfidf-lr-hard"]["predictions"] = [{"group": r["group"], "gold": r["label"], "pred": str(p), "conf": round(float(c), 3)}
+                                           for r, p, c in zip(hard, hp, hc)]
+    out["tfidf-lr-abstain"] = {}
+    for th in (0.5, 0.65, 0.8):   # send to a dispatcher when confidence < th
+        out["tfidf-lr-abstain"][str(th)] = {
+            "test_sent": int((tc < th).sum()), "test_errors_kept": int(sum(c >= th and p != r["label"] for r, p, c in zip(te, tp_, tc))),
+            "hard_sent": int((hc < th).sum()),
+            "hard_errors_kept": int(sum(c >= th and p != r["label"] for r, p, c in zip(hard, hp, hc))),
+            "hard_errors_sent": int(sum(c < th and p != r["label"] for r, p, c in zip(hard, hp, hc)))}
     for k in ("majority", "duration", "tfidf-lr"):
         cm = out[k]["confusion"]
         r = LABELS.index("report")
@@ -55,6 +66,9 @@ def run():
         out[k]["reports_missed"] = fn
     (HERE / "results-baselines.json").write_text(json.dumps(out, indent=1))
     for k, v in out.items():
+        if "accuracy" not in v:
+            print(k, v)
+            continue
         print(k, {m: v[m] for m in ("accuracy", "macro_f1", "ece")}, {m: v.get(m) for m in ("off_task_sent_to_extractor", "reports_missed")})
     return out
 
