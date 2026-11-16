@@ -48,13 +48,41 @@ def bpb(model, tok, texts):
     return nats / math.log(2) / nbytes
 
 
-def extraction(model, tok, items, stop_id):
+def to_split(src, dst):
+    """Lab 18d: replace "minutes" with the duration as written, "hours" and "mins", so the model copies and code adds.
+    The split follows how the message wrote it: "145 minutes" -> 0 and 145; "2h25" or "2 hours 25 minutes" -> 2 and 25;
+    "2.5 hours" -> 2 and 30."""
+    style = {json.loads(l)["text"]: json.loads(l)["dur_style"] for l in (HERE / "generated.jsonl").read_text().splitlines()}
+    out = []
+    for e in load_jsonl(src):
+        rec = json.loads(e["messages"][2]["content"])
+        m = rec.pop("minutes")
+        h, r = (0, m) if style[e["messages"][1]["content"]] == "minutes" else divmod(m, 60)
+        rec = {**rec, "hours": h, "mins": r}
+        msgs = [dict(x) for x in e["messages"]]
+        msgs[0]["content"] = SPLIT_SYSTEM
+        msgs[2]["content"] = json.dumps(rec)
+        out.append({**e, "messages": msgs})
+    Path(dst).write_text("".join(json.dumps(x) + "\n" for x in out))
+
+
+SPLIT_SYSTEM = ("Extract the job record from the technician's message. Reply with JSON only, with the keys "
+                "equipment, depot, fault_code, part, hours and mins: the time on site as the message writes it, "
+                "whole hours and remaining minutes (both integers).")
+
+
+def extraction(model, tok, items, stop_id, split=False):
     rows = []
     for it in items:
-        msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": it.input}]
+        msgs = [{"role": "system", "content": SPLIT_SYSTEM if split else SYSTEM}, {"role": "user", "content": it.input}]
         t0 = time.time()
         text, stopped = generate(model, tok, msgs, max_new=72, stop_id=stop_id)
         rec = parse_record(text)
+        if split and rec is not None:            # code does the arithmetic
+            try:
+                rec["minutes"] = int(rec.get("hours", 0)) * 60 + int(rec.get("mins", 0))
+            except (TypeError, ValueError):
+                rec["minutes"] = None
         det = score(rec, it.truth)
         rows.append({"id": it.id, "output": text, "stopped": stopped, "valid": rec is not None,
                      "score": float(all(det.values())), "details": det, "tokens": len(tok.encode(text)),
@@ -82,11 +110,14 @@ def main():
     model.config.use_cache = False
     stop_id = tok.convert_tokens_to_ids("<|im_end|>")
     pad_id = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
+    if a.run == "split":
+        to_split(HERE / "sft-train.jsonl", HERE / "sft-train-split.jsonl"); to_split(HERE / "sft-val.jsonl", HERE / "sft-val-split.jsonl")
+    sfx = "-split" if a.run == "split" else ""
     mask = "none" if a.run == "unmasked" else "assistant"
     end = a.run != "noend"
-    train_ex = [render(e["messages"], tok, mask=mask, end_token=end) for e in load_jsonl(HERE / "sft-train.jsonl")][:a.train_n]
+    train_ex = [render(e["messages"], tok, mask=mask, end_token=end) for e in load_jsonl(HERE / f"sft-train{sfx}.jsonl")][:a.train_n]
     name = a.name or a.run
-    val_ex = [render(e["messages"], tok) for e in load_jsonl(HERE / "sft-val.jsonl")]   # always scored on assistant tokens
+    val_ex = [render(e["messages"], tok) for e in load_jsonl(HERE / f"sft-val{sfx}.jsonl")]   # always scored on assistant tokens
     web = web_texts(725, 32, 2000)
     replay = None
     if a.run == "replay":
@@ -111,7 +142,7 @@ def main():
         model.save_pretrained(HERE / "runs" / f"{name}-model"); tok.save_pretrained(HERE / "runs" / f"{name}-model")
     items = load(ROOT / "evalsets" / "extract-v1.jsonl", "test")
     model.config.use_cache = True
-    per_item, summ = extraction(model, tok, items, stop_id)
+    per_item, summ = extraction(model, tok, items, stop_id, split=a.run == "split")
     (HERE / f"items-{name}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in per_item))
     out = {"run": name, "model": MODEL, "steps": 0 if a.run == "base" else a.steps, "train_examples": len(train_ex),
            "target_fraction": round(frac_target, 3), "train_seconds": round(train_s), "start": rows[0], "end": rows[-1], **summ}

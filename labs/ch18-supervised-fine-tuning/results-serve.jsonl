@@ -1,0 +1,1 @@
+{"model": "fieldnote-smol135m-sft-masked", "size": "144 MB", "convert_seconds": 6, "create_seconds": 1, "gguf_mb": 144.8, "complete": 0.694, "p50_s": 0.26, "p95_s": 0.36, "n": 62}
