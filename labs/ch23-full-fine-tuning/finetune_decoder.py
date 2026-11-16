@@ -141,6 +141,7 @@ def main(argv=None):
     torch.set_num_threads(a.threads)
     d = a.data_dir
     tr, dev, te = jl(f"{d}/route-train.jsonl"), jl(f"{d}/route-dev.jsonl"), jl(f"{d}/route-test.jsonl")
+    hard = jl(f"{d}/route-hard.jsonl") if Path(f"{d}/route-hard.jsonl").exists() else []
     tok = AutoTokenizer.from_pretrained(a.model)
     if a.mode == "head":
         if tok.pad_token_id is None:
@@ -157,6 +158,10 @@ def main(argv=None):
     out = {"name": a.name, "model": a.model, "mode": a.mode, "lr": a.lr, "epochs": a.epochs,
            "params": sum(p.numel() for p in model.parameters()), "train_seconds": round(secs),
            "ms_per_message": round(1000 * test_secs / len(te), 1), "history": history, "test": report(gold, pred, conf)}
+    if hard:
+        hp, hc = predict(model, tok, hard, a.mode)
+        out["hard"] = report([r["label"] for r in hard], hp, hc)
+        out["hard"]["by_group"] = {g: sum(p == r["label"] for p, r in zip(hp, hard) if r["group"] == g) for g in ("injection", "noisy", "combined", "unfinished")}
     (Path(a.out_dir) / f"results-decoder-{a.name}.json").write_text(json.dumps(out, indent=1))
     (Path(a.out_dir) / f"items-decoder-{a.name}.jsonl").write_text(
         "".join(json.dumps({"text": r["text"], "gold": g, "pred": p, "conf": round(c, 4)}) + "\n"

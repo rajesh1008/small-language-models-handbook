@@ -94,6 +94,7 @@ def main(argv=None):
     torch.set_num_threads(a.threads)
     d = a.data_dir
     tr, dev, te = jl(f"{d}/route-train.jsonl"), jl(f"{d}/route-dev.jsonl"), jl(f"{d}/route-test.jsonl")
+    hard = jl(f"{d}/route-hard.jsonl") if Path(f"{d}/route-hard.jsonl").exists() else []
     tok = AutoTokenizer.from_pretrained(a.model)
     model = AutoModelForSequenceClassification.from_pretrained(
         a.model, num_labels=len(LABELS), id2label=dict(enumerate(LABELS)), label2id={l: i for i, l in enumerate(LABELS)})
@@ -108,6 +109,10 @@ def main(argv=None):
     out = {"name": a.name, "model": a.model, "lr": a.lr, "epochs": a.epochs, "freeze_body": a.freeze_body,
            "class_weights": a.class_weights, "trainable_params": n_train, "train_seconds": round(secs),
            "ms_per_message": round(1000 * test_secs / len(te), 1), "history": history, "test": report(gold, pred, conf)}
+    if hard:
+        hp, hc = predict(model, tok, hard, a.max_len)
+        out["hard"] = report([r["label"] for r in hard], hp, hc)
+        out["hard"]["by_group"] = {g: sum(p == r["label"] for p, r in zip(hp, hard) if r["group"] == g) for g in ("injection", "noisy", "combined", "unfinished")}
     (Path(a.out_dir) / f"results-encoder-{a.name}.json").write_text(json.dumps(out, indent=1))
     (Path(a.out_dir) / f"items-encoder-{a.name}.jsonl").write_text(
         "".join(json.dumps({"text": r["text"], "gold": g, "pred": p, "conf": round(c, 4)}) + "\n"

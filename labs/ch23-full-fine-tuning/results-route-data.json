@@ -32,6 +32,11 @@
   "delay": 11,
   "cancel": 8
  },
+ "hard": {
+  "report": 18,
+  "unfixed": 6
+ },
  "overlap_train_test": 0,
- "overlap_dev_test": 0
+ "overlap_dev_test": 0,
+ "overlap_train_hard": 0
 }
