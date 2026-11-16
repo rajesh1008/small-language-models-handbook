@@ -1,0 +1,5 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 14810.86it/s]
+{"step": 1, "reward": 0.6562, "mean_len": 45.0, "groups_used": 4, "rollout_s": 19.1, "valid": 0.906, "minutes_ok": 0.656, "others_ok": 0.906, "grad_norm": 0.643, "surprisal": 0.0338, "seconds": 42.5}
+{"step": 2, "reward": 0.8125, "mean_len": 43.0, "groups_used": 2, "rollout_s": 18.2, "valid": 0.969, "minutes_ok": 0.812, "others_ok": 0.969, "grad_norm": 1.251, "surprisal": 0.033, "seconds": 71.8}
+{"step": 3, "reward": 0.4688, "mean_len": 43.8, "groups_used": 4, "rollout_s": 23.3, "valid": 0.938, "minutes_ok": 0.469, "others_ok": 0.938, "grad_norm": 0.63, "surprisal": 0.0297, "seconds": 125.8}

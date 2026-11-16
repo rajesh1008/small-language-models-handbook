@@ -2,3 +2,4 @@ masked - unmasked: +0.129 [+0.032, +0.242] 95% paired bootstrap, n=62; right onl
 masked - noend: -0.065 [-0.145, +0.000] 95% paired bootstrap, n=62; right only in masked: 1, only in noend: 5
 masked - replay: +0.177 [+0.097, +0.274] 95% paired bootstrap, n=62; right only in masked: 11, only in replay: 0
 masked - masked-150: +0.065 [-0.048, +0.177] 95% paired bootstrap, n=62; right only in masked: 9, only in masked-150: 5
+masked - split: -0.258 [-0.387, -0.129] 95% paired bootstrap, n=62; right only in masked: 2, only in split: 18
