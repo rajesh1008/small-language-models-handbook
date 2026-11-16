@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant E as Experiment
+    participant M as Model
+    participant C as Checkpoint
+    participant X as Exporter
+    participant R as Runtime
+    E->>E: validate config and count parameters
+    E->>M: construct from config
+    M->>C: weights plus config plus training state
+    C->>X: weights and configuration
+    X->>R: translate supported fields and load weights
+    R->>R: score fixed token probe
+    R-->>E: compare logits with training reference
+    Note over E,R: refuse deployment if config fields are unsupported or probe differs

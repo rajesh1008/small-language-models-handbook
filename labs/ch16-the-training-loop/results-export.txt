@@ -1,0 +1,1 @@
+max logit difference 0.0 | head tied: True | checkpoint MB 9.9 | safetensors MB 3.3

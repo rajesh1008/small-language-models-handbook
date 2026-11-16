@@ -1,0 +1,16 @@
+{"variant": "baseline: SwiGLU, RMSNorm, tied, MHA 10:10", "seed": 0, "total": 1269920, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.625, "seconds": 114, "ms_per_step": 191, "params": 1269920}
+{"variant": "GELU MLP, ffn_mult 4 (same params)", "seed": 0, "total": 1274400, "mflops_per_token": 8.13, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.457, "seconds": 112, "ms_per_step": 187, "params": 1274400}
+{"variant": "LayerNorm", "seed": 0, "total": 1271360, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.494, "seconds": 85, "ms_per_step": 141, "params": 1271360}
+{"variant": "untied output head", "seed": 0, "total": 1310880, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.462, "seconds": 85, "ms_per_step": 141, "params": 1310880}
+{"variant": "QK-norm", "seed": 0, "total": 1270048, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.465, "seconds": 86, "ms_per_step": 144, "params": 1270048}
+{"variant": "GQA 10:2", "seed": 0, "total": 1106080, "mflops_per_token": 7.12, "kv_bytes_per_token_bf16": 512, "bits_per_byte": 2.505, "seconds": 80, "ms_per_step": 133, "params": 1106080}
+{"variant": "MQA 10:1", "seed": 0, "total": 1085600, "mflops_per_token": 7.0, "kv_bytes_per_token_bf16": 256, "bits_per_byte": 2.4, "seconds": 75, "ms_per_step": 126, "params": 1085600}
+{"variant": "MoE 4 experts, top-2", "seed": 0, "total": 3726240, "mflops_per_token": 13.02, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.292, "seconds": 131, "ms_per_step": 218, "params": 3726240}
+{"variant": "baseline: SwiGLU, RMSNorm, tied, MHA 10:10", "seed": 1, "total": 1269920, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.495, "seconds": 80, "ms_per_step": 133, "params": 1269920}
+{"variant": "GELU MLP, ffn_mult 4 (same params)", "seed": 1, "total": 1274400, "mflops_per_token": 8.13, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.485, "seconds": 81, "ms_per_step": 134, "params": 1274400}
+{"variant": "LayerNorm", "seed": 1, "total": 1271360, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.457, "seconds": 86, "ms_per_step": 144, "params": 1271360}
+{"variant": "untied output head", "seed": 1, "total": 1310880, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.535, "seconds": 97, "ms_per_step": 162, "params": 1310880}
+{"variant": "QK-norm", "seed": 1, "total": 1270048, "mflops_per_token": 8.1, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.501, "seconds": 113, "ms_per_step": 188, "params": 1270048}
+{"variant": "GQA 10:2", "seed": 1, "total": 1106080, "mflops_per_token": 7.12, "kv_bytes_per_token_bf16": 512, "bits_per_byte": 2.413, "seconds": 88, "ms_per_step": 147, "params": 1106080}
+{"variant": "MQA 10:1", "seed": 1, "total": 1085600, "mflops_per_token": 7.0, "kv_bytes_per_token_bf16": 256, "bits_per_byte": 2.507, "seconds": 84, "ms_per_step": 140, "params": 1085600}
+{"variant": "MoE 4 experts, top-2", "seed": 1, "total": 3726240, "mflops_per_token": 13.02, "kv_bytes_per_token_bf16": 2560, "bits_per_byte": 2.445, "seconds": 164, "ms_per_step": 273, "params": 3726240}

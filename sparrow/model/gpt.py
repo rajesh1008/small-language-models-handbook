@@ -9,7 +9,7 @@ from .config import SparrowConfig
 class Sparrow(nn.Module):
     def __init__(self, cfg: SparrowConfig):
         super().__init__()
-        self.cfg = cfg
+        self.cfg = cfg.validate() if hasattr(cfg, 'validate') else cfg
         self.tok_emb = nn.Embedding(cfg.vocab_size, cfg.d_model)
         self.pos_emb = None if cfg.rope else nn.Embedding(cfg.context_length, cfg.d_model)
         self.blocks = nn.ModuleList(Block(cfg) for _ in range(cfg.n_layers))

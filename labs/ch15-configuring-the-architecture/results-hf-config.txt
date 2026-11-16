@@ -1,0 +1,4 @@
+SmolLM2-135M: total 134,515,008 | non-embedding 106,203,456 | attention width 576 vs hidden 576
+  from_hf -> SparrowConfig, param_count total 134,515,008
+Qwen3-0.6B: total 596,049,920 | non-embedding 440,467,456 | attention width 2048 vs hidden 1024
+  from_hf refused: attention width 16 x 128 = 2048 differs from hidden_size 1024; SparrowConfig derives head_dim = d_model / n_heads and cannot represent this model

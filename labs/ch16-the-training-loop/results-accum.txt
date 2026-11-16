@@ -1,0 +1,5 @@
+real targets per micro-batch: [96, 320, 768, 1024]
+naive sum of means                   relative difference 4.90e+00 | cosine with full batch 0.6882
+mean of means (Chapter 5 fix)        relative difference 1.00e+00 | cosine with full batch 0.6882
+token-weighted sum / total tokens    relative difference 2.99e-07 | cosine with full batch 1.0001
+weight per token relative to the full batch: [5.75, 1.73, 0.72, 0.54]

@@ -1,0 +1,19 @@
+flowchart TB
+    subgraph G0[GPU 0]
+        S0[quarter of params,<br/>grads, Adam state]
+    end
+    subgraph G1[GPU 1]
+        S1[quarter of params,<br/>grads, Adam state]
+    end
+    subgraph G2[GPU 2]
+        S2[quarter of params,<br/>grads, Adam state]
+    end
+    subgraph G3[GPU 3]
+        S3[quarter of params,<br/>grads, Adam state]
+    end
+    S0 & S1 & S2 & S3 --> AG[all-gather layer k weights]
+    AG --> F[forward layer k on each GPU's own batch<br/>then free gathered weights]
+    F --> AG2[backward: all-gather layer k again]
+    AG2 --> RS[reduce-scatter gradients<br/>each GPU keeps its quarter]
+    RS --> U[each GPU updates only its quarter<br/>with its quarter of optimiser state]
+    U --> S0 & S1 & S2 & S3

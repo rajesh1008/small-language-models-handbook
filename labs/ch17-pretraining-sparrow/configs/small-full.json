@@ -1,0 +1,32 @@
+{
+ "model": {
+  "vocab_size": 16384,
+  "context_length": 256,
+  "d_model": 192,
+  "n_layers": 6,
+  "n_heads": 3,
+  "qk_norm": true
+ },
+ "train": {
+  "steps": 1500,
+  "micro_batch": 16,
+  "accum": 1,
+  "lr": 0.003,
+  "warmup": 100,
+  "schedule": "wsd",
+  "decay_frac": 0.2,
+  "precision": "bf16",
+  "z_loss": 0.0001,
+  "log_every": 50,
+  "ckpt_every": 500
+ },
+ "data": {
+  "train": "data/train.bin",
+  "slice_tokens": null
+ },
+ "eval": {
+  "every": 2,
+  "batches": 16,
+  "train_probe": true
+ }
+}

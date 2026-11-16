@@ -54,6 +54,9 @@ class Block(nn.Module):
         if cfg.mlp == "swiglu":
             hidden = int(cfg.ffn_mult * cfg.d_model)
             self.mlp = SwiGLU(cfg.d_model, hidden)
+        elif cfg.mlp == "moe":
+            from .moe import TopKMoE
+            self.mlp = TopKMoE(cfg.d_model, int(cfg.ffn_mult * cfg.d_model), cfg.n_experts, cfg.experts_k)
         else:
             self.mlp = GeluMLP(cfg.d_model, 4 * cfg.d_model)
         self.drop = nn.Dropout(cfg.dropout)

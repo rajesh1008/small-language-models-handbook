@@ -1,0 +1,14 @@
+{
+ "ddp_vs_single_grad_rel_diff": 1.3031929313456203e-07,
+ "ddp_ms_per_step_2x8": 171,
+ "single_ms_per_step_16": 543,
+ "fsdp_full_params": 819840,
+ "fsdp_local_params_rank0": 410432
+}
+model        GPUs      DDP   ZeRO-1   ZeRO-2   ZeRO-3   GiB per GPU, before activations
+sparrow-30m     1     0.48     0.48     0.48     0.48
+sparrow-30m     8     0.48     0.17     0.11     0.06
+Qwen3-1.7B      1    25.33    25.33    25.33    25.33
+Qwen3-1.7B      8    25.33     8.71     5.94     3.17
+7B              1   104.31   104.31   104.31   104.31
+7B              8   104.31    35.86    24.45    13.04

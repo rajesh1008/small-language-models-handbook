@@ -1,0 +1,13 @@
+{"layers": 1, "d_model": 320, "heads": 20, "non_embedding": 1229440, "seed": 0, "bits_per_byte": 2.481, "seconds": 66, "ms_per_step": 110, "params": 1311360}
+{"layers": 2, "d_model": 224, "heads": 14, "non_embedding": 1204896, "seed": 0, "bits_per_byte": 2.447, "seconds": 59, "ms_per_step": 99, "params": 1262240}
+{"layers": 4, "d_model": 160, "heads": 10, "non_embedding": 1228960, "seed": 0, "bits_per_byte": 2.618, "seconds": 73, "ms_per_step": 122, "params": 1269920}
+{"layers": 8, "d_model": 112, "heads": 7, "non_embedding": 1204336, "seed": 0, "bits_per_byte": 2.523, "seconds": 147, "ms_per_step": 244, "params": 1233008}
+{"layers": 12, "d_model": 96, "heads": 6, "non_embedding": 1329504, "seed": 0, "bits_per_byte": 2.503, "seconds": 107, "ms_per_step": 179, "params": 1354080}
+{"layers": 24, "d_model": 64, "heads": 4, "non_embedding": 1179712, "seed": 0, "bits_per_byte": 2.702, "seconds": 267, "ms_per_step": 444, "params": 1196096}
+{"layers": 1, "d_model": 320, "heads": 20, "non_embedding": 1229440, "seed": 1, "bits_per_byte": 2.506, "seconds": 47, "ms_per_step": 78, "params": 1311360}
+{"layers": 2, "d_model": 224, "heads": 14, "non_embedding": 1204896, "seed": 1, "bits_per_byte": 2.494, "seconds": 48, "ms_per_step": 81, "params": 1262240}
+{"layers": 4, "d_model": 160, "heads": 10, "non_embedding": 1228960, "seed": 1, "bits_per_byte": 2.495, "seconds": 68, "ms_per_step": 113, "params": 1269920}
+{"layers": 8, "d_model": 112, "heads": 7, "non_embedding": 1204336, "seed": 1, "bits_per_byte": 2.488, "seconds": 92, "ms_per_step": 153, "params": 1233008}
+{"layers": 12, "d_model": 96, "heads": 6, "non_embedding": 1329504, "seed": 1, "bits_per_byte": 2.913, "seconds": 175, "ms_per_step": 292, "params": 1354080}
+{"layers": 24, "d_model": 64, "heads": 4, "non_embedding": 1179712, "seed": 1, "bits_per_byte": 2.694, "seconds": 134, "ms_per_step": 223, "params": 1196096}
+QUEUE15 DONE

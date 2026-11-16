@@ -49,6 +49,9 @@ class CausalSelfAttention(nn.Module):
         self.v_proj = nn.Linear(cfg.d_model, self.n_kv * hd, bias=False)
         self.o_proj = nn.Linear(cfg.n_heads * hd, cfg.d_model, bias=False)
         self.drop = nn.Dropout(cfg.dropout)
+        if cfg.qk_norm:   # per-head RMS norm on q and k bounds attention logits (Chapter 16)
+            self.q_gain = nn.Parameter(torch.ones(hd))
+            self.k_gain = nn.Parameter(torch.ones(hd))
         if cfg.rope:
             cos, sin = rope_tables(hd, cfg.context_length)
             self.register_buffer("cos", cos, persistent=False)
@@ -60,6 +63,9 @@ class CausalSelfAttention(nn.Module):
         q = self.q_proj(x).view(B, T, self.n_heads, hd).transpose(1, 2)
         k = self.k_proj(x).view(B, T, self.n_kv, hd).transpose(1, 2)
         v = self.v_proj(x).view(B, T, self.n_kv, hd).transpose(1, 2)
+        if self.cfg.qk_norm:
+            q = q * q.pow(2).mean(-1, keepdim=True).add(1e-6).rsqrt() * self.q_gain
+            k = k * k.pow(2).mean(-1, keepdim=True).add(1e-6).rsqrt() * self.k_gain
         if self.cfg.rope:
             q, k = apply_rope(q, self.cos, self.sin), apply_rope(k, self.cos, self.sin)
         if self.n_kv != self.n_heads:  # grouped-query attention: share each K/V head

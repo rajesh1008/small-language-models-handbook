@@ -1,0 +1,5 @@
+{"model": {"preset": "sparrow-30m", "context_length": 256},
+ "train": {"steps": 6000, "micro_batch": 16, "accum": 2, "lr": 3e-3, "warmup": 200, "schedule": "wsd", "decay_frac": 0.2,
+           "optimizer": "adamw", "precision": "bf16", "z_loss": 1e-4, "ckpt_every": 250, "log_every": 50},
+ "data": {"train": "data/train.bin"},
+ "eval": {"every": 4, "batches": 16}}

@@ -1,0 +1,15 @@
+preset                     total  embedding  attention        mlp emb share  checked
+sparrow-tiny             819,840     32,768    262,144    523,776      4.0%      yes
+sparrow-notes          2,755,008     98,304    884,736  1,769,472      3.6%      yes
+sparrow-30m           32,258,432  6,291,456  7,079,936 18,874,368     19.5%      yes
+minimind-style-26m    25,301,504  3,276,800  5,242,880 16,773,120     13.0%      yes
+big-vocab-tiny        30,891,648 29,120,448    589,824  1,179,648     94.3%      yes
+
+variants of sparrow-30m
+variant                                 params  train GFLOP/token  KV KiB/token (bf16)
+as shipped (GQA 6:3, tied)          32,258,432              0.231                 12.0
+full multi-head attention (6:6)     34,617,728              0.245                 24.0
+multi-query attention (6:1)         30,685,568              0.222                  4.0
+untied output head                  38,549,888              0.231                 12.0
+MoE: 8 experts, top-2              164,428,160              0.345                 12.0
+MoE: 8 experts top-2, half width FFN  88,930,688              0.231                 12.0

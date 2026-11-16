@@ -1,0 +1,39 @@
+  train: row group 1/120, 1s
+  train: row group 21/120, 14s
+  train: row group 41/120, 28s
+  train: row group 61/120, 42s
+  train: row group 81/120, 55s
+  train: row group 101/120, 67s
+  val_web: row group 1/4, 1s
+{
+ "tokenizer": "tok-bpe-16384.json",
+ "eot": 0,
+ "source": "HuggingFaceFW/fineweb-edu sample/10BT 000_00000.parquet",
+ "train": {
+  "split": "train",
+  "docs": 180160,
+  "tokens": 143469322,
+  "bytes": 589700884,
+  "bytes_per_token": 4.11,
+  "dropped_overlap_with_ch13": 0,
+  "seconds": 81
+ },
+ "val_web": {
+  "split": "val_web",
+  "docs": 4000,
+  "tokens": 4757627,
+  "bytes": 19789966,
+  "bytes_per_token": 4.16,
+  "dropped_overlap_with_ch13": 0,
+  "seconds": 3
+ },
+ "val_notes": {
+  "split": "val_notes",
+  "docs": 2000,
+  "tokens": 83969,
+  "bytes": 332625,
+  "bytes_per_token": 3.961,
+  "dropped_overlap_with_ch13": 0,
+  "seconds": 0
+ }
+}

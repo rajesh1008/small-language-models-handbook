@@ -1,0 +1,4 @@
+{"lr": 0.003, "warmup": 0, "clipped_early": 0.14, "clipped_late": 0.01, "max_norm_early": 6.36, "median_norm_late": 0.54, "final_train": 2.0794, "held_out": 2.0442}
+{"lr": 0.003, "warmup": 40, "clipped_early": 0.58, "clipped_late": 0.0, "max_norm_early": 6.36, "median_norm_late": 0.674, "final_train": 1.9484, "held_out": 1.8742}
+{"lr": 0.01, "warmup": 0, "clipped_early": 0.08, "clipped_late": 0.0, "max_norm_early": 6.36, "median_norm_late": 0.335, "final_train": 2.2958, "held_out": 2.318}
+{"lr": 0.01, "warmup": 40, "clipped_early": 0.26, "clipped_late": 0.0, "max_norm_early": 6.36, "median_norm_late": 0.335, "final_train": 2.2245, "held_out": 2.1816}

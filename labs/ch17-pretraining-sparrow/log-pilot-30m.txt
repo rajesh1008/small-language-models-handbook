@@ -1,0 +1,2 @@
+{"data_check": {"max_id": 16383, "eot_in_head": 1663, "sample": " the right to life, liberty and the pursuit of happiness.<|endoftext|>Taking Play Seriously\nBy ROBIN"}}
+{"run": "pilot-30m", "params": 32258432, "non_embedding": 25966976, "tokens_per_step": 8192, "planned_tokens": 13107200, "train_tokens_available": 143469322, "gflop_per_token": 0.2029, "threads": 5}

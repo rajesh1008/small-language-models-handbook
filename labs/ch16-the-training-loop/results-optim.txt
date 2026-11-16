@@ -1,0 +1,6 @@
+{"run": "adamw cosine 600", "final_train": 1.751, "held_out": 1.7288, "seconds": 54}
+{"run": "muon cosine 600", "final_train": 1.5367, "held_out": 1.5156, "seconds": 62}
+{"run": "adamw wsd 600", "final_train": 1.6987, "held_out": 1.6845, "seconds": 49}
+{"run": "adamw wsd 375 (branch at 300)", "final_train": 1.7969, "held_out": 1.8483, "seconds": 31}
+{"run": "adamw cosine 375", "final_train": 1.8723, "held_out": 1.9072, "seconds": 33}
+QUEUE16 DONE

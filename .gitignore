@@ -10,3 +10,6 @@ labs/ch05-building-sparrow/runs-*/
 labs/ch06-inside-a-modern-small-model/runs-long/
 labs/ch13-data-for-pretraining/data/
 labs/ch14-training-a-tokenizer/tok-*.json
+labs/ch16-the-training-loop/runs-resume/
+labs/ch17-pretraining-sparrow/data/
+*.safetensors

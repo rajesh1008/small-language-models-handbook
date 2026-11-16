@@ -1,0 +1,6 @@
+gradient values: 819,840; median |g| 3.50e-05; smallest |g| 1.04e-10
+scale      1: flush to zero  0.07% | subnormal (lost precision) 64.74% | overflow 0.0000%
+scale  65536: flush to zero  0.00% | subnormal (lost precision)  0.00% | overflow 0.0000%
+fp32: 83 ms per step
+bf16: 59 ms per step
+fp16: 84 ms per step

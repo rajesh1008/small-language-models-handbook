@@ -1,0 +1,32 @@
+sequenceDiagram
+    autonumber
+    participant L as Loop
+    participant S as Schedule
+    participant D as Data stream
+    participant M as Model
+    participant SC as Loss scaler
+    participant O as Optimiser
+    participant C as Checkpoint
+    L->>S: lr_at(step)
+    S-->>L: learning rate
+    L->>O: set lr on every param group
+    L->>D: accum micro-batches (own generator)
+    D-->>L: (x, y) pairs, total real tokens N
+    loop each micro-batch
+        L->>M: forward under autocast
+        M-->>L: logits
+        L->>SC: scale((sum CE + z-loss) / N)
+        SC->>M: backward, gradients accumulate
+    end
+    L->>SC: unscale gradients
+    L->>L: global grad norm, clip, finite?
+    alt finite
+        L->>O: step
+    else NaN or inf
+        L->>L: skip step, record it
+    end
+    L->>SC: update scale
+    L->>L: log row
+    opt every ckpt_every steps
+        L->>C: save model, optimiser, scaler, RNG, history
+    end

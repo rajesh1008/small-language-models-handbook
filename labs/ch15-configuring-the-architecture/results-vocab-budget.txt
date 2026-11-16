@@ -1,0 +1,15 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1027134 > 131072). Running this sequence through the model will result in indexing errors
+  step 0 loss 11.939
+  step 100 loss 7.396
+  step 200 loss 6.130
+  step 300 loss 6.906
+  step 400 loss 6.383
+  step 500 loss 6.594
+{"run": "failure: big vocabulary, tiny body", "vocab": 151669, "d_model": 64, "n_layers": 2, "n_heads": 4, "params": 9805184, "embedding_share": 0.99, "train_flops_per_token": 58927488, "bytes_per_token": 4.52, "bits_per_byte": 1.845, "seconds": 1072, "ms_per_step": 1787}
+  step 0 loss 9.755
+  step 100 loss 6.608
+  step 200 loss 6.591
+  step 300 loss 5.582
+  step 400 loss 5.745
+  step 500 loss 5.510
+{"run": "recovery: 16K vocabulary, deeper body", "vocab": 16384, "d_model": 256, "n_layers": 7, "n_heads": 8, "params": 9699584, "embedding_share": 0.432, "train_flops_per_token": 59550720, "bytes_per_token": 4.17, "bits_per_byte": 1.894, "seconds": 425, "ms_per_step": 708}

@@ -1,0 +1,14 @@
+{"run": "failure: fp16, no loss scaling, lr 3e-2, no warm-up, no clip", "first_nan_step": 113, "skipped_steps": 0, "spikes": 0, "final_train_loss": 3.4182, "held_out_loss": null}
+instrument trace before the first NaN (largest |value| seen in the step's forward pass):
+  step  107 | attention score      561.0 | residual    63342.9 | logit        5.7
+  step  108 | attention score      565.5 | residual    66040.9 | logit        5.9
+  step  109 | attention score      623.5 | residual    66166.2 | logit        5.6
+  step  110 | attention score      640.5 | residual    66647.2 | logit        5.8
+  step  111 | attention score      581.5 | residual    68933.8 | logit        6.0
+  step  112 | attention score      583.5 | residual    67553.9 | logit        5.8
+  step  113 | attention score      579.0 | residual 1000000000.0 | logit        5.7
+{"run": "1. skip non-finite steps", "first_nan_step": 113, "skipped_steps": 185, "spikes": 0, "final_train_loss": 3.2592, "held_out_loss": 3.2374}
+{"run": "2. + loss scaling", "first_nan_step": null, "skipped_steps": 1, "spikes": 0, "final_train_loss": 2.6621, "held_out_loss": 2.5883}
+{"run": "3. + warm-up 50 and clip 1.0", "first_nan_step": null, "skipped_steps": 0, "spikes": 0, "final_train_loss": 2.6535, "held_out_loss": 2.5763}
+{"run": "4. + QK-norm and z-loss 1e-4", "first_nan_step": null, "skipped_steps": 0, "spikes": 0, "final_train_loss": 2.228, "held_out_loss": 2.1197}
+{"run": "5. bf16, lr 3e-3, warm-up, clip (the Chapter 5 recipe)", "first_nan_step": null, "skipped_steps": 0, "spikes": 0, "final_train_loss": 2.0165, "held_out_loss": 1.9317}

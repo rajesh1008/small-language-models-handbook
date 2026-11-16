@@ -1,0 +1,59 @@
+classDiagram
+    class SparrowConfig {
+      +int vocab_size
+      +int context_length
+      +int d_model
+      +int n_layers
+      +int n_heads
+      +int n_kv_heads
+      +float ffn_mult
+      +str norm
+      +str mlp
+      +bool rope
+      +bool tie_embeddings
+      +bool qk_norm
+      +int n_experts
+      +int experts_k
+      +head_dim() int
+      +ffn_hidden() int
+      +validate() SparrowConfig
+      +to_dict() dict
+      +scaled(changes) SparrowConfig
+    }
+    class Sparrow {
+      +Embedding tok_emb
+      +ModuleList blocks
+      +Norm norm
+      +Linear lm_head
+      +num_params() int
+      +forward(idx, targets)
+    }
+    class Block {
+      +Norm norm1
+      +Norm norm2
+      +CausalSelfAttention attn
+      +FeedForward mlp
+    }
+    class CausalSelfAttention {
+      +Linear q_proj
+      +Linear k_proj
+      +Linear v_proj
+      +Linear o_proj
+      +gain q_gain
+      +gain k_gain
+    }
+    class SwiGLU
+    class GeluMLP
+    class TopKMoE {
+      +Linear router
+      +list experts
+      +aux_loss
+    }
+    SparrowConfig <.. Sparrow : reads
+    SparrowConfig <.. param_count : reads
+    Sparrow *-- "n_layers" Block
+    Block *-- CausalSelfAttention
+    Block *-- SwiGLU
+    Block *-- GeluMLP
+    Block *-- TopKMoE
+    TopKMoE *-- "n_experts" SwiGLU

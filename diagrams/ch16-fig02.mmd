@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant L as Loop
+    participant C as Checkpoint
+    participant FS as File system
+    L->>C: save(step 4000, model, optimiser, scaler, RNG, history)
+    C->>FS: torch.save -> step-0004000.tmp
+    C->>FS: fsync(step-0004000.tmp)
+    C->>FS: rename .tmp -> step-0004000.pt
+    C->>FS: write LATEST.tmp {path, step}
+    C->>FS: rename LATEST.tmp -> LATEST
+    C->>FS: delete checkpoints older than the newest 2
+    Note over FS: crash before a rename leaves LATEST at step 3000
+    L->>C: load_latest() after restart
+    C->>FS: read LATEST, load named file
+    C-->>L: weights, optimiser, scaler, RNG restored, step 4000
+    L->>L: continue with the same lr and the same next batch
