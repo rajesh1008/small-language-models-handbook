@@ -78,3 +78,13 @@ def fit_temperature(logits, gold_idx, grid=None):
             tot += lse - z[y] / t
         return tot / len(logits)
     return min(grid, key=nll)
+
+
+def mcnemar_exact(b, c):
+    """Two-sided exact McNemar p-value from the discordant counts: b right only for A, c right only for B."""
+    from math import comb
+    n = b + c
+    if n == 0:
+        return 1.0
+    k = min(b, c)
+    return min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n)

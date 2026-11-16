@@ -1,14 +1,8 @@
-test_decoder_mask_and_likelihood (test_tiny.TinyTests.test_decoder_mask_and_likelihood) ... [transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31), got 50256. This may result in unexpected behavior.
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31), got 50256. This may result in unexpected behavior.
 [transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31), got 50256. This may result in unexpected behavior.
 [transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
-ok
-test_encoder_full_update (test_tiny.TinyTests.test_encoder_full_update) ... ok
-test_metrics (test_tiny.TinyTests.test_metrics) ... ok
-test_overlap (test_tiny.TinyTests.test_overlap) ... ok
-test_schedule_and_budget (test_tiny.TinyTests.test_schedule_and_budget) ... ok
-test_temperature (test_tiny.TinyTests.test_temperature) ... ok
-
+......
 ----------------------------------------------------------------------
-Ran 6 tests in 0.027s
+Ran 6 tests in 0.028s
 
 OK

@@ -14,7 +14,7 @@ from common import lr_at
 from finetune_decoder import gen_example, pad_batch, score_labels
 from finetune_encoder import train
 from memory_budget import state_bytes
-from metrics import accuracy, confusion, ece, fit_temperature, macro_f1, paired_bootstrap
+from metrics import accuracy, confusion, ece, fit_temperature, macro_f1, mcnemar_exact, paired_bootstrap
 from route_data import LABELS, overlap
 
 
@@ -45,6 +45,8 @@ class TinyTests(unittest.TestCase):
         self.assertAlmostEqual(macro_f1(g, p, ["a", "b"]), (.8 + 2 / 3) / 2)
         self.assertAlmostEqual(ece([1., 1., 1., 1.], [1, 1, 1, 0]), .25)
         self.assertEqual(paired_bootstrap([1, 0], [1, 0], n=100), (0, 0, 0, 0, 0))
+        self.assertAlmostEqual(mcnemar_exact(9, 1), 0.021484375)
+        self.assertEqual(mcnemar_exact(1, 0), 1.0)
 
     def test_temperature(self):
         # over-confident logits on a half-wrong set should be softened (T > 1)
