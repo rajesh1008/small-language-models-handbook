@@ -1,0 +1,3 @@
+masked - prune10-sft: +0.097 [-0.016, +0.210] n=62; only masked: 9, only prune10-sft: 3
+masked - prune10-kd: +0.097 [-0.016, +0.210] n=62; only masked: 9, only prune10-kd: 3
+prune10-kd - prune10-sft: +0.000 [-0.097, +0.097] n=62; only prune10-kd: 5, only prune10-sft: 5
