@@ -1,0 +1,83 @@
+[
+ {
+  "name": "extract a job record",
+  "knowledge_changes": false,
+  "facts_outside_input": false,
+  "fixed_output_shape": true,
+  "prompted_score": 0.919,
+  "target": 0.9,
+  "labelled_examples": 1354,
+  "step_is_computable": false,
+  "latency_budget_s": 3.0,
+  "prompted_p50_s": 19.6,
+  "lever": "fine-tune",
+  "why": [
+   "fixed output, enough labelled examples, and prompting misses the target or the budget",
+   "prompting is accurate enough but 20 s exceeds the 3 s budget"
+  ]
+ },
+ {
+  "name": "minutes from '2h25'",
+  "knowledge_changes": false,
+  "facts_outside_input": false,
+  "fixed_output_shape": true,
+  "prompted_score": 0.919,
+  "target": 0.99,
+  "labelled_examples": 1354,
+  "step_is_computable": true,
+  "latency_budget_s": 3.0,
+  "prompted_p50_s": 19.6,
+  "lever": "code",
+  "why": [
+   "the failing step can be done by code; move it out of the model first"
+  ]
+ },
+ {
+  "name": "what was done last time at this site?",
+  "knowledge_changes": true,
+  "facts_outside_input": true,
+  "fixed_output_shape": false,
+  "prompted_score": 0.0,
+  "target": 0.9,
+  "labelled_examples": 0,
+  "step_is_computable": false,
+  "latency_budget_s": 5.0,
+  "prompted_p50_s": 19.6,
+  "lever": "retrieve",
+  "why": [
+   "the answer needs facts the model cannot hold reliably; fetch them at request time"
+  ]
+ },
+ {
+  "name": "route a message to the lifts or HVAC team",
+  "knowledge_changes": false,
+  "facts_outside_input": false,
+  "fixed_output_shape": true,
+  "prompted_score": 0.82,
+  "target": 0.95,
+  "labelled_examples": 200,
+  "step_is_computable": false,
+  "latency_budget_s": 1.0,
+  "prompted_p50_s": 12.4,
+  "lever": "prompt, then collect data",
+  "why": [
+   "not enough labelled data to fine-tune; improve the prompt and collect examples"
+  ]
+ },
+ {
+  "name": "draft a customer apology email",
+  "knowledge_changes": false,
+  "facts_outside_input": false,
+  "fixed_output_shape": false,
+  "prompted_score": 0.8,
+  "target": 0.75,
+  "labelled_examples": 40,
+  "step_is_computable": false,
+  "latency_budget_s": 30.0,
+  "prompted_p50_s": 19.6,
+  "lever": "prompt",
+  "why": [
+   "a prompted model already meets the target within the latency budget"
+  ]
+ }
+]

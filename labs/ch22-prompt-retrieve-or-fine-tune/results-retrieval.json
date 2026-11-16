@@ -1,0 +1,24 @@
+{
+ "notes": 4000,
+ "index_seconds": 0.1,
+ "vocabulary": 12917,
+ "relevant_per_question": 12.06,
+ "plain": {
+  "precision@5": 0.236,
+  "any_relevant@5": 0.705
+ },
+ "no_code": {
+  "precision@5": 0.112,
+  "any_relevant@5": 0.47
+ },
+ "depot": {
+  "precision@5": 0.236,
+  "any_relevant@5": 0.705
+ },
+ "fields": {
+  "precision@5": 0.999,
+  "any_relevant@5": 1.0
+ },
+ "fresh_notes_found_before_reindex": "0/50",
+ "fresh_notes_found_after_reindex": "50/50"
+}

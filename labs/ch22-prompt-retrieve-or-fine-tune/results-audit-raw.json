@@ -1,0 +1,53 @@
+{
+ "Qwen3-1.7B, prompted": {
+  "how": "prompt",
+  "complete": 0.919,
+  "n": 62,
+  "p50_seconds": 19.61,
+  "wrong_fields": {
+   "arithmetic": 5
+  }
+ },
+ "Qwen3.5-0.8B, prompted": {
+  "how": "prompt",
+  "complete": 0.71,
+  "n": 62,
+  "p50_seconds": 12.4,
+  "wrong_fields": {
+   "arithmetic": 18
+  }
+ },
+ "SmolLM2-360M, prompted": {
+  "how": "prompt",
+  "complete": 0.242,
+  "n": 62,
+  "p50_seconds": 3.11,
+  "wrong_fields": {
+   "wrong_span": 3,
+   "arithmetic": 31,
+   "invented": 16,
+   "normalise": 13
+  }
+ },
+ "SmolLM2-135M, fine-tuned": {
+  "how": "fine-tune",
+  "complete": 0.677,
+  "n": 62,
+  "p50_seconds": 1.42,
+  "wrong_fields": {
+   "arithmetic": 19,
+   "wrong_span": 1,
+   "normalise": 1
+  }
+ },
+ "SmolLM2-135M, fine-tuned, code adds": {
+  "how": "fine-tune + code",
+  "complete": 0.935,
+  "n": 62,
+  "p50_seconds": 1.27,
+  "wrong_fields": {
+   "wrong_span": 3,
+   "normalise": 1
+  }
+ }
+}
