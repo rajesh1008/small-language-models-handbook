@@ -3,7 +3,7 @@
 Builds the Chapter 13 synthetic work-order history (4,000 notes), indexes it with TF-IDF, and asks 200
 dispatcher questions of the form "Leeds chiller, fault E31, runs but does not cool: what was done before?".
 A note is relevant when it matches the question's depot, equipment and fault code (about 12 per question,
-so recall@5 equals precision@5 here and is reported once as precision@5). Reports precision@5 and the share of questions whose top 5 contain at least one relevant note, for three setups:
+so a top-five list cannot cover all relevant notes). Reports precision@5 and the share of questions whose top 5 contain at least one relevant note, for three setups:
 
   plain       the question text only
   no_code     the deliberate failure: the dispatcher leaves out the fault code
@@ -54,7 +54,7 @@ def main():
         return all(meta[j][k] == m[k] for k in ("depot", "equipment", "code"))
 
     def run(setup):
-        p5 = r5 = hit = 0.0
+        p5 = hit = 0.0
         for t in targets:
             m = meta[t]
             q = vec.transform([question(m, code=setup != "no_code")])
@@ -65,10 +65,8 @@ def main():
                 if any(meta[j][k] != m[k] for k in keys):
                     s[j] = -1
             top = [j for j in s.argsort()[::-1][:5] if s[j] >= 0]
-            rel = [j for j in range(len(notes)) if j != t and relevant(m, j)]
             got = sum(relevant(m, j) for j in top)
             p5 += got / 5
-            r5 += got / max(1, min(5, len(rel)))
             hit += got > 0
         n = len(targets)
         return {"precision@5": round(p5 / n, 3), "any_relevant@5": round(hit / n, 3)}
