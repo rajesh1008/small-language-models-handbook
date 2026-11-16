@@ -1,0 +1,25 @@
+equipment        generated  kept  share
+traction lift          160   135  0.84
+hydraulic lift         160   144  0.90
+rooftop unit           160    92  0.57
+chiller                160   139  0.87
+air handler            160   148  0.93
+heat pump              160   147  0.92
+escalator              160   144  0.90
+boiler                 160   152  0.95
+split system           160   103  0.64
+cooling tower          160   150  0.94
+
+abbreviations among rejected messages
+  rooftop unit: 46 of 61 rejected used the abbreviation
+  split system: 32 of 49 rejected used the abbreviation
+  training messages naming the equipment literally: 1354 of 1354
+
+duration styles in training: {'minutes': 601, 'hours': 288, 'h+m': 465}
+test messages with an abbreviated equipment name: 0 of 62
+
+split: 4 failures of 62
+  split system     3 of 5 test items wrong; 103 training examples
+  chiller          1 of 5 test items wrong; 139 training examples
+  wrong fields: {'equipment': 3, 'fault_code': 1}
+  failures by duration style: {'dur:minutes': 3, 'dur:hours': 1}
