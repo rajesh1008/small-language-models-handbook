@@ -6,6 +6,7 @@ computed with the Chapter 18 chat layout and assistant-only mask (sparrow.posttr
     DPO    -log σ(β[(π_c - ref_c) - (π_r - ref_r)])                  needs a frozen reference model
     SimPO  -log σ(β[π_c/|c| - π_r/|r|] - γ)                          length-normalised, no reference
     ORPO   NLL(c)/|c| - λ log σ(log odds(c) - log odds(r)),  odds = p/(1-p), p = exp(π/|y|)   no reference
+    + NLL  any of DPO, SimPO, KTO with sft_weight > 0 also maximise the chosen reply's likelihood (per token)
     KTO    each reply judged alone: desirable 1 - σ(β(r - z)), undesirable 1 - σ(β(z - r)),
            r = π - ref, z = a detached batch estimate of the KL term, clamped at 0
 """
@@ -48,6 +49,7 @@ class PrefConfig:
     beta: float = 0.1
     gamma: float = 0.5         # SimPO target margin
     lam: float = 0.1           # ORPO weight on the odds-ratio term
+    sft_weight: float = 0.0    # DPO/SimPO/KTO: add sft_weight x NLL per token of the chosen reply (the "DPO + NLL" anchor)
     steps: int = 150
     batch_size: int = 8        # pairs per step
     lr: float = 1e-6
@@ -82,6 +84,8 @@ def pref_loss(cfg, pc, pr, nc, nr, rc=None, rr=None):
         margin = r_c - r_r
     else:
         raise ValueError(cfg.method)
+    if cfg.sft_weight and cfg.method != "orpo":
+        loss = loss + cfg.sft_weight * (-(pc / nc)).mean()
     margin, pc, pr = margin.detach(), pc.detach(), pr.detach()
     stats.update({"margin": float(margin.mean()), "acc": float((margin > 0).float().mean()),
                   "logp_chosen": float((pc / nc).mean()), "logp_rejected": float((pr / nr).mean())})

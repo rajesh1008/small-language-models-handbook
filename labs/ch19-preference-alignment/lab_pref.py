@@ -84,7 +84,7 @@ def main():
     ap.add_argument("cmd"); ap.add_argument("method", nargs="?", default="dpo")
     ap.add_argument("--data", default="mixed"); ap.add_argument("--beta", type=float, default=None)
     ap.add_argument("--lr", type=float, default=5e-6); ap.add_argument("--steps", type=int, default=100)
-    ap.add_argument("--ref", default="sft"); ap.add_argument("--name", default=None)
+    ap.add_argument("--ref", default="sft"); ap.add_argument("--sft-weight", type=float, default=0.0); ap.add_argument("--name", default=None)
     a = ap.parse_args()
     torch.set_num_threads(int(os.environ.get("THREADS", "3")))
     tok = AutoTokenizer.from_pretrained(SFT)
@@ -132,14 +132,17 @@ def main():
             acc += float((ac > ar).sum()); lc += float(ac.sum()); lr_ += float(ar.sum())
         return {"val_pair_acc": round(acc / len(vex), 3), "val_logp_chosen": round(lc / len(vex), 4),
                 "val_logp_rejected": round(lr_ / len(vex), 4)}
-    cfg = PrefConfig(method=a.method, beta=beta, lr=a.lr, steps=a.steps, batch_size=8, eval_every=25, log=str(log))
+    cfg = PrefConfig(method=a.method, beta=beta, lr=a.lr, sft_weight=a.sft_weight, steps=a.steps, batch_size=8, eval_every=25, log=str(log))
     t0 = time.time()
     rows = train_pref(model, ref, enc(train), cfg, pad, evaluate=ev)
     secs = round(time.time() - t0)
     model.eval(); model.config.use_cache = True
     ex_rows, ex = extraction(model, tok, items, stop)
     ot_rows, ot = off_task(model, tok, stop, off_test)
-    out = {"run": name, "method": a.method, "data": a.data, "beta": beta, "lr": a.lr, "steps": a.steps,
+    # development check on the 40 held-out pairs: does greedy output equal the chosen reply? (used to pick settings;
+    # the test sets are not)
+    dev = sum(parse_record(generate(model, tok, msgs(p["prompt"]), 72, stop)[0]) == json.loads(p["chosen"]) for p in val)
+    out = {"run": name, "dev_exact": round(dev / len(val), 3), "sft_weight": a.sft_weight, "method": a.method, "data": a.data, "beta": beta, "lr": a.lr, "steps": a.steps,
            "pairs": len(train), "train_seconds": secs, **ex, **ot, "bpb_web": round(bpb(model, tok, web), 4),
            "end": rows[-1]}
     (HERE / f"results-curve-{name}.json").write_text(json.dumps(rows, indent=1))

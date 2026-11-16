@@ -1,0 +1,155 @@
+[
+ {
+  "step": 0,
+  "val_loss": 1.5816,
+  "bpb_web": 0.8234
+ },
+ {
+  "step": 10,
+  "loss": 2.3058,
+  "targets": 633,
+  "grad_norm": 3.892,
+  "seconds": 74.8
+ },
+ {
+  "step": 20,
+  "loss": 1.886,
+  "targets": 641,
+  "grad_norm": 3.225,
+  "seconds": 125.4
+ },
+ {
+  "step": 30,
+  "loss": 1.7625,
+  "targets": 730,
+  "grad_norm": 3.135,
+  "seconds": 178.4
+ },
+ {
+  "step": 40,
+  "loss": 1.8517,
+  "targets": 750,
+  "grad_norm": 3.499,
+  "seconds": 229.7
+ },
+ {
+  "step": 50,
+  "loss": 1.8105,
+  "targets": 765,
+  "grad_norm": 2.867,
+  "seconds": 282.4,
+  "val_loss": 0.0918,
+  "bpb_web": 0.8222
+ },
+ {
+  "step": 60,
+  "loss": 1.7563,
+  "targets": 742,
+  "grad_norm": 2.806,
+  "seconds": 357.8
+ },
+ {
+  "step": 70,
+  "loss": 1.797,
+  "targets": 766,
+  "grad_norm": 3.273,
+  "seconds": 410.9
+ },
+ {
+  "step": 80,
+  "loss": 1.8814,
+  "targets": 702,
+  "grad_norm": 2.927,
+  "seconds": 465.3
+ },
+ {
+  "step": 90,
+  "loss": 1.5195,
+  "targets": 768,
+  "grad_norm": 2.874,
+  "seconds": 515.3
+ },
+ {
+  "step": 100,
+  "loss": 1.4537,
+  "targets": 736,
+  "grad_norm": 2.341,
+  "seconds": 565.9,
+  "val_loss": 0.0397,
+  "bpb_web": 0.8218
+ },
+ {
+  "step": 110,
+  "loss": 1.8873,
+  "targets": 770,
+  "grad_norm": 2.847,
+  "seconds": 631.2
+ },
+ {
+  "step": 120,
+  "loss": 1.7434,
+  "targets": 732,
+  "grad_norm": 2.96,
+  "seconds": 682.1
+ },
+ {
+  "step": 130,
+  "loss": 1.8812,
+  "targets": 738,
+  "grad_norm": 2.85,
+  "seconds": 733.6
+ },
+ {
+  "step": 140,
+  "loss": 1.8302,
+  "targets": 771,
+  "grad_norm": 2.693,
+  "seconds": 789.9
+ },
+ {
+  "step": 150,
+  "loss": 1.711,
+  "targets": 745,
+  "grad_norm": 2.574,
+  "seconds": 847.6,
+  "val_loss": 0.0276,
+  "bpb_web": 0.8218
+ },
+ {
+  "step": 160,
+  "loss": 1.8734,
+  "targets": 689,
+  "grad_norm": 3.017,
+  "seconds": 922.2
+ },
+ {
+  "step": 170,
+  "loss": 1.3369,
+  "targets": 774,
+  "grad_norm": 2.415,
+  "seconds": 973.6
+ },
+ {
+  "step": 180,
+  "loss": 2.0531,
+  "targets": 678,
+  "grad_norm": 3.082,
+  "seconds": 1020.8
+ },
+ {
+  "step": 190,
+  "loss": 1.4566,
+  "targets": 753,
+  "grad_norm": 2.398,
+  "seconds": 1072.7
+ },
+ {
+  "step": 200,
+  "loss": 1.753,
+  "targets": 763,
+  "grad_norm": 2.459,
+  "seconds": 1122.4,
+  "val_loss": 0.0265,
+  "bpb_web": 0.8217
+ }
+]
