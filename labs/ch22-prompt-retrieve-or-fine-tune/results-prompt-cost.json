@@ -1,0 +1,9 @@
+{
+ "prompted_fixed_tokens": 373,
+ "finetuned_fixed_tokens": 40,
+ "mean_message_tokens": 64.1,
+ "median_message_tokens": 57.0,
+ "prompted_total_mean": 437.1,
+ "finetuned_total_mean": 104.1,
+ "ratio": 4.2
+}
