@@ -84,3 +84,22 @@ def test_apply_and_merge_on_a_block():
     y = m(x).detach().clone()
     assert merge_all(m) == 4
     assert torch.allclose(m(x), y, atol=1e-5)
+
+
+def test_sparrow_target_names_differ_from_llama():
+    """Sparrow's MLP layers are gate/up/down, not *_proj: Llama-style names silently miss them."""
+    from sparrow.model.config import SparrowConfig
+    from sparrow.model.gpt import Sparrow
+    torch.manual_seed(0)
+    cfg = SparrowConfig(n_layers=2)
+    llama_names = ("q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj")
+    sparrow_names = ("q_proj", "k_proj", "v_proj", "o_proj", "gate", "up", "down")
+    assert len(apply_lora(Sparrow(cfg), targets=llama_names, r=2)) == 4 * 2
+    m = Sparrow(cfg)
+    idx = torch.randint(0, cfg.vocab_size, (2, 16))
+    ref = m(idx)
+    ref = (ref[0] if isinstance(ref, tuple) else ref).detach()
+    assert len(apply_lora(m, targets=sparrow_names, r=2)) == 7 * 2
+    out = m(idx)
+    out = out[0] if isinstance(out, tuple) else out
+    assert torch.allclose(out, ref, atol=1e-5)
