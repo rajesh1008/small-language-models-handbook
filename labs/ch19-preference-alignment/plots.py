@@ -1,6 +1,6 @@
 """Chapter 19 figure: reward margin and chosen-reply log-probability over DPO training.
 Left: mean margin (policy-minus-reference log-ratio difference) per logged step. Right: mean log-prob per token of
-the chosen replies on 40 held-out pairs. Reads results-curve-RUN.json; writes fig-19-1-margins.png."""
+the chosen replies on 40 held-out pairs. Reads results-curve-RUN.json; writes fig-19-2-margins.png."""
 import json
 from pathlib import Path
 import matplotlib
@@ -8,8 +8,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = Path(__file__).parent
-RUNS = [("dpo-mixed", "DPO, lr 5e-6 (recipe)", "#1f77b4"), ("dpo-hilr", "DPO, lr 5e-5 (Lab 19b)", "#d62728"),
-        ("dpo-offtask", "DPO, off-task pairs only (Lab 19)", "#ff7f0e")]
+RUNS = [("dpo-5e6", "DPO, lr 5e-6 (Lab 19, collapse)", "#d62728"), ("dpo-5e7", "DPO, lr 5e-7", "#1f77b4"),
+        ("dpo-nll", "DPO + NLL anchor, lr 5e-6", "#2ca02c")]
 fig, (a, b) = plt.subplots(1, 2, figsize=(10, 4.2), dpi=160)
 for run, label, c in RUNS:
     p = HERE / f"results-curve-{run}.json"
@@ -26,5 +26,5 @@ b.set_xlabel("Step"); b.set_ylabel("Mean log-prob per token, held-out pairs"); b
 for ax in (a, b):
     ax.grid(alpha=0.3)
 a.legend(frameon=False, fontsize=8)
-fig.tight_layout(); fig.savefig(HERE / "fig-19-1-margins.png")
-print("wrote fig-19-1-margins.png")
+fig.tight_layout(); fig.savefig(HERE / "fig-19-2-margins.png")
+print("wrote fig-19-2-margins.png")

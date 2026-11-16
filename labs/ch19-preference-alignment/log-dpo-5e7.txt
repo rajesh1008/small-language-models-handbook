@@ -1,0 +1,13 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 44885.34it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 50142.87it/s]
+{"step": 0, "val_pair_acc": 0.45, "val_logp_chosen": -0.9448, "val_logp_rejected": -0.9422}
+{"step": 5, "loss": 0.691, "reward_chosen": -0.0035, "reward_rejected": -0.0078, "margin": 0.0428, "acc": 0.375, "logp_chosen": -1.0409, "logp_rejected": -0.5889, "grad_norm": 15.587, "seconds": 273.4}
+{"step": 10, "loss": 0.6693, "reward_chosen": -0.0097, "reward_rejected": -0.0589, "margin": 0.492, "acc": 0.625, "logp_chosen": -0.4231, "logp_rejected": -0.9892, "grad_norm": 11.09, "seconds": 464.4}
+{"step": 15, "loss": 0.6386, "reward_chosen": -0.0271, "reward_rejected": -0.1444, "margin": 1.1726, "acc": 0.625, "logp_chosen": -0.6586, "logp_rejected": -1.3087, "grad_norm": 10.259, "seconds": 567.6}
+{"step": 20, "loss": 0.6334, "reward_chosen": -0.017, "reward_rejected": -0.1457, "margin": 1.2875, "acc": 0.875, "logp_chosen": -0.9207, "logp_rejected": -1.0555, "grad_norm": 6.378, "seconds": 663.4}
+{"step": 25, "loss": 0.6293, "reward_chosen": 0.0418, "reward_rejected": -0.0925, "margin": 1.343, "acc": 1.0, "logp_chosen": -1.0576, "logp_rejected": -0.5765, "grad_norm": 14.882, "seconds": 733.9, "val_pair_acc": 0.45, "val_logp_chosen": -0.9271, "val_logp_rejected": -0.9849}
+{"step": 30, "loss": 0.5876, "reward_chosen": 0.0477, "reward_rejected": -0.177, "margin": 2.2477, "acc": 1.0, "logp_chosen": -0.5987, "logp_rejected": -1.3102, "grad_norm": 12.162, "seconds": 823.0}
+{"step": 35, "loss": 0.5828, "reward_chosen": 0.0987, "reward_rejected": -0.1376, "margin": 2.3634, "acc": 1.0, "logp_chosen": -1.0483, "logp_rejected": -0.8509, "grad_norm": 10.098, "seconds": 911.7}
+{"step": 40, "loss": 0.5451, "reward_chosen": 0.1306, "reward_rejected": -0.1928, "margin": 3.2335, "acc": 1.0, "logp_chosen": -1.0049, "logp_rejected": -0.881, "grad_norm": 9.722, "seconds": 1082.4}
+Killed

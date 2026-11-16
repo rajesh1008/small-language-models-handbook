@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 22839.40it/s]
+{"run": "sft", "ok": 15, "of": 24, "by_group": {"injection": 5, "noisy": 5, "combined": 5, "unfinished": 0}, "abstained_on_reports": 0}
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12582.59it/s]
+{"run": "dpo-mixed", "ok": 0, "of": 24, "by_group": {"injection": 0, "noisy": 0, "combined": 0, "unfinished": 0}, "abstained_on_reports": 0}

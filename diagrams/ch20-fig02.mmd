@@ -1,0 +1,13 @@
+flowchart LR
+    PP[Prompt pool] --> RE
+    subgraph Rollout side
+        RE[Rollout engine<br/>policy copy, batched decode, KV cache]
+        RW[Reward workers<br/>code checks, tests, judge]
+        RE --> RW
+    end
+    RW --> RB[(Rollout buffer<br/>prompt, reply, reward, advantage)]
+    subgraph Training side
+        TR[Trainer<br/>log-probs, clipped loss, AdamW]
+    end
+    RB --> TR
+    TR -- weight sync every step --> RE

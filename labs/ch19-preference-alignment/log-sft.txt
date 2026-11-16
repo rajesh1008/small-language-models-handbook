@@ -1,0 +1,3 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 86/272 [00:00<00:00, 834.91it/s]Loading weights:  62%|██████▎   | 170/272 [00:00<00:00, 816.82it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1004.68it/s]
+{'run': 'sft', 'method': 'none', 'complete': 0.677, 'valid_json': 1.0, 'stopped': 1.0, 'mean_tokens': 41.8, 'fields': {'equipment': 0.984, 'depot': 1.0, 'fault_code': 1.0, 'minutes': 0.694, 'part': 0.984}, 'abstain': 0.0, 'fabricated': 1.0, 'bpb_web': 0.8296}

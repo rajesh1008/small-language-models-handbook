@@ -1,0 +1,26 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12749.93it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11837.25it/s]
+{"step": 0, "val_pair_acc": 0.45, "val_logp_chosen": -0.9448, "val_logp_rejected": -0.9422}
+{"step": 5, "loss": 0.6731, "reward_chosen": -0.0347, "reward_rejected": -0.0787, "margin": 0.4394, "acc": 0.375, "logp_chosen": -1.0513, "logp_rejected": -0.6109, "grad_norm": 16.797, "seconds": 49.2}
+{"step": 10, "loss": 0.5208, "reward_chosen": -0.0172, "reward_rejected": -0.4372, "margin": 4.1998, "acc": 0.875, "logp_chosen": -0.4259, "logp_rejected": -1.1104, "grad_norm": 6.136, "seconds": 86.2}
+{"step": 15, "loss": 0.3483, "reward_chosen": 0.1108, "reward_rejected": -0.8142, "margin": 9.2504, "acc": 1.0, "logp_chosen": -0.6126, "logp_rejected": -1.5177, "grad_norm": 6.396, "seconds": 123.2}
+{"step": 20, "loss": 0.2966, "reward_chosen": 0.4308, "reward_rejected": -1.1414, "margin": 15.7224, "acc": 0.875, "logp_chosen": -0.7717, "logp_rejected": -1.3237, "grad_norm": 4.829, "seconds": 156.6}
+{"step": 25, "loss": 0.1663, "reward_chosen": 0.7949, "reward_rejected": -1.4152, "margin": 22.1008, "acc": 1.0, "logp_chosen": -0.8072, "logp_rejected": -0.9258, "grad_norm": 2.127, "seconds": 194.6, "val_pair_acc": 0.45, "val_logp_chosen": -0.7022, "val_logp_rejected": -1.4398}
+{"step": 30, "loss": 0.0638, "reward_chosen": 0.4922, "reward_rejected": -2.3628, "margin": 28.5503, "acc": 1.0, "logp_chosen": -0.4505, "logp_rejected": -1.976, "grad_norm": 3.143, "seconds": 238.7}
+{"step": 35, "loss": 0.0295, "reward_chosen": 0.7615, "reward_rejected": -2.9325, "margin": 36.9396, "acc": 1.0, "logp_chosen": -0.8269, "logp_rejected": -1.6363, "grad_norm": 0.857, "seconds": 276.0}
+{"step": 40, "loss": 0.0087, "reward_chosen": 0.8387, "reward_rejected": -4.0693, "margin": 49.0796, "acc": 1.0, "logp_chosen": -0.7658, "logp_rejected": -1.9476, "grad_norm": 0.302, "seconds": 309.8}
+{"step": 45, "loss": 0.0089, "reward_chosen": 0.2992, "reward_rejected": -4.6707, "margin": 49.6988, "acc": 1.0, "logp_chosen": -0.5442, "logp_rejected": -2.6414, "grad_norm": 0.487, "seconds": 345.7}
+{"step": 50, "loss": 0.0068, "reward_chosen": 1.0947, "reward_rejected": -4.9927, "margin": 60.8733, "acc": 1.0, "logp_chosen": -0.6757, "logp_rejected": -2.1132, "grad_norm": 0.75, "seconds": 382.0, "val_pair_acc": 0.825, "val_logp_chosen": -0.6541, "val_logp_rejected": -2.2961}
+{"step": 55, "loss": 0.0265, "reward_chosen": 0.5621, "reward_rejected": -4.2836, "margin": 48.4574, "acc": 1.0, "logp_chosen": -1.1012, "logp_rejected": -1.6779, "grad_norm": 2.554, "seconds": 423.8}
+{"step": 60, "loss": 0.0022, "reward_chosen": 0.9705, "reward_rejected": -5.3648, "margin": 63.353, "acc": 1.0, "logp_chosen": -0.7223, "logp_rejected": -2.3353, "grad_norm": 0.109, "seconds": 465.0}
+{"step": 65, "loss": 0.005, "reward_chosen": 1.2036, "reward_rejected": -4.6917, "margin": 58.9535, "acc": 1.0, "logp_chosen": -0.8601, "logp_rejected": -1.7817, "grad_norm": 0.275, "seconds": 505.7}
+{"step": 70, "loss": 0.0758, "reward_chosen": 0.4936, "reward_rejected": -5.3862, "margin": 58.7975, "acc": 1.0, "logp_chosen": -0.8737, "logp_rejected": -2.0024, "grad_norm": 1.411, "seconds": 539.6}
+{"step": 75, "loss": 0.0022, "reward_chosen": 1.0317, "reward_rejected": -5.8823, "margin": 69.1407, "acc": 1.0, "logp_chosen": -0.8986, "logp_rejected": -2.1011, "grad_norm": 0.163, "seconds": 573.9, "val_pair_acc": 0.925, "val_logp_chosen": -0.7599, "val_logp_rejected": -2.7204}
+{"step": 80, "loss": 0.0044, "reward_chosen": -0.2836, "reward_rejected": -5.9882, "margin": 57.046, "acc": 1.0, "logp_chosen": -0.474, "logp_rejected": -3.3161, "grad_norm": 0.576, "seconds": 618.0}
+{"step": 85, "loss": 0.0762, "reward_chosen": 0.1177, "reward_rejected": -5.6012, "margin": 57.1881, "acc": 1.0, "logp_chosen": -0.5608, "logp_rejected": -2.6733, "grad_norm": 0.525, "seconds": 655.5}
+{"step": 90, "loss": 0.0012, "reward_chosen": 0.3759, "reward_rejected": -6.8601, "margin": 72.3595, "acc": 1.0, "logp_chosen": -0.7085, "logp_rejected": -3.0009, "grad_norm": 0.065, "seconds": 691.1}
+{"step": 95, "loss": 0.08, "reward_chosen": -0.4009, "reward_rejected": -5.8578, "margin": 54.5692, "acc": 1.0, "logp_chosen": -0.7566, "logp_rejected": -2.7531, "grad_norm": 2.261, "seconds": 725.7}
+{"step": 100, "loss": 0.0036, "reward_chosen": 0.8818, "reward_rejected": -5.6723, "margin": 65.5404, "acc": 1.0, "logp_chosen": -0.9629, "logp_rejected": -2.0678, "grad_norm": 0.32, "seconds": 764.9, "val_pair_acc": 0.925, "val_logp_chosen": -0.7686, "val_logp_rejected": -2.7662}
+{"run": "dpo-mixed", "method": "dpo", "data": "mixed", "beta": 0.1, "lr": 5e-06, "steps": 100, "pairs": 555, "train_seconds": 774, "complete": 0.113, "valid_json": 0.661, "stopped": 1.0, "mean_tokens": 30.9, "fields": {"equipment": 0.645, "depot": 0.29, "fault_code": 0.645, "minutes": 0.113, "part": 0.21}, "abstain": 0.0, "fabricated": 0.1, "bpb_web": 0.8305}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.97it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.97it/s]

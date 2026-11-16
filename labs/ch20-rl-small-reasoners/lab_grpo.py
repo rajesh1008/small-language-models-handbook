@@ -18,7 +18,7 @@ ROOT = HERE.parents[1]
 CH18 = ROOT / "labs/ch18-supervised-fine-tuning"
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(HERE))
 from fieldnote.eval.dataset_builder import load  # noqa: E402
-from sparrow.posttrain.grpo import GRPOConfig, train_grpo  # noqa: E402
+from sparrow.posttrain.grpo import GRPOConfig, sample_group, train_grpo  # noqa: E402
 from sparrow.posttrain.sft import generate, load_jsonl  # noqa: E402
 from rewards import REWARDS, exact  # noqa: E402
 
@@ -32,8 +32,25 @@ def test(model, tok, stop, items, system):
         r, det = exact(text, it.truth)
         form = next((t for t in it.tags if t.startswith("dur:")), "dur:?")
         rows.append({"id": it.id, "output": text, "score": r, "form": form, **det, "tokens": len(tok.encode(text))})
+    # pass@8 on the hours-and-minutes items: is any of 8 samples at temperature 1 exactly right?
+    torch.manual_seed(0)
+    cfg = GRPOConfig(group=8, temperature=1.0, max_new=64)
+    hits = maj = maj_wrong_some_right = 0
+    hm = [it for it in items if "dur:h+m" in it.tags]
+    from collections import Counter
+    from rewards import strict_record
+    for it in hm:
+        _, reps = sample_group(model, tok, [{"role": "system", "content": system}, {"role": "user", "content": it.input}], cfg, stop)
+        texts = [tok.decode(r, skip_special_tokens=True) for r in reps]
+        any_right = any(exact(t, it.truth)[0] for t in texts)
+        hits += any_right
+        mins = [(strict_record(t) or {}).get("minutes") for t in texts]
+        top = Counter(m for m in mins if m is not None).most_common(1)
+        maj_ok = bool(top) and top[0][0] == it.truth["minutes"]
+        maj += maj_ok; maj_wrong_some_right += (not maj_ok) and any_right
     n = len(rows)
-    by = {}
+    by = {"pass@8 dur:h+m": f"{hits}/{len(hm)}", "maj@8 minutes dur:h+m": f"{maj}/{len(hm)}",
+          "majority wrong, a sample right": f"{maj_wrong_some_right}/{len(hm)}"}
     for f in ("dur:minutes", "dur:hours", "dur:h+m"):
         sub = [r for r in rows if r["form"] == f]
         by[f] = f"{int(sum(r['minutes_ok'] for r in sub))}/{len(sub)}"

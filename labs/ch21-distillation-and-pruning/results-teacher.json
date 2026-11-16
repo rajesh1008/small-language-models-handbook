@@ -1,0 +1,14 @@
+{
+ "teacher": "grok-4.20-0309-non-reasoning",
+ "messages": 1354,
+ "invalid": 0,
+ "kept": 1354,
+ "full_agreement": 0.909,
+ "field_agreement": {
+  "equipment": 0.922,
+  "depot": 0.919,
+  "fault_code": 0.936,
+  "minutes": 0.999,
+  "part": 0.998
+ }
+}

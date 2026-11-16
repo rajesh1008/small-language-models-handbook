@@ -1,0 +1,8 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12614.17it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 13491.45it/s]
+{"step": 0, "val_pair_acc": 0.0, "val_logp_chosen": -1.7169, "val_logp_rejected": -0.0995}
+{"step": 5, "loss": 0.3503, "reward_chosen": 0.855, "reward_rejected": -0.0144, "margin": 8.6941, "acc": 1.0, "logp_chosen": -1.3849, "logp_rejected": -0.1162, "grad_norm": 21.599, "seconds": 40.1}
+{"step": 10, "loss": 0.0383, "reward_chosen": 3.1464, "reward_rejected": -0.1028, "margin": 32.4922, "acc": 1.0, "logp_chosen": -0.6526, "logp_rejected": -0.1444, "grad_norm": 1.657, "seconds": 79.5}
+{"step": 15, "loss": 0.0101, "reward_chosen": 4.414, "reward_rejected": -0.2565, "margin": 46.7051, "acc": 1.0, "logp_chosen": -0.3126, "logp_rejected": -0.1744, "grad_norm": 0.238, "seconds": 126.3}
+{"step": 20, "loss": 0.0038, "reward_chosen": 4.7867, "reward_rejected": -0.7982, "margin": 55.8488, "acc": 1.0, "logp_chosen": -0.1244, "logp_rejected": -0.2696, "grad_norm": 0.129, "seconds": 157.3}

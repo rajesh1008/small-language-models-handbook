@@ -1,0 +1,28 @@
+sequenceDiagram
+    autonumber
+    participant E as Engineer
+    participant D as Data
+    participant T as Trainer
+    participant C as Checkpoints
+    participant V as Evaluation
+    E->>E: freeze model config, train config, data manifest
+    E->>D: tokenize sources
+    D-->>E: token files + counts + bytes per token
+    E->>T: start smoke test
+    T->>T: data check, 20 steps
+    T->>C: save, then resume once
+    T-->>E: finite loss, exact resume
+    E->>T: start pilot
+    loop every log interval
+        T->>V: held-out bits per byte (web, notes)
+        T->>C: atomic checkpoint at its interval
+    end
+    T-->>E: curves, tokens/s, forecast
+    alt forecast and curves acceptable
+        E->>T: main run (same code, same data)
+        T->>T: stable phase, then decay
+        T->>V: final evaluation
+        T->>C: export chosen checkpoint
+    else not acceptable
+        E->>E: change plan as a new named run
+    end

@@ -101,6 +101,7 @@ def main():
     ap.add_argument("--steps", type=int, default=200)
     ap.add_argument("--train-n", type=int, default=None, help="use only the first N training examples")
     ap.add_argument("--name", default=None, help="run name, default RUN")
+    ap.add_argument("--train-file", default=None, help="train on this JSONL instead (Chapter 21: teacher labels)")
     ap.add_argument("--threads", type=int, default=int(os.environ.get("THREADS", "6")))
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
@@ -115,7 +116,7 @@ def main():
     sfx = "-split" if a.run == "split" else ""
     mask = "none" if a.run == "unmasked" else "assistant"
     end = a.run != "noend"
-    train_ex = [render(e["messages"], tok, mask=mask, end_token=end) for e in load_jsonl(HERE / f"sft-train{sfx}.jsonl")][:a.train_n]
+    train_ex = [render(e["messages"], tok, mask=mask, end_token=end) for e in load_jsonl(a.train_file or HERE / f"sft-train{sfx}.jsonl")][:a.train_n]
     name = a.name or a.run
     val_ex = [render(e["messages"], tok) for e in load_jsonl(HERE / f"sft-val{sfx}.jsonl")]   # always scored on assistant tokens
     web = web_texts(725, 32, 2000)

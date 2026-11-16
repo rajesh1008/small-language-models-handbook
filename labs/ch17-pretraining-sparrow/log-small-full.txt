@@ -1,2 +1,4 @@
 {"data_check": {"max_id": 16383, "eot_in_head": 1663, "sample": " the right to life, liberty and the pursuit of happiness.<|endoftext|>Taking Play Seriously\nBy ROBIN"}}
 {"run": "small-full", "params": 5803200, "non_embedding": 2657472, "tokens_per_step": 4096, "planned_tokens": 6144000, "train_tokens_available": 143469322, "gflop_per_token": 0.0366, "threads": 2}
+{"run": "small-full", "params": 5803200, "non_embedding": 2657472, "tokens_per_step": 4096, "planned_tokens": 6144000, "train_tokens_available": 143469322, "gflop_per_token": 0.0366, "threads": 2, "wall_s_this_session": 2724, "final": {"step": 1499, "loss": 5.0515, "lr": 0.000309, "grad_norm": 0.384, "skipped": false, "tokens_per_s": 2169, "bpb_web": 1.7533, "bpb_notes": 0.3121, "bpb_train": 1.7679}}
+QUEUE17 DONE

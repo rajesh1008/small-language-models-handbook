@@ -1,0 +1,12 @@
+flowchart TD
+    A["Chapter 18 masked extractor<br/>30 blocks, 134.5M parameters"] --> B["Block influence on 64 training examples"]
+    B --> C{"Which K blocks?"}
+    C -->|"lowest influence"| D["Delete K blocks"]
+    C -->|"first K or last K<br/>(deliberate failures)"| D
+    D --> E{"Heal?"}
+    E -->|"none"| H["Evaluate"]
+    E -->|"SFT: 150 steps on records"| F["Pruned model, cross-entropy"]
+    E -->|"KD: 150 steps, T = 2, alpha = 0.5"| G["Pruned model, logits of the unpruned teacher"]
+    F --> H
+    G --> H
+    H --> I["Complete records and valid JSON (62 items)<br/>web bits per byte, parameters, latency"]

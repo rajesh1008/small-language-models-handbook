@@ -1,0 +1,25 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 51/272 [00:00<00:00, 498.92it/s]Loading weights:  81%|████████  | 219/272 [00:00<00:00, 1184.29it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1195.25it/s]
+{"step": 0, "val_loss": 1.5816, "bpb_web": 0.8234}
+{"step": 10, "loss": 0.4052, "targets": 345, "grad_norm": 3.978, "seconds": 71.0}
+{"step": 20, "loss": 0.2081, "targets": 339, "grad_norm": 1.388, "seconds": 105.5}
+{"step": 30, "loss": 0.0866, "targets": 344, "grad_norm": 1.065, "seconds": 140.6}
+{"step": 40, "loss": 0.0865, "targets": 345, "grad_norm": 0.981, "seconds": 180.4}
+{"step": 50, "loss": 0.0385, "targets": 345, "grad_norm": 0.708, "seconds": 222.2, "val_loss": 0.0394, "bpb_web": 0.8285}
+{"step": 60, "loss": 0.0399, "targets": 342, "grad_norm": 0.578, "seconds": 281.2}
+{"step": 70, "loss": 0.039, "targets": 343, "grad_norm": 0.65, "seconds": 319.5}
+{"step": 80, "loss": 0.0082, "targets": 342, "grad_norm": 0.299, "seconds": 357.3}
+{"step": 90, "loss": 0.0089, "targets": 346, "grad_norm": 0.365, "seconds": 393.1}
+{"step": 100, "loss": 0.0256, "targets": 337, "grad_norm": 0.612, "seconds": 427.9, "val_loss": 0.019, "bpb_web": 0.8292}
+{"step": 110, "loss": 0.0061, "targets": 344, "grad_norm": 0.155, "seconds": 487.9}
+{"step": 120, "loss": 0.0072, "targets": 338, "grad_norm": 0.173, "seconds": 526.0}
+{"step": 130, "loss": 0.0034, "targets": 342, "grad_norm": 0.11, "seconds": 565.8}
+{"step": 140, "loss": 0.0072, "targets": 341, "grad_norm": 0.246, "seconds": 605.4}
+{"step": 150, "loss": 0.0092, "targets": 338, "grad_norm": 0.24, "seconds": 646.4, "val_loss": 0.0105, "bpb_web": 0.8295}
+{"step": 160, "loss": 0.0112, "targets": 344, "grad_norm": 0.438, "seconds": 708.4}
+{"step": 170, "loss": 0.0098, "targets": 343, "grad_norm": 0.22, "seconds": 748.4}
+{"step": 180, "loss": 0.0141, "targets": 341, "grad_norm": 0.486, "seconds": 789.1}
+{"step": 190, "loss": 0.024, "targets": 343, "grad_norm": 0.717, "seconds": 829.9}
+{"step": 200, "loss": 0.0112, "targets": 345, "grad_norm": 0.489, "seconds": 872.6, "val_loss": 0.0092, "bpb_web": 0.8296}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.28it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.28it/s]
+{"run": "masked", "model": "HuggingFaceTB/SmolLM2-135M", "steps": 200, "train_examples": 1354, "target_fraction": 0.325, "train_seconds": 896, "start": {"step": 0, "val_loss": 1.5816, "bpb_web": 0.8234}, "end": {"step": 200, "loss": 0.0112, "targets": 345, "grad_norm": 0.489, "seconds": 872.6, "val_loss": 0.0092, "bpb_web": 0.8296}, "complete": 0.677, "valid_json": 1.0, "stopped": 1.0, "mean_tokens": 41.8, "fields": {"equipment": 0.984, "depot": 1.0, "fault_code": 1.0, "minutes": 0.694, "part": 0.984}}

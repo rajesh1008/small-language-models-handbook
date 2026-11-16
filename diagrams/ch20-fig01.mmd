@@ -1,0 +1,29 @@
+sequenceDiagram
+    autonumber
+    participant T as Trainer
+    participant P as Policy
+    participant R as Reward function
+    participant L as Loss
+    participant O as Optimiser
+    T->>T: draw 4 prompts
+    loop each prompt
+        T->>P: prompt (eval mode)
+        P-->>T: 8 sampled replies (T = 1, stop at im_end)
+        T->>R: reply text + known answer
+        R-->>T: reward and breakdown
+        T->>T: advantage = (r - group mean) / group std
+        T->>T: drop the group if all rewards are equal
+    end
+    T->>P: kept replies (no gradients)
+    P-->>L: old token log-probs
+    T->>P: kept replies (with gradients)
+    P-->>L: new token log-probs
+    L->>L: ratio = exp(new - old) per token
+    L->>L: min(ratio·A, clip(ratio, 1-εlow, 1+εhigh)·A)
+    opt KL weight > 0
+        L->>L: subtract β·KL(policy, reference)
+    end
+    L->>L: mean over all reply tokens in the batch
+    L-->>O: loss
+    O->>O: clip to 1.0, AdamW step
+    T->>T: log reward, length, groups used, rollout seconds

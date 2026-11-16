@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    participant S as Sampler
+    participant R as Renderer
+    participant C as Collator
+    participant M as Model
+    participant L as Loss
+    participant O as Optimiser
+    S->>S: next 8 indices from a shuffled order
+    opt replay fraction > 0
+        S->>S: add plain-text chunks (all tokens are targets)
+    end
+    S->>R: conversations
+    R->>R: ChatML IDs + labels (assistant content and im_end only)
+    R->>C: (ids, labels) per example
+    C->>C: right-pad ids with pad, labels with -100
+    C->>C: attention mask: 1 real, 0 pad
+    C->>M: x, labels, mask
+    M->>L: hidden states
+    L->>L: shift by one, keep label != -100
+    L->>L: project kept positions through lm_head
+    L-->>O: sum of cross-entropy / number of targets
+    O->>O: clip to 1.0, AdamW step

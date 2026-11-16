@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    participant S as Sampler
+    participant R as Renderer
+    participant C as Collator
+    participant P as Policy
+    participant F as Reference (frozen)
+    participant L as Loss
+    participant O as Optimiser
+    S->>R: 8 pairs (prompt, chosen, rejected)
+    R->>R: ChatML ids + labels for both replies (reply and im_end only)
+    R->>C: 16 sequences
+    C->>C: chosen rows 0-7, rejected rows 8-15, right-pad
+    C->>P: batch (with gradients)
+    P-->>L: summed log-prob per row
+    C->>F: same batch (no gradients)
+    F-->>L: summed log-prob per row
+    L->>L: margin = β[(πc - refc) - (πr - refr)]
+    L->>L: loss = mean(-log σ(margin))
+    L->>L: log rewards, pair accuracy, log-prob per token
+    L-->>O: loss
+    O->>O: clip to 1.0, AdamW step on policy only
