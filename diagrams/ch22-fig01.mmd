@@ -1,0 +1,19 @@
+flowchart LR
+    M[Dispatcher message] --> P1
+    M --> Q
+    M --> F1
+    subgraph Prompt path
+        P1["Prompt template<br/>instructions + 2 examples"] --> LM1["General model<br/>(Qwen3-1.7B, prompted)"]
+    end
+    subgraph Retrieval path
+        Q["Query builder<br/>depot, equipment, code"] --> WS[("Work-order store")]
+        WS --> CA["Context assembler<br/>past jobs into the prompt"]
+        CA --> LM2["General model"]
+    end
+    subgraph Fine-tune path
+        F1["Short prompt"] --> LM3["Fine-tuned small model<br/>(135M extractor)"]
+    end
+    LM1 --> C["Code: validate, add, normalise"]
+    LM2 --> C
+    LM3 --> C
+    C --> D[Dispatch system]

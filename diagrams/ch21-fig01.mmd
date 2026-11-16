@@ -12,6 +12,7 @@ sequenceDiagram
     T->>S: same sequences (with gradients)
     S-->>L: student log-prob of every reply token
     L->>L: per token: log p_student - log p_teacher
-    L->>L: mean over reply tokens (reverse-KL estimate)
+    L->>L: detached teacher-minus-student log-ratio credit
+    L->>L: policy-gradient surrogate on student log-probs
     L-->>O: loss
     O->>O: step the student

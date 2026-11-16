@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant E as Engineer
+    participant P as Decision procedure
+    participant W as Work-order store
+    participant R as Retrieval probe
+    E->>P: "What did we do last time at this site?"
+    P-->>E: Q1: can code do the failing step? No
+    E->>W: Do the needed facts change? Are they in the request?
+    W-->>E: New jobs daily, and not in the request
+    P-->>E: Q2: yes, so the lever is retrieve
+    E->>R: Text similarity only
+    R-->>E: precision@5 = 0.236
+    E->>R: Exact filter on depot, equipment, code, then rank
+    R-->>E: precision@5 = 0.999
+    E->>E: Record: structured query first, text ranking second
+    Note over E,R: Still to test: does the reader model use what is retrieved?
