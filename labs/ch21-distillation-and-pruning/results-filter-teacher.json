@@ -1,0 +1,15 @@
+{
+ "records": 1354,
+ "disagree_with_generator": 123,
+ "flagged": 108,
+ "flagged_and_disagree": 108,
+ "precision": 1.0,
+ "recall": 0.878,
+ "missed_disagreements": 15,
+ "kept": 1246,
+ "fallback": false,
+ "reasons": {
+  "null depot": 79,
+  "null fault_code": 29
+ }
+}
