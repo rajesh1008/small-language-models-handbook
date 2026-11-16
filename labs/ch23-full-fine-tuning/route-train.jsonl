@@ -1,0 +1,550 @@
+{"text": "Hey dispatch, can you send someone from the Columbus depot to check the cooling tower? Need to book a visit ASAP. Thanks.", "label": "request"}
+{"text": "Still at Dayton depot, found a fault on the boiler but can't fix it yet. No parts replaced, waiting on further info.", "label": "unfixed"}
+{"text": "Good morning team, just finished up at the Dayton depot. The heat pump was throwing an E38 fault code - turned out to be a worn drive belt. Replaced it and everything is running smoothly again. Total time on site was 45 minutes. Have a great day!  \n\nCheers,  \nMike", "label": "report"}
+{"text": "Good afternoon, \n\nI have just completed the repair on the traction lift at Bradford depot. The fault was E24; I replaced the drive belt. Total time on site: 3h56.\n\nKind regards,\n[Technician Name]", "label": "report"}
+{"text": "Good afternoon, just finished the job at Leeds depot. Cleared escalator fault code E59 by replacing the pressure switch. Time on site: 2h. All tested and working normally.", "label": "report"}
+{"text": "Escalator Dayton E59, replaced thermostat, 180min on site.", "label": "report"}
+{"text": "Hi team, just finished up at the Leeds depot. The heat pump was throwing an E45 fault code so I replaced the door operator and she's all sorted now. Time on site was 46 minutes. Cheers! \ud83d\ude0a", "label": "report"}
+{"text": "Still waiting on compressor kit from Bradford depot. Found leaking valve but no parts swapped yet, system still down.", "label": "unfixed"}
+{"text": "Can you check the Leeds depot for the traction lift controller warranty status please?", "label": "question"}
+{"text": "Stuck in traffic near Leeds depot, running about 40 mins late.", "label": "delay"}
+{"text": "Can you book a visit to Leeds depot please, chiller needs attention. Thanks.", "label": "request"}
+{"text": "the rooftop unit at leeds depot had fault code e24 i replaced the condenser fan and was on site for 1 hour", "label": "report"}
+{"text": "Arrived at Leeds depot, just starting now. Nothing finished yet.", "label": "arrival"}
+{"text": "Hi Dispatch, just wanted to let you know I've wrapped up at the Dayton depot. The cooling tower was throwing an E17 fault code, so I replaced the expansion valve and got everything running smoothly again. Total time on site was 2 hours 6 minutes. All tested and good to go! Have a great rest of the day!  \nCheers,  \nMike", "label": "report"}
+{"text": "Good afternoon, \n\nPlease be advised that I have completed the job at Leeds depot. The traction lift was showing fault code E10; this was resolved by replacing the door operator. Total time on site: 4 hours.\n\nKind regards,  \n[Technician Name]", "label": "report"}
+{"text": "Hi there! Just finished up at the Columbus depot. The boiler was showing fault code E10, so I replaced the control board. All tested and working perfectly now. Total time on site was about 1 hour. Let me know if you need anything else!  \n\nCheers,  \nMike", "label": "report"}
+{"text": "Good afternoon, just completed the call at Dayton depot. Replaced the faulty door operator on the air handler which was showing E10 fault code. Total time on site: 4h. Job now complete.", "label": "report"}
+{"text": "Job done at Dayton, boiler had E17, replaced condenser fan. On site 2h30. Back to depot now.", "label": "report"}
+{"text": "Hi Dispatch, just finished up at the Leeds depot. The heat pump was throwing an E10 fault code, so I replaced the contactor which sorted it out perfectly. All tested and running nicely now. Total time on site was 1.5 hours. Cheers, Mike", "label": "report"}
+{"text": "Job done on hydraulic lift at Columbus depot, cleared E17 fault by replacing contactor. On site 1hr 30min. Heading back.", "label": "report"}
+{"text": "Hey, boiler job at Columbus depot is cancelled, can we reschedule for next week?", "label": "cancel"}
+{"text": "Can you book a visit to Leeds depot please? Need a hand with the lift controller.", "label": "request"}
+{"text": "Just finished at Dayton depot. Boiler had E17 fault, replaced the relief valve. Tough job, took 2 hours on site. Knackered now.", "label": "report"}
+{"text": "Do you know the Leeds depot opening hours today?", "label": "question"}
+{"text": "Good afternoon, just to report that I have completed the job at Bradford depot. The traction lift with fault code E24 had a faulty contactor which has now been replaced. Total time on site: 1 hour 40 minutes. All tested and working normally. Thank you.", "label": "report"}
+{"text": "Job done on chiller at Leeds depot. Fault was E10, replaced control board. On site 180 mins. All good now.", "label": "report"}
+{"text": "Good afternoon, just finished the job at the Columbus depot. Replaced the faulty encoder on the air handler which was showing E45 fault code. Time on site: 278 minutes. All systems now operational. Thank you.", "label": "report"}
+{"text": "Escalator Dayton E24, replaced condenser fan, 48min on site.", "label": "report"}
+{"text": "Job done at Columbus, chiller E24 fault fixed by replacing contactor. On site 1h29, heading back.", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The cooling tower was showing fault code E45, so I replaced the condenser fan. All tested and running smoothly now. Spent 150 minutes on site. Cheers, Mike", "label": "report"}
+{"text": "Good afternoon, just finished the job at Bradford depot. The escalator was showing fault code E17; I replaced the pump seal. Time on site: 1h04. All now working correctly.", "label": "report"}
+{"text": "Got a faulty thermistor in stock at Bradford? Need one ASAP for this AC call, and can you book the van in for brake repair next week?", "label": "stock"}
+{"text": "Job done at Columbus. Boiler was E10, replaced condenser fan. On site 276 mins. Cheers.", "label": "report"}
+{"text": "Hey dispatch, found a fault on the chiller at Dayton depot but can't fix it yet. No parts replaced, still waiting on resolution.", "label": "unfixed"}
+{"text": "Hey, rooftop unit at Dayton depot cancelled. Can we reschedule for tomorrow?", "label": "cancel"}
+{"text": "Stuck at Columbus depot waiting on a parts pickup for the chiller, running about 45 min late.", "label": "delay"}
+{"text": "Hi team, just finished up at the Bradford depot. The cooling tower was throwing an E17 fault code, so I replaced the contactor which sorted it out nicely. All tested and running smoothly again now. Total time on site was 115 minutes. Cheers! \ud83d\ude0a", "label": "report"}
+{"text": "Good morning team,\n\nJust finished up at the Bradford depot. The boiler was showing fault code E10, so I replaced the relief valve. All tested and working perfectly now. I was on site for 1.5 hours.\n\nHave a great day!\nCheers, Mark", "label": "report"}
+{"text": "the split system at dayton is done fault code was e45 replaced the brake coil time on site 2h", "label": "report"}
+{"text": "Job done. Traction lift Leeds E45, replaced brake coil. 4hrs on site.", "label": "report"}
+{"text": "Arrived at Bradford depot, starting on the cooling tower now. Nothing finished yet.", "label": "arrival"}
+{"text": "Good afternoon, just completed the call at Leeds depot. Successfully repaired the traction lift after diagnosing fault code E59 and replacing the pressure switch. Total time on site: 104 minutes. Job now complete. Thank you.", "label": "report"}
+{"text": "Arrived at Bradford depot, starting on the air handler now. Nothing finished yet.", "label": "arrival"}
+{"text": "just finished on the escalator at leeds depot fault code e59 replaced the expansion valve time on site was 30 minutes", "label": "report"}
+{"text": "Sorry, traction lift at Columbus depot cancelled by site. Rescheduling for next week.", "label": "cancel"}
+{"text": "Hey, can you get a new capacitor and filters sent to Bradford depot for the rooftop unit on site 12? Van's also got a flat battery, needs a jump pack dropping off. Cheers.", "label": "stock"}
+{"text": "Good afternoon, just completed the call at Columbus depot. Reset fault code E17 on the traction lift after replacing the compressor. Time on site: 30 minutes. Job complete.", "label": "report"}
+{"text": "Just finished at Leeds depot. Chiller had E38 fault, replaced the control board. Tough job, been on site 3 hours 40 minutes and I'm knackered. Heading back.", "label": "report"}
+{"text": "Job done at Columbus, replaced filter bank on the heat pump, cleared E10 fault. On site 1hr 30mins. Heading back.", "label": "report"}
+{"text": "Can you get the ladder van from Bradford depot over to site? Rooftop unit needs the recovery machine and some new filters, van\u2019s brake light is out again too. Cheers.", "label": "stock"}
+{"text": "Job done Bradford split system E45, replaced pump seal, 150mins on site.", "label": "report"}
+{"text": "Good afternoon, just finished the job at Bradford depot. Replaced the relief valve on the rooftop unit after fault code E38. Time on site: 1h48. All now working correctly.", "label": "report"}
+{"text": "Thanks for the coffee this morning, boss. That traction lift at the Columbus depot nearly had me hanging around longer than expected \ud83d\ude02", "label": "social"}
+{"text": "Can you send someone from the Columbus depot to assist on this air con job? Need to book a visit.", "label": "request"}
+{"text": "Job done at Dayton, chiller had E31 fault. Replaced pressure switch, on site 3hrs. All gud now.", "label": "report"}
+{"text": "Hi Dispatch team, just finished up at the Leeds depot. The cooling tower was throwing an E45 fault code, so I replaced the expansion valve and got everything running smoothly again. All tested and working fine now. I was on site for 180 minutes. Cheers, Mike", "label": "report"}
+{"text": "the job at bradford is finished air handler had fault code e17 i replaced the brake coil and was on site for 133 minutes", "label": "report"}
+{"text": "Hi Dispatch team, just finished up at the Bradford depot. The cooling tower was showing fault code E17, so I replaced the faulty thermostat. All tested and working perfectly now. I was on site for about 2 hours. Cheers! \ud83d\ude0a  \nBest,  \nYour Lift & AC Tech", "label": "report"}
+{"text": "Job done at Dayton, cooling tower had E24. Replaced pump seal, on site 4h43. Heading back.", "label": "report"}
+{"text": "Hey dispatch, can you get the van's AC fixed at Columbus depot? It's overheating again and I need it sorted before my next call. Cheers.", "label": "stock"}
+{"text": "Just finished at Bradford depot, tricky heat pump with E59 fault. Replaced the control board. On site 43 mins, knackered now.", "label": "report"}
+{"text": "Just finished the hydraulic lift at Leeds depot, all good. Thanks for the coffee this morning, you legend! \ud83d\ude04", "label": "social"}
+{"text": "Good afternoon, just completed the call at Dayton depot. Replaced the condenser fan on the air handler which was displaying fault code E17. Total time on site: 45 minutes. Job complete.", "label": "report"}
+{"text": "Hey, thanks for the quick parts run this morning - that air handler in Bradford is finally behaving itself. Hope your day\u2019s going smoother than my last compressor!", "label": "social"}
+{"text": "Job cancelled at Dayton depot on the traction lift. Rescheduling for tomorrow.", "label": "cancel"}
+{"text": "the split system at bradford is all sorted fault code was e24 control board replaced and im done on site after 4h", "label": "report"}
+{"text": "Cheers Pete, that coffee from the Bradford depot was a lifesaver this morning. Almost felt human again.", "label": "social"}
+{"text": "Job done at Dayton depot. Hydraulic lift had E59 fault, replaced filter bank. Took 2 hours, pretty tough one. Back at base now, knackered.", "label": "report"}
+{"text": "Just finished at the Columbus depot. Chiller had an E45 fault, took 2.5 hours to sort. Replaced the door operator. Proper difficult one, I'm knackered.", "label": "report"}
+{"text": "Sorry, Bradford depot job cancelled - air handler not ready for service. Reschedule for next week?", "label": "cancel"}
+{"text": "Hey, found a fault on the rooftop unit at Leeds depot. Can't fix yet, no parts replaced, still waiting on parts. Will update soon.", "label": "unfixed"}
+{"text": "Job done, air handler Bradford E52, replaced contactor, 2hrs on site.", "label": "report"}
+{"text": "Hey dispatch, can you get a new expansion valve and some 410a stock sent to the Columbus depot? Heat pump's down and my van's also throwing a check engine light again. Cheers.", "label": "stock"}
+{"text": "Job done at Dayton, chiller had E59 so replaced compressor. On site 72 mins. All good now.", "label": "report"}
+{"text": "the rooftop unit at dayton is back online cleared fault code e52 replaced the drive belt on site for 43 minutes", "label": "report"}
+{"text": "Job done at Leeds depot, hydraulic lift had E10 fault. Replaced the encoder, on site 4hrs. All gud now.", "label": "report"}
+{"text": "Any chance you can check the warranty on this AHU fan motor for the Leeds depot? Thanks.", "label": "question"}
+{"text": "Job cancelled at Dayton depot, rescheduling for tomorrow AM.", "label": "cancel"}
+{"text": "Just finished at Bradford depot. Chiller had E31 fault, replaced the filter bank. Job was a proper nightmare, I'm knackered. 1 hour 30 mins on site.", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The boiler was throwing an E17 fault code so I replaced the brake coil. All sorted now and tested okay. I was on site for 1 and a half hours. Cheers! \ud83d\ude0a", "label": "report"}
+{"text": "Arrived at Leeds depot, starting on the hydraulic lift now. Nothing finished yet.", "label": "arrival"}
+{"text": "Do you know the opening hours for the Bradford depot? Need a filter for the rooftop unit on site.", "label": "question"}
+{"text": "Can you book a visit for the rooftop unit at Leeds depot? Needs a lift and AC tech to attend. Cheers.", "label": "request"}
+{"text": "Job done on cooling tower at Bradford. Cleared E31 by replacing door operator. On site 1h30. Back to depot.", "label": "report"}
+{"text": "Stuck in traffic near Bradford depot, running about 20 mins late.", "label": "delay"}
+{"text": "Good afternoon, just finished the job at Dayton depot. Completed repair on the traction lift, which was showing fault code E59. Replaced the expansion valve. Total time on site: 1 hour 30 minutes. \n\nBest regards,  \n[Technician Name]", "label": "report"}
+{"text": "Hey, what's the warranty on the Dayton depot's AC compressor units?", "label": "question"}
+{"text": "Sorry, escalator job at Bradford depot cancelled. Can we reschedule for tomorrow?", "label": "cancel"}
+{"text": "Can you book a visit for the Leeds depot air handler? Needs attention ASAP. Thanks.", "label": "request"}
+{"text": "Fault found on the heat pump at Dayton depot. Can't fix yet, still waiting on parts. No replacement done.", "label": "unfixed"}
+{"text": "Rooftop unit at Columbus depot has a faulty cooling valve. Can't fix yet, no parts replaced, still waiting on supply. Will update when I have more.", "label": "unfixed"}
+{"text": "Arrived at Dayton depot, starting on the heat pump now. Nothing finished yet.", "label": "arrival"}
+{"text": "Job done at Columbus, boiler had E24 fault. Replaced landing sensor, on site 70 mins. All gud now.", "label": "report"}
+{"text": "just finished the traction lift at columbus depot fault was e31 replaced the compressor time on site was 240 minutes", "label": "report"}
+{"text": "Escalator Bradford E52 compressor replaced. On site 3h59.", "label": "report"}
+{"text": "Cheers Pete, that brew you left in the van went down a treat. Leeds depot lads still can't believe you call it a \"cuppa\" \ud83d\ude02", "label": "social"}
+{"text": "Arrived at Dayton depot, starting on the lift and AC units now. Nothing finished yet.", "label": "arrival"}
+{"text": "Good afternoon, just finished the call at Dayton depot. Completed repair on the traction lift - replaced the encoder which was causing fault code E45. Time on site: 39 minutes. Unit now fully operational.", "label": "report"}
+{"text": "Hey team, just finished up at the Bradford depot. The heat pump was throwing an E45 fault code so I replaced the control board. All tested and working perfectly now. Only took 30 minutes on site. Have a great rest of the day! Cheers, Mike", "label": "report"}
+{"text": "Can you book a visit to Dayton depot for the split system? Needs a full service, no parts on van. Thanks.", "label": "request"}
+{"text": "Job cancelled at Bradford depot, rescheduling for tomorrow.", "label": "cancel"}
+{"text": "Hey, can you send someone from Dayton depot or book a visit for the AC unit on level 3? Needs further work.", "label": "request"}
+{"text": "Can you send someone from Bradford depot to book a visit on this boiler? Thanks.", "label": "request"}
+{"text": "Escalator Columbus E10, replaced landing sensor, 252min on site.", "label": "report"}
+{"text": "Arrived at Dayton depot, starting on the air handler now. Will update when further along.", "label": "arrival"}
+{"text": "Hey dispatch, found faulty pressure switch on the AHU at Dayton depot. Can't fix yet, no parts replaced, still waiting on the replacement.", "label": "unfixed"}
+{"text": "Job done at Columbus depot. Hydraulic lift had E52 fault, replaced door operator. Tough job, I'm knackered. 198 mins on site.", "label": "report"}
+{"text": "Running late, stuck in traffic from Leeds depot. Chiller job will be delayed.", "label": "delay"}
+{"text": "Hey, what's the warranty on the new fan coils from the Columbus depot?", "label": "question"}
+{"text": "Job done at Columbus, heat pump had E45. Replaced door operator. On site 45 mins. All gud now.", "label": "report"}
+{"text": "Job done on hydraulic lift at Leeds depot, cleared E10 by replacing filter bank. On site 2h. Heading back.", "label": "report"}
+{"text": "Running late, stuck in traffic leaving Dayton depot. Be there when I can.", "label": "delay"}
+{"text": "On site at Columbus depot. Customer cancelled the escalator repair, rescheduling for next Tuesday.", "label": "cancel"}
+{"text": "Job cancelled at Leeds depot, rescheduling for tomorrow.", "label": "cancel"}
+{"text": "Arrived at Bradford depot, just starting work now. Will update when there's progress.", "label": "arrival"}
+{"text": "Job done at Dayton. Cooling tower had E10, replaced door operator. On site 30 mins. Done.", "label": "report"}
+{"text": "Hey dispatch, need a new capacitor for the rooftop unit at Dayton depot and the van's got a flat in the back right tyre. Can you send spares and a spare wheel?", "label": "stock"}
+{"text": "Good afternoon, just completed the call at Dayton depot. Replaced the faulty brake coil on the air handler which was showing E17 fault code. Time on site: 1 hour 9 minutes. Job now complete. Thank you.", "label": "report"}
+{"text": "Just finished at Dayton depot on the chiller. Tough one - E24 fault, replaced the control board. On site 39 mins. Knackered now.", "label": "report"}
+{"text": "Can you send someone from Dayton depot to assist with this traction lift? Need to book a visit ASAP.", "label": "request"}
+{"text": "Just finished at Bradford depot. Cooling tower had E59 fault, took 224 minutes as it was a nightmare to access and replace the encoder. Absolutely shattered now.", "label": "report"}
+{"text": "Running late, stuck at Columbus depot waiting on a hydraulic lift part. Will update when moving.", "label": "delay"}
+{"text": "Just finished at Bradford depot on the hydraulic lift. Fault E45 was a blocked filter bank which I\u2019ve replaced. Job was a real slog, on site 1h and I\u2019m knackered. Heading back.", "label": "report"}
+{"text": "Arrived at Dayton depot, starting on the air handler now. Nothing finished yet.", "label": "arrival"}
+{"text": "Can you send someone from Bradford depot to check the cooling tower? Need to book a visit ASAP.", "label": "request"}
+{"text": "just finished up on the split system at columbus depot cleared the e10 fault replaced the control board time on site was 3h38 all good now", "label": "report"}
+{"text": "Hey, can you get the Leeds depot to send a replacement expansion valve for the chiller on site? Also need the van booked in for brake repair this week. Cheers.", "label": "stock"}
+{"text": "Job done at Bradford. Chiller had E31, replaced condenser fan. On site 22 mins. All gud now.", "label": "report"}
+{"text": "Job done on chiller at Bradford, fault E45 fixed by replacing pump seal. On site 45 mins.", "label": "report"}
+{"text": "Job done Bradford traction lift E17, replaced pump seal, 240mins on site.", "label": "report"}
+{"text": "Hey, what are the opening hours for the Columbus depot? Need to pick up an escalator part this afternoon.", "label": "question"}
+{"text": "Good afternoon, just completed the call at Bradford depot. Replaced the drive belt on the split system after diagnosing fault code E17. Total time on site: 266 minutes. Job now complete.", "label": "report"}
+{"text": "Hey dispatch, can you get a new belt and some glycol stock sent to the Dayton depot? Cooling tower fan motor is shot and my van's got a flat - need it sorted ASAP.", "label": "stock"}
+{"text": "Can you send someone from Columbus depot to assist on this site? Need help with the AC unit, can't resolve alone. Thanks.", "label": "request"}
+{"text": "Fault found on AC unit at Bradford depot, can't fix yet. Still waiting on parts, no replacement done.", "label": "unfixed"}
+{"text": "Job done at Bradford, boiler had E17 fault. Replaced the encoder, on site 1 and a half hours. All working now.", "label": "report"}
+{"text": "Hey dispatch, found a leaking evaporator on the split system at Dayton depot but can't fix yet. No parts replaced, still waiting on a new coil. Will update when it arrives.", "label": "unfixed"}
+{"text": "Stuck in traffic leaving the Dayton depot, running about 30 min late.", "label": "delay"}
+{"text": "Good afternoon, just to report that I have completed the escalator repair at Leeds depot. Fault code E59 was logged; the brake coil was replaced. Total time on site: 2 hours 20 minutes. Thank you.", "label": "report"}
+{"text": "Job cancelled at Dayton depot, boiler not needed. Rescheduling for next week.", "label": "cancel"}
+{"text": "Hey dispatch, can you get the Leeds depot to send over a new pump for the boiler and also book the van in for brake repair? Cheers.", "label": "stock"}
+{"text": "Stuck in traffic near the Leeds depot, running about 30 mins late. Will update when I can.", "label": "delay"}
+{"text": "Good afternoon, just completed the escalator repair at Leeds depot. Fault code E24 was logged; replaced the control board. Time on site: 37 minutes. Job now complete.", "label": "report"}
+{"text": "Still waiting on a new fan motor for the AHU at Bradford depot. Found the fault but no parts yet, nothing replaced. Will update when it arrives.", "label": "unfixed"}
+{"text": "Good afternoon, just completed the call at Columbus depot. Replaced the relief valve on the rooftop unit which had displayed fault code E38. Time on site: 3h32. Job completed.", "label": "report"}
+{"text": "Any idea where the fan belt for the Dayton depot AC is?", "label": "question"}
+{"text": "**Message:**\n\nGood afternoon, just finished the call at the Columbus depot. Replaced the expansion valve on the air handler due to fault code E24. Total time on site: 4 hours 57 minutes. Job complete.", "label": "report"}
+{"text": "Hey dispatch, thanks for the coffee this morning \u2013 saved my life on that Columbus depot call. These elevators ain't gonna fix themselves \ud83d\ude02", "label": "social"}
+{"text": "Still waiting on a replacement board for the AC in Leeds depot. Found faulty relay but no parts on van, job not complete.", "label": "unfixed"}
+{"text": "Hi Dispatch, just finished up at the Dayton depot. The cooling tower was throwing an E10 fault, so I replaced the pump seal and got everything running smoothly again. Took me about 3 hours on site. Let me know if you need anything else! Have a great day, Mike.", "label": "report"}
+{"text": "Fault found on rooftop unit at Leeds depot. Cannot fix yet, no parts replaced, still waiting on parts.", "label": "unfixed"}
+{"text": "Job at Columbus depot cancelled, reschedule for tomorrow.", "label": "cancel"}
+{"text": "Job done on heat pump at Bradford depot, cleared E38 by replacing filter bank. On site 2h29. Back now.", "label": "report"}
+{"text": "Hi, at Leeds depot on a traction lift - what's the warranty status on the main motor?", "label": "question"}
+{"text": "Just finished at Leeds depot. Cooling tower had E52 fault, replaced the filter bank. Tough job, I'm knackered. On site 1 hour 58 mins. Heading back.", "label": "report"}
+{"text": "Hey, what's the warranty on the chiller parts from Bradford depot? Cheers.", "label": "question"}
+{"text": "Stuck at Columbus depot waiting on a part for the cooling tower. Running about 45 min late.", "label": "delay"}
+{"text": "Sorry, Bradford rooftop unit job cancelled. Rescheduling for tomorrow.", "label": "cancel"}
+{"text": "Running late, stuck in traffic near Leeds depot. Will update when I can.", "label": "delay"}
+{"text": "the rooftop unit at columbus is back online cleared fault code e31 replaced the relief valve time on site 4h", "label": "report"}
+{"text": "Job done at Dayton, cooling tower E17 fixed by replacing landing sensor. On site 120 mins. All gud now.", "label": "report"}
+{"text": "Just letting you know the Leeds depot fridge is officially a biohazard again. Cheers for the bacon roll earlier, legend.", "label": "social"}
+{"text": "Just finished at Dayton depot on the hydraulic lift. Tough job with that E31 fault, had to replace the filter bank. On site 27 mins, heading back now. Knackered.", "label": "report"}
+{"text": "Hey, can you get the lads at Bradford depot to bring a new fan belt for the air handler on site? Also need the van looked at, brakes are spongy again. Cheers.", "label": "stock"}
+{"text": "Hey dispatch, rooftop unit at Columbus depot cancelled. Rescheduling for next week.", "label": "cancel"}
+{"text": "Good afternoon, just completed the job at Leeds depot. Replaced the faulty control board in the air handler which was showing E38. Total time on site: 44 minutes. Unit now fully operational.", "label": "report"}
+{"text": "Hey, found a faulty board on the heat pump at Bradford depot. Can't fix yet, no parts replaced, still waiting on a replacement.", "label": "unfixed"}
+{"text": "the rooftop unit at leeds depot had fault code e45 i replaced the drive belt and was on site for 182 minutes", "label": "report"}
+{"text": "Job done at Columbus, boiler had E52, replaced expansion valve. On site 1h. Back to depot now.", "label": "report"}
+{"text": "Good afternoon, just completed the call at Dayton depot. Reset fault code E17 on the traction lift after replacing the condenser fan. Total time on site: 1.5 hours. Job now complete.", "label": "report"}
+{"text": "Job done Leeds escalator E24 condenser fan replaced. 229mins on site.", "label": "report"}
+{"text": "Job complete at Leeds depot. Heat pump had E10 fault, replaced control board after a tough repair. On site 71 mins. Knackered now.", "label": "report"}
+{"text": "Stuck in traffic leaving the Columbus depot, running about 30 min late.", "label": "delay"}
+{"text": "Job finished at Leeds depot. Boiler had E38 fault, replaced thermostat. Tough job, took 2 hours 34 minutes. Absolutely knackered now.", "label": "report"}
+{"text": "Still waiting on a replacement board for the AC unit at Columbus depot. Fault logged but no parts swapped yet.", "label": "unfixed"}
+{"text": "Hi team, just finished up at the Bradford depot. The chiller was throwing an E52 fault code, so I replaced the pressure switch and got it running smoothly again. All tested and working fine now. I was on site for about 180 minutes. Cheers!", "label": "report"}
+{"text": "Job done at Bradford, heat pump had E17 fault. Replaced the thermostat, on site 2 hrs 40mins. Cheers.", "label": "report"}
+{"text": "Got a flat in the van on the way to Leeds depot, can you get the tyre sorted or send a spare wheel? Need it ASAP.", "label": "stock"}
+{"text": "Job done at Leeds depot. Chiller had E38 fault, replaced the thermostat. Took 1 hour 23 minutes on site. Knackered now.", "label": "report"}
+{"text": "Hey, what are the Dayton depot's opening hours today? Need to pick up a hydraulic lift part.", "label": "question"}
+{"text": "Any idea what time the Bradford depot closes today?", "label": "question"}
+{"text": "Job cancelled at Dayton depot, split system. Rescheduling for tomorrow.", "label": "cancel"}
+{"text": "Hi Dispatch team, just wanted to let you know I've wrapped up the job at the Leeds depot. The hydraulic lift was throwing an E45 fault code, so I replaced the landing sensor which sorted it out nicely. All tested and working fine now. I was on site for about 4 hours. Cheers! \ud83d\ude0a\n\nBest regards,  \nMark", "label": "report"}
+{"text": "Still waiting on parts from Columbus depot for the escalator motor fault. No fix yet, nothing replaced. Will update when they arrive.", "label": "unfixed"}
+{"text": "Hi Dispatch team, just finished up at the Leeds depot. The cooling tower was throwing an E59 fault code so I replaced the encoder which sorted it out nicely. All tested and back online. Total time on site was 2h23. Cheers! \ud83d\ude0a\n\nBest regards,  \nMark", "label": "report"}
+{"text": "Still waiting on that part from Leeds depot. Found burnt out contactor on the AHU but no replacement in van yet. Will update when it arrives.", "label": "unfixed"}
+{"text": "Hey dispatch, just wrapping up at the Columbus depot - that cooling tower was ice cold today, unlike my ex's heart. Thanks for the backup!", "label": "social"}
+{"text": "Good afternoon, just completed the job at Columbus depot. The escalator was showing fault code E17; I replaced the encoder. Total time on site: 4 hours 4 minutes. Equipment is now fully operational. Thank you.", "label": "report"}
+{"text": "Cheers Steve, just finished the hydraulic lift at Bradford depot. The thing was smoother than my last Tinder date! \ud83d\ude04", "label": "social"}
+{"text": "Hey dispatch, can you get the Dayton depot to send a new cooling tower fan belt and some refrigerant stock out to me? Also the van's got a flat on the rear left tyre, needs sorting ASAP. Thanks.", "label": "stock"}
+{"text": "Just finished at Leeds depot on the cooling tower, tricky E59 fault but replaced the brake coil. On site 60 mins, absolutely shattered now.", "label": "report"}
+{"text": "Hey dispatch, can you get a new van sent to Columbus depot? The split system's out again and our van's got a flat battery. Need recovery ASAP.", "label": "stock"}
+{"text": "Air handler Dayton E38, replaced door operator. On site 2h26.", "label": "report"}
+{"text": "the split system in bradford showed fault code e52 i replaced the contactor and was on site for 1 hour 40 minutes all working now", "label": "report"}
+{"text": "On site at Dayton depot. Traction lift job cancelled by customer, rescheduling for next week.", "label": "cancel"}
+{"text": "Hey, can you get the Bradford depot to send a replacement hydraulic seal kit for the lift and book the van in for brake repair? Need it ASAP.", "label": "stock"}
+{"text": "Hi there, just finished up at the Leeds depot. The hydraulic lift was throwing an E38 fault code, so I replaced the contactor which sorted it straight away. All tested and working fine now. Total time on site was 2 hours 3 minutes. Have a good one! Cheers, Mike", "label": "report"}
+{"text": "Job done at Dayton depot. Chiller was throwing E52, replaced the filter bank. Tough one, I'm knackered. 36 mins on site.", "label": "report"}
+{"text": "Arrived at Dayton depot, starting on the split system now. Nothing finished yet.", "label": "arrival"}
+{"text": "Escalator Bradford E17, replaced expansion valve, 120mins on site.", "label": "report"}
+{"text": "Job finished at Bradford depot on the hydraulic lift, fault E31. Replaced the condenser fan. On site 3hrs 18mins. Knackered now.", "label": "report"}
+{"text": "Fault found on heat pump at Bradford depot, couldn't repair yet as waiting on parts. No work completed, still on site.", "label": "unfixed"}
+{"text": "Job done at Bradford depot. Boiler had E17 fault, replaced pressure switch. Took 60 mins, pretty tough one. Knackered now.", "label": "report"}
+{"text": "Job done Leeds split system E45 pressure switch replaced. 47mins on site.", "label": "report"}
+{"text": "Hey thanks for the coffee this morning, that rooftop unit at the Columbus depot didn't stand a chance after that. Almost as stubborn as my ex-wife's AC.", "label": "social"}
+{"text": "What time does the Leeds depot close today? Need to pick up a part for this split system.", "label": "question"}
+{"text": "Can you send someone from Bradford depot to help with this split system? Need to book a visit ASAP.", "label": "request"}
+{"text": "Can you send someone from the Columbus depot? AC unit here needs a follow-up visit.", "label": "request"}
+{"text": "Hey, what's the warranty on the new filters for the rooftop unit from the Columbus depot?", "label": "question"}
+{"text": "Hey dispatch, can you get a new pump sent to Dayton depot for the boiler job? Also van's got a flat, needs sorting ASAP. Cheers.", "label": "stock"}
+{"text": "Job cancelled at Leeds depot, air handler unit rescheduled for tomorrow.", "label": "cancel"}
+{"text": "Good afternoon, just completed the call at Bradford depot. Replaced the faulty contactor on the air handler after diagnosing fault code E45. Time on site: 2 hours 39 minutes. Job now complete.", "label": "report"}
+{"text": "Job done on hydraulic lift at Columbus depot, cleared E38 by replacing condenser fan. On site 1hr 30mins. Heading back.", "label": "report"}
+{"text": "Hey dispatch, need a new blower motor from Columbus depot stock and the van's got a flat - can you sort a spare or repair? Thanks.", "label": "stock"}
+{"text": "Job done at Dayton, cooling tower had E17, replaced the pump seal. On site 101 mins. All gud now.", "label": "report"}
+{"text": "Escalator Columbus E52, replaced door operator, 180min on site.", "label": "report"}
+{"text": "Job done on hydraulic lift at Leeds depot, cleared E59 by replacing compressor. On site 4h25. Heading back now.", "label": "report"}
+{"text": "Just finished at Leeds depot, tricky one on the chiller with E31 fault. Replaced the compressor. On site 4 hours 8 minutes. Knackered now.", "label": "report"}
+{"text": "Traction lift Leeds E45 sorted, replaced expansion valve, 120min on site.", "label": "report"}
+{"text": "Arrived at Dayton depot, starting on the hydraulic lift now. Nothing finished yet.", "label": "arrival"}
+{"text": "What time does the Bradford depot close today?", "label": "question"}
+{"text": "Good afternoon, just completed the call at Leeds depot. Replaced the brake coil on the rooftop unit due to fault code E38. Total time on site: 3 hours. Job now complete.", "label": "report"}
+{"text": "Hey, any idea where the spare hydraulic cylinder for the Columbus depot lift is? Need it ASAP.", "label": "question"}
+{"text": "Hey dispatch, traction lift at Dayton depot has a fault on the air con unit, can you send someone or book a visit?", "label": "request"}
+{"text": "Hey dispatch, can you get a new expansion valve and gauges sent to the Columbus depot? On site with a split system that needs them before I can finish. Also the van's got a flat, can workshop sort it this afternoon?", "label": "stock"}
+{"text": "Hey dispatch, found faulty pressure switch on the AC unit at Columbus depot. Can't fix yet, still waiting on parts. No replacement done. Will update when I can.", "label": "unfixed"}
+{"text": "Can you send someone from Bradford depot to assist? Got a split system here needing a second pair of hands. Cheers.", "label": "request"}
+{"text": "Stuck in traffic heading back from Leeds depot, chiller repair is gonna be late.", "label": "delay"}
+{"text": "Still at Leeds depot. Found faulty boiler pump but no spare in van. Awaiting parts, nothing replaced yet.", "label": "unfixed"}
+{"text": "Just finished at Dayton depot, tough job on the chiller with E52 fault. Replaced the condenser fan. On site 45 mins, pretty knackered now.", "label": "report"}
+{"text": "Running late, stuck at Leeds depot waiting on parts for the cooling tower. Will update when moving.", "label": "delay"}
+{"text": "Job done Dayton air handler E10, replaced contactor. 45min on site.", "label": "report"}
+{"text": "Job done Leeds boiler E31, replaced encoder. On site 2hrs 52mins. Heading back now.", "label": "report"}
+{"text": "Running late, stuck in traffic from Leeds depot. Heat pump job next, will update when I get there.", "label": "delay"}
+{"text": "the rooftop unit at leeds depot had fault code e24 i replaced the compressor and was on site for 30 minutes", "label": "report"}
+{"text": "the escalator at bradford depot showed fault code e24 i replaced the compressor and was on site for 2 hours 15 minutes", "label": "report"}
+{"text": "Cheers Pete, that coffee from the Leeds depot this morning was proper rocket fuel \ud83d\ude02", "label": "social"}
+{"text": "Hi team, just finished up at the Bradford depot. The chiller was throwing an E59 fault code, so I replaced the faulty thermostat. All tested and running nicely now. Total time on site was 4h. Cheers! \ud83d\ude0a", "label": "report"}
+{"text": "Sorry, job at Bradford depot cancelled - customer rescheduled cooling tower service for next week.", "label": "cancel"}
+{"text": "Job done at Leeds depot, chiller had E38 fault. Replaced drive belt, on site 2 hours. All gud now.", "label": "report"}
+{"text": "Job done, traction lift Columbus E38, replaced drive belt, 4h20 on site.", "label": "report"}
+{"text": "Hey dispatch, can you book a visit or send someone to the Columbus depot? Got a split system down here needing attention. Thanks.", "label": "request"}
+{"text": "Hi Dispatch Team,\n\nJust wanted to let you know I've wrapped up at the Dayton depot. The hydraulic lift was throwing an E38 fault code, which turned out to be a faulty expansion valve. Replaced it and everything is now running smoothly again. Total time on site was 1 and a half hours.\n\nHave a great rest of the day!\n\nCheers,  \nMike", "label": "report"}
+{"text": "Hey team, just wrapping up at the Dayton depot. Found the boiler throwing an E45 fault code - replaced the faulty pressure switch and got it running smoothly again. Total time on site was 140 minutes. All good now! \n\nCheers,  \nMike", "label": "report"}
+{"text": "Can you send someone from Bradford depot to assist on this job? Need to book a follow-up visit.", "label": "request"}
+{"text": "Good afternoon, just finished the job at Bradford depot. Reset escalator fault E59 by replacing the door operator. Time on site: 4h16. All tested and back in service. Thank you.", "label": "report"}
+{"text": "Sorry, job at Leeds depot cancelled - cooling tower access issue. Rescheduling for next week.", "label": "cancel"}
+{"text": "Cheers Bob, that joke about the Leeds depot hydraulic lift had me in stitches all morning! \ud83d\ude02", "label": "social"}
+{"text": "Hey team, just finished up at the Bradford depot. The chiller was throwing an E52 fault code, so I replaced the control board and got everything running smoothly again. Took me about 4h on site in total. All tested and working well now! \n\nCheers,  \nMike", "label": "report"}
+{"text": "Just finished at Leeds depot on the heat pump, cleared fault E38 by replacing the brake coil. Tough job, I'm knackered. 84 mins on site.", "label": "report"}
+{"text": "Job done Bradford traction lift E31 encoder replaced. On site 1h8m.", "label": "report"}
+{"text": "Job done at Leeds depot, heat pump had E31 fault. Replaced control board, on site 30 mins. All gud now.", "label": "report"}
+{"text": "Job done at Dayton, boiler had E38, replaced brake coil. On site 1h30. All gud now.", "label": "report"}
+{"text": "Can you send someone from Bradford depot to assist? Need help on this air-con job, cheers.", "label": "request"}
+{"text": "Any idea where the fan belt for the Leeds depot AC unit is?", "label": "question"}
+{"text": "Good afternoon, just completed the job at Columbus depot. Replaced the compressor in the split system due to fault code E38. Total time on site: 60 minutes. Unit now operating normally.", "label": "report"}
+{"text": "Job done at Dayton, cooling tower had E10 fault. Replaced control board, on site 4 and a half hours. All gud now.", "label": "report"}
+{"text": "Job done on chiller at Bradford depot. Fault E45 fixed by replacing contactor. On site 240 mins. All gud now.", "label": "report"}
+{"text": "Hey, what's the warranty on the Dayton depot AC compressor?", "label": "question"}
+{"text": "the traction lift at columbus is back up and running fault code was e59 i replaced the contactor and was on site for 50 minutes", "label": "report"}
+{"text": "Stuck in traffic heading out from the Dayton depot, running about 30 min late.", "label": "delay"}
+{"text": "Hey dispatch, found a leaking evaporator on the split system at Dayton depot but can't fix yet, no parts replaced and still waiting on a new coil. Will update soon.", "label": "unfixed"}
+{"text": "Job done on hydraulic lift at Columbus depot, cleared E31 by replacing landing sensor. On site 2h. Heading back.", "label": "report"}
+{"text": "Job done at Leeds depot, chiller was throwing E17. Replaced the pressure switch. Tough job, absolutely knackered now. 34 mins on site.", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The chiller was showing fault code E17, so I replaced the thermostat and got it running smoothly again. All done and tested, only took 30 minutes on site. Cheers! \ud83d\ude0a\n\nBest,  \nMark", "label": "report"}
+{"text": "Can you get the traction lift gear puller sent over from Dayton depot? Also van needs brake pads ASAP. Cheers.", "label": "stock"}
+{"text": "Arrived at Bradford depot, starting on the lifts now. Nothing finished yet.", "label": "arrival"}
+{"text": "the escalator at bradford depot fault code e24 has been fixed by replacing the relief valve im done on site after 1 hour 41 minutes", "label": "report"}
+{"text": "Can you send someone from Bradford depot to assist? Need an extra pair of hands on this lift repair. Thanks.", "label": "request"}
+{"text": "Air handler Leeds E38, filter bank replaced. On site 4h01.", "label": "report"}
+{"text": "the escalator at columbus is back in service fault code was e31 i replaced the pressure switch and was on site for 3 hours", "label": "report"}
+{"text": "Arrived at Leeds depot, starting work now. Nothing finished yet.", "label": "arrival"}
+{"text": "Good afternoon, \n\nI have just completed the repair on the escalator at Dayton depot. The fault code was E31; I replaced the encoder. Total time on site: 1h15.\n\nKind regards,\n[Technician Name]", "label": "report"}
+{"text": "Hi Dispatch team, just finished up at the Leeds depot. The hydraulic lift was throwing an E24 fault code, so I replaced the pressure switch and got everything tested and working perfectly again. Total time on site was 2 hours 28 minutes. Hope you have a good rest of the day! Cheers, Mike", "label": "report"}
+{"text": "Good afternoon, just finished the job at Bradford depot. Replaced the drive belt on the air handler due to fault code E52. Time on site: 150 minutes. All now working correctly. Thank you.", "label": "report"}
+{"text": "Job complete at Dayton depot. Boiler had E52 fault, replaced control board. Tough job, took 1 hour on site. Knackered now.", "label": "report"}
+{"text": "Job done at Dayton, boiler had E52, replaced the pump seal. On site 60 mins. Back on road.", "label": "report"}
+{"text": "Hey dispatch, can you send someone from the Columbus depot to assist on this site? Need extra hands on the lift repair. Thanks.", "label": "request"}
+{"text": "Just finished at Leeds depot, cooling tower had E45 fault. Replaced the filter bank but it was a real slog, on site 30 mins. Knackered now.", "label": "report"}
+{"text": "Waiting on a replacement PCB for the heat pump at Leeds depot. Fault logged but not fixed yet, no parts swapped. Still on site.", "label": "unfixed"}
+{"text": "Hi Dispatch team, just finished up at the Leeds depot. The boiler was throwing an E17 fault code so I replaced the filter bank, which seems to have sorted it nicely. Total time on site was 216 minutes. All good now! Cheers, Mike", "label": "report"}
+{"text": "Hi team, just finished up at the Leeds depot. The hydraulic lift was throwing an E52 fault code - turned out to be a faulty thermostat. Replaced it and everything is now running smoothly again. Total time on site was 2h31. Let me know if you need anything else! Cheers, Mark", "label": "report"}
+{"text": "Hi Dispatch,\n\nJust wanted to let you know I've wrapped up at the Leeds depot. The hydraulic lift was throwing up an E52 fault code, which turned out to be a worn pump seal. Replaced it and everything is now running smoothly again. Only took 30 minutes on site.\n\nCheers,\nMike", "label": "report"}
+{"text": "Job done at Columbus, chiller had E45 fault. Replaced the encoder, all good now. On site 1h.", "label": "report"}
+{"text": "Just finished at Dayton depot. Chiller had E31 fault, replaced the filter bank. Tough job, I'm wiped. On site 28 minutes.", "label": "report"}
+{"text": "Just finished at Leeds depot on the heat pump. Fault was E31, replaced the pump seal. Tough job, took 3 hours on site. Knackered now.", "label": "report"}
+{"text": "the air handler in columbus showed fault code e31 i replaced the landing sensor and was on site for 211 minutes", "label": "report"}
+{"text": "Thanks for the coffee this morning, you legend. Almost made me forget I was heading to the Dayton depot again \ud83d\ude02", "label": "social"}
+{"text": "Thanks for the coffee this morning, proper hero! Just fixed that dodgy boiler at Leeds depot, now it's warmer than my ex's temper. \ud83d\ude02", "label": "social"}
+{"text": "Cheers Steve, that brew hit the spot! See you back at the Leeds depot later \ud83d\ude02", "label": "social"}
+{"text": "Good afternoon, just finished the call at Leeds depot. Completed repair on the split system which was showing fault code E24. Replaced the pump seal. Total time on site: 85 minutes. Job now complete.", "label": "report"}
+{"text": "Just finished at Columbus depot. Heat pump had E17 fault, replaced the pressure switch. Tough job, I'm wiped. 45 mins on site.", "label": "report"}
+{"text": "Can you get the Leeds depot to send over a new compressor for this split system? Van's also got a flat battery, needs a jump or swap when I'm back. Cheers.", "label": "stock"}
+{"text": "Job complete at Dayton depot. Cooling tower had E59 fault, replaced filter bank. Tough job, on site 120 mins. Pretty wiped out now.", "label": "report"}
+{"text": "the escalator at columbus is back online fault code e52 relief valve replaced and tested time on site was 30 minutes", "label": "report"}
+{"text": "Arrived at Dayton depot, starting on the escalator now. Nothing finished yet.", "label": "arrival"}
+{"text": "the split system at dayton is back up and running fault code was e24 replaced the brake coil time on site was 4h19", "label": "report"}
+{"text": "Job done: traction lift Leeds E59, thermostat replaced, 45min on site.", "label": "report"}
+{"text": "Job done on cooling tower at Leeds depot. Fault E31 fixed, replaced the contactor. On site 2h45. Cheers.", "label": "report"}
+{"text": "Can you book a visit to Bradford depot for me please? Lift 3 needs air con unit swapping, can't do it solo.", "label": "request"}
+{"text": "Job cancelled at Dayton depot - rooftop unit access issue. Rescheduling for tomorrow.", "label": "cancel"}
+{"text": "the air handler in columbus showed e38 so i replaced the brake coil and was on site for 55 minutes", "label": "report"}
+{"text": "Still waiting on parts from Dayton depot. Found fault on the boiler but can't fix yet, no parts replaced. Update when I hear back.", "label": "unfixed"}
+{"text": "Job done at Leeds, boiler had E31 fault. Replaced the contactor, all working now. On site 1h.", "label": "report"}
+{"text": "just finished up on the traction lift at columbus depot cleared the e38 fault by replacing the filter bank took 4 hours on site all good now", "label": "report"}
+{"text": "Hey dispatch, boiler job at Dayton depot has been cancelled. Can you reschedule for next week?", "label": "cancel"}
+{"text": "Stuck in traffic heading from Leeds depot, split system job will be late.", "label": "delay"}
+{"text": "Good morning team, just finished up at the Leeds depot. The cooling tower was throwing an E59 fault code, so I replaced the thermostat and got everything running smoothly again. Total time on site was 244 minutes. Let me know if you need anything else! Cheers, Dave", "label": "report"}
+{"text": "Good afternoon, \n\nPlease be advised that I have completed the repair on the escalator at Leeds depot. The fault code E45 was logged; the expansion valve was replaced. Total time on site: 4h23.\n\nKind regards,  \n[Technician Name]", "label": "report"}
+{"text": "Can you send someone from Leeds depot to book a visit on this boiler? Need a hand.", "label": "request"}
+{"text": "Job done at Leeds depot. Cooling tower had E10 fault, replaced drive belt. On site 30 mins. All gud now.", "label": "report"}
+{"text": "Good afternoon, \n\nI have just completed the repair on the traction lift at Columbus depot. The fault was E45, caused by a failed brake coil which has now been replaced. Time on site: 1h56.\n\nKind regards,  \n[Technician Name]", "label": "report"}
+{"text": "Hi Dispatch, just finished up at the Dayton depot. The heat pump was throwing an E52 fault code - replaced the door operator and everything is now running smoothly again. Spent 2h30 on site. Let me know if you need anything else! Have a great day, Mike.", "label": "report"}
+{"text": "Just finished at the Columbus depot. Heat pump had E52 fault, replaced the contactor. Tough job, I'm wiped. 90 minutes on site.", "label": "report"}
+{"text": "Job done Bradford traction lift E52 brake coil replaced, 2.5hrs on site.", "label": "report"}
+{"text": "Can you send someone from Dayton depot to assist? Need an extra pair of hands on this lift repair. Book a visit for tomorrow if possible.", "label": "request"}
+{"text": "Job done, rooftop unit Bradford E59, replaced contactor, 45min on site.", "label": "report"}
+{"text": "Can you send someone from Leeds depot to cover this air con job? Need to book a visit ASAP.", "label": "request"}
+{"text": "Hey, what's the warranty on the cooling tower fan motor from Dayton depot?", "label": "question"}
+{"text": "Good afternoon, just completed the job at Columbus depot. Replaced the compressor on the escalator due to E24 fault code. Time on site: 30 minutes. All tested and working normally.", "label": "report"}
+{"text": "Good afternoon, just completed the escalator repair at Leeds depot. Fault code E24 was logged; replaced the filter bank. Total time on site: 2 hours 30 minutes. Job now complete.", "label": "report"}
+{"text": "Stuck at Columbus depot waiting on a heat pump compressor, running about 45 min late.", "label": "delay"}
+{"text": "just finished on the traction lift at dayton fault was e10 replaced the thermostat time on site 3h all good now", "label": "report"}
+{"text": "Stuck at Columbus depot waiting on a part for the split system, running about 45 min late.", "label": "delay"}
+{"text": "Job done, traction lift Bradford E24, replaced condenser fan, 4h on site.", "label": "report"}
+{"text": "the rooftop unit at the columbus depot had fault code e31 i replaced the condenser fan and was on site for 1 hour 36 minutes", "label": "report"}
+{"text": "Can you send someone from Bradford depot to assist? Need a second pair of hands on this lift job. Cheers.", "label": "request"}
+{"text": "Cheers Dave, that was a belter of a brew this morning. Leeds depot crew still owe me a bacon butty though! \ud83d\ude04", "label": "social"}
+{"text": "Hey dispatch, can you get the ladder rack fixed on van 47 at Bradford depot please? It's bent again. Cheers.", "label": "stock"}
+{"text": "Job done at Dayton. Boiler had E45, replaced expansion valve. On site 89 mins. All good now.", "label": "report"}
+{"text": "Job done: split system at Columbus, cleared E38, replaced filter bank. On site 3h15.", "label": "report"}
+{"text": "Hey dispatch, found a bad contactor on the AC at Dayton depot but didn't have the right part on the van. No replacement done, still waiting on parts. Will update when I can.", "label": "unfixed"}
+{"text": "Can you get the Leeds depot to send a replacement hydraulic seal kit for the lift? Also need the van booked in for brake repair asap. Cheers.", "label": "stock"}
+{"text": "Job finished at Leeds depot. Boiler had E52 fault, replaced thermostat after a tough repair. On site 240 mins, pretty knackered now.", "label": "report"}
+{"text": "Good afternoon, just finished the job at the Columbus depot. Replaced the faulty contactor in the air handler which was showing E10 fault code. Time on site: 3 hours 28 minutes. Unit now running normally. Thank you.", "label": "report"}
+{"text": "Job done on hydraulic lift at Dayton. Cleared E31, replaced compressor. On site 2h39. Heading back.", "label": "report"}
+{"text": "Sorry, Leeds depot job cancelled - escalator repair rescheduled for tomorrow.", "label": "cancel"}
+{"text": "the escalator at dayton is back up i cleared fault code e45 and replaced the thermostat was on site for 45 minutes", "label": "report"}
+{"text": "Escalator Leeds E31, replaced expansion valve. On site 3h50.", "label": "report"}
+{"text": "Hi Dispatch, just finished up at the Bradford depot. The heat pump was throwing an E59 fault code, so I replaced the drive belt and it's all running smoothly again now. Was on site for 45 minutes. Cheers, Mike", "label": "report"}
+{"text": "Job cancelled at Dayton depot, boiler not needed. Reschedule for next week?", "label": "cancel"}
+{"text": "Traction lift Dayton E52, replaced compressor. On site 1h12.", "label": "report"}
+{"text": "Good afternoon, just completed the call at Dayton depot. Replaced the condenser fan on the split system due to E17 fault. Time on site: 2h48. Job now complete.", "label": "report"}
+{"text": "Cheers Bob, that was a belter of a bacon butty from the Leeds depot this morning. Saved my life! \ud83d\ude02", "label": "social"}
+{"text": "Good afternoon, \n\nPlease be advised that I have completed the job at Dayton depot. The escalator was showing fault code E52. I replaced the filter bank and the unit is now operating normally. Total time on site: 3 hours.\n\nThank you.", "label": "report"}
+{"text": "Arrived at Bradford depot, just starting work now. Nothing finished yet.", "label": "arrival"}
+{"text": "Just finished at Bradford depot. Cooling tower had E10 fault, replaced the compressor. Tough job, absolutely shattered now. On site 2hrs 15mins.", "label": "report"}
+{"text": "Sorry, the AC repair at the Columbus depot has been cancelled by the customer. Can we reschedule for next week?", "label": "cancel"}
+{"text": "Traction lift Dayton E31, replaced filter bank. 1h on site.", "label": "report"}
+{"text": "Hey, Dayton depot job rescheduled - boiler issue on hold, will update dispatch.", "label": "cancel"}
+{"text": "Hi Dispatch team, just finished up at the Columbus depot. The boiler was throwing an E52 fault code, so I replaced the compressor and got everything running smoothly again. Total time on site was 1 hour 30 minutes. Hope that helps with the log! Have a great rest of the day, talk soon!  \nCheers,  \nTech Mike", "label": "report"}
+{"text": "Hey dispatch, at Columbus depot on an air handler job - need the big puller tool and some 3\" vibration isolators from stock. Also van's got a flat, can we get it swapped?", "label": "stock"}
+{"text": "Good afternoon, just completed the job at Dayton depot. Replaced the pump seal on the traction lift due to fault code E59. Total time on site: 1.5 hours. All systems now operating normally. Thank you.", "label": "report"}
+{"text": "Arrived at Bradford depot, starting on the escalator now. Nothing finished yet.", "label": "arrival"}
+{"text": "Can you send a van over to Dayton depot with a new split system pump? Mine's still leaking and the tools I need are on it. Cheers.", "label": "stock"}
+{"text": "Job done, rooftop unit Leeds, cleared E31, replaced relief valve, 2h30 on site.", "label": "report"}
+{"text": "Arrived at Columbus depot, starting on the lift and AC now. Nothing finished yet.", "label": "arrival"}
+{"text": "Job done on hydraulic lift at Dayton, cleared E52 by replacing drive belt. On site 47 mins. Heading back.", "label": "report"}
+{"text": "Hey dispatch, thanks for the coffee run earlier - you saved a frozen tech! Back at Dayton depot now.", "label": "social"}
+{"text": "Hi Dispatch, just finished up at the Dayton depot. The heat pump was throwing an E59 fault code \u2013 replaced the worn drive belt and she's running smoothly again. Total time on site was 1h03. Let me know if you need anything else! Cheers, Mike", "label": "report"}
+{"text": "Good afternoon, just completed the call at Dayton depot. Replaced the expansion valve on the rooftop unit after diagnosing fault code E31. Time on site: 50 minutes. Job now complete.", "label": "report"}
+{"text": "Hey, found a faulty valve on the boiler at Bradford depot. Can't fix yet, no parts replaced, still waiting on the part.", "label": "unfixed"}
+{"text": "Hi team, just finished up at the Leeds depot. The boiler was throwing an E59 fault code, so I replaced the brake coil which sorted it out nicely. Total time on site was 2 hours 30 minutes. All tested and working perfectly now. Have a good rest of the day! Cheers, Dave", "label": "report"}
+{"text": "What time does the Bradford depot open tomorrow?", "label": "question"}
+{"text": "Stuck in traffic near Dayton depot, running about 30 min late.", "label": "delay"}
+{"text": "Hey, what are the Columbus depot opening hours tomorrow? Need to pick up a boiler part first thing.", "label": "question"}
+{"text": "Hey, what are the Bradford depot's opening hours today?", "label": "question"}
+{"text": "Hi Dispatch team, just finished up at the Bradford depot. The hydraulic lift was throwing an E10 fault code - turned out to be a worn pump seal which I\u2019ve now replaced. All tested and working perfectly again. Total time on site was 120 minutes. Have a great rest of the day! Cheers, Mike", "label": "report"}
+{"text": "Just finished at Leeds depot on the hydraulic lift, fault E52. Replaced the compressor. On site for 4 hours 59 minutes. Knackered now.", "label": "report"}
+{"text": "Escalator Bradford E31, replaced drive belt, 2h48 on site.", "label": "report"}
+{"text": "Air handler Columbus E52 encoder replaced, 52min on site.", "label": "report"}
+{"text": "Sorry, Bradford depot chiller job has been cancelled. Can we reschedule for next week?", "label": "cancel"}
+{"text": "Job done on heat pump at Leeds depot, cleared E38 by replacing control board. On site 4 hours 34 mins. Heading back.", "label": "report"}
+{"text": "Hey, what's the opening hours for the Dayton depot? Need a part for this rooftop unit.", "label": "question"}
+{"text": "Good morning team, just finished up at the Bradford depot. The hydraulic lift was throwing an E17 fault code, so I replaced the brake coil and got it all tested and working smoothly again. Total time on site was 268 minutes. Cheers! \ud83d\ude0a \n\nBest regards,  \nMike", "label": "report"}
+{"text": "Escalator Columbus E24, replaced relief valve, on site 1h30.", "label": "report"}
+{"text": "Just finished at Bradford depot. Chiller had E59 fault, took 3h altogether - replaced the condenser fan. Proper nightmare of a job, knackered now.", "label": "report"}
+{"text": "Hey, what's the warranty on the escalator motor from Dayton depot?", "label": "question"}
+{"text": "Arrived at Dayton depot, starting on the cooling tower now. Nothing finished yet.", "label": "arrival"}
+{"text": "Escalator at Dayton depot has a faulty brake sensor. Can't fix yet, no parts replaced, still waiting on a replacement unit from stores.", "label": "unfixed"}
+{"text": "Air handler Columbus E38 encoder replaced, 3hrs on site.", "label": "report"}
+{"text": "Hey, thanks for the coffee this morning, you legend. Almost fixed that Dayton depot unit with just my sarcasm.", "label": "social"}
+{"text": "Hey dispatch, can you get the Dayton depot to send over a hydraulic seal kit and a new pressure hose for the lift? Also, van's got a coolant leak that needs looking at ASAP. Cheers.", "label": "stock"}
+{"text": "Air handler Dayton E52, replaced compressor. On site 3h49.", "label": "report"}
+{"text": "On site at Leeds depot, rooftop unit needs a new compressor but I've no stock left in the van. Can you get one sent over or swap me a stocked van? Cheers.", "label": "stock"}
+{"text": "Hey dispatch, can you get a new pump and some 15mm fittings ready at Dayton depot? Also the van's got a knocking noise from the rear axle again, needs looking at. Boiler's still down, will update shortly.", "label": "stock"}
+{"text": "Good afternoon, just finished the call at Dayton depot. Completed repair on the split system which had E17 fault code. Replaced the pump seal. Time on site: 60 minutes. All tested and working correctly.", "label": "report"}
+{"text": "Hey, found a bearing fault on the cooling tower fan at Leeds depot. Can't fix yet, no parts replaced, still waiting on delivery. Will update when I have more.", "label": "unfixed"}
+{"text": "Job done. Traction lift Bradford E10, replaced pump seal. 2.5hrs on site.", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The cooling tower was throwing an E45 fault code, so I replaced the brake coil and got everything running smoothly again. Total time on site was 2 hours 2 minutes. All good now!  \n\nCheers,  \nDave", "label": "report"}
+{"text": "Running late, stuck in traffic from Dayton depot. Will update ETA soon.", "label": "delay"}
+{"text": "Job done. Traction lift Leeds E52, condenser fan replaced. 45mins on site.", "label": "report"}
+{"text": "Hey Dispatch team, just wrapping up at the Columbus depot. The heat pump was throwing an E24 fault code, so I replaced the condenser fan and got everything running smoothly again. Total time on site was 278 minutes. Let me know if you need anything else! Have a great rest of the day! \n\nCheers,  \nTech", "label": "report"}
+{"text": "Job done on hydraulic lift at Leeds depot, cleared E59 by replacing relief valve. On site 214 mins. Heading back now.", "label": "report"}
+{"text": "Good afternoon, \n\nPlease be advised that I have completed the job at Bradford depot. The traction lift reported fault code E59; this was resolved by replacing the drive belt. Total time on site: 1 hour 30 minutes.\n\nKind regards,\n[Technician]", "label": "report"}
+{"text": "Running late, stuck behind breakdown on A617 near Bradford depot. Escalator fault at next site now delayed.", "label": "delay"}
+{"text": "Got a blown fuse on the van electrics, can you get the Bradford depot to swap it out or send a replacement van? Need to grab some filters and belts from stock too.", "label": "stock"}
+{"text": "Job done at Leeds depot, heat pump had E52 fault. Replaced relief valve, on site 241 mins. All gud now. Cheers.", "label": "report"}
+{"text": "Hey, what are the Columbus depot's opening hours for picking up a part for this split system? Thanks.", "label": "question"}
+{"text": "Just finished at Dayton depot on the cooling tower, E59 fault took forever. Replaced the landing sensor. On site 2h24, knackered now. Heading back.", "label": "report"}
+{"text": "Good afternoon, just finished the call at Bradford depot. Replaced the faulty thermostat on the air handler which was showing fault code E38. Time on site: 30 minutes. Job complete.", "label": "report"}
+{"text": "Do we have the part in at Bradford depot or do I need to order it? Cheers.", "label": "question"}
+{"text": "the rooftop unit at leeds depot had fault code e31 i replaced the door operator and was on site for 240 minutes", "label": "report"}
+{"text": "Good afternoon, just finished the call at Dayton depot. Completed repair on the split system which had fault code E45. Replaced the relief valve. Total time on site: 2 hours 13 minutes. Job complete.", "label": "report"}
+{"text": "Good afternoon, just finished the call at Columbus depot. Replaced the faulty landing sensor on the air handler after it displayed E38 fault code. Time on site: 1 hour. All tested and working correctly.", "label": "report"}
+{"text": "Can you send a new thermocouple and some 15mm olives to Bradford depot? Also the van needs the brake pads looking at ASAP. Boiler's still down.", "label": "stock"}
+{"text": "Just finished at Dayton depot. Cooling tower had E24 fault, replaced the drive belt. Tough job, I'm wiped. On site 1h34. Heading back.", "label": "report"}
+{"text": "Hi Dispatch, just finished up at the Bradford depot. The cooling tower was throwing an E52 fault, so I replaced the brake coil and got everything running smoothly again. Spent about 2.5 hours on site. All good now! Cheers, Dave", "label": "report"}
+{"text": "Cheers Pete, that coffee from the Bradford depot was a lifesaver after wrestling that chiller. Next time I'm bringing the biscuits! \ud83d\ude02", "label": "social"}
+{"text": "the split system at leeds depot had fault code e17 i replaced the relief valve and was on site for 1h58", "label": "report"}
+{"text": "Job done on chiller at Leeds depot. Fault E10 fixed by replacing encoder. On site 2 hours 30 mins. Back now.", "label": "report"}
+{"text": "Running late, stuck in traffic leaving Columbus depot. Will update ETA soon.", "label": "delay"}
+{"text": "the escalator at dayton is back in service cleared fault code e52 replaced the control board time on site 2h53", "label": "report"}
+{"text": "Good afternoon, just completed the job at Bradford depot. Replaced the pump seal on the air handler which had fault code E52. Time on site: 2 hours. All now working correctly.", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The heat pump was throwing an E38 fault code, so I replaced the pump seal and got everything running smoothly again. All tested and working fine now. Total time on site was 66 minutes. Cheers! \ud83d\ude0a  \nBest,  \nJamie", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The chiller was throwing an E31 fault code, so I replaced the drive belt and she's running smoothly again. All done and tested on site in just 1 hour. Have a great rest of the day! Cheers, Mike", "label": "report"}
+{"text": "Hey dispatch, found a bad bearing on the air handler at Dayton depot but don't have the right part with me. No replacement done, still waiting on parts. Will update when I can.", "label": "unfixed"}
+{"text": "Job done Leeds split system E31 relief valve replaced. 45min on site.", "label": "report"}
+{"text": "Job done on chiller at Columbus depot. Fault E17 fixed by replacing thermostat. On site 1 hour 11 mins. Heading back.", "label": "report"}
+{"text": "Sorry, Columbus depot boiler job cancelled. Rescheduling for next week.", "label": "cancel"}
+{"text": "Hi team, just finished up at the Leeds depot. The hydraulic lift was throwing an E24 fault code which turned out to be a faulty compressor, so I've replaced it and everything is now running perfectly. Only took 45 minutes on site. Let me know if you need anything else! Cheers, Mike", "label": "report"}
+{"text": "Arrived at Leeds depot, just starting the lift and AC checks now.", "label": "arrival"}
+{"text": "Good afternoon, just completed the job at Leeds depot. The escalator was showing fault code E17; replaced the landing sensor. Time on site: 129 minutes. All tested and working normally.", "label": "report"}
+{"text": "Hi team, just finished up at the Dayton depot. The boiler was throwing an E45 fault, so I replaced the brake coil and got everything running smoothly again. Total time on site was 3h11. All tested and working well now. Have a great day! Cheers, Mike", "label": "report"}
+{"text": "Job done at Bradford. Boiler had E59, replaced the drive belt. On site 45 mins. All gud now.", "label": "report"}
+{"text": "the split system in bradford showed e59 so i replaced the compressor and was on site 1h all done now", "label": "report"}
+{"text": "Just finished at Columbus depot. Boiler had E45 fault, replaced the pressure switch. Tough job, I'm wrecked. On site 150 minutes.", "label": "report"}
+{"text": "Hey dispatch, just wrapped up at the Columbus depot - thanks for the cold drinks in the truck, you legend! Saved my life in this heat \ud83d\ude02", "label": "social"}
+{"text": "Stuck in traffic near Bradford depot, boiler job running 30 mins late.", "label": "delay"}
+{"text": "Good afternoon, just completed the call at Bradford depot. Replaced the faulty door operator on the air handler which was showing E10 fault code. Time on site: 120 minutes. Job now complete.", "label": "report"}
+{"text": "Thanks for the help on that Dayton depot cooling tower fiasco\u2014almost got a free swimming lesson up there! \ud83d\ude04", "label": "social"}
+{"text": "Job done on hydraulic lift at Leeds depot, cleared E24 by replacing relief valve. On site 192 mins. Heading back now.", "label": "report"}
+{"text": "the air handler in leeds had fault code e59 brake coil replaced and im done on site after 2h30", "label": "report"}
+{"text": "Job done. Traction lift Leeds E17 fixed, pressure switch replaced. 25mins on site.", "label": "report"}
+{"text": "Cheers Dave, just cleared that rooftop unit at Leeds depot. Top tip: never trust a sparky who says \"it should be fine\" \ud83d\ude02", "label": "social"}
+{"text": "the air handler in dayton showed fault code e38 i replaced the landing sensor and was on site for 3 hours 59 minutes everything tested good now heading back to the shop", "label": "report"}
+{"text": "Good afternoon, just completed the escalator repair at Bradford depot. Fault code E24 was logged; replaced the brake coil. Time on site: 180 minutes. Job now complete.", "label": "report"}
+{"text": "Just finished at Bradford depot. Boiler had E24 fault, replaced the filter bank. Job was a proper nightmare, absolutely knackered now. 25 mins on site.", "label": "report"}
+{"text": "Good afternoon, just completed the call at Leeds depot. Fault code E38 on the traction lift was cleared by replacing the filter bank. Total time on site: 60 minutes. Job now closed. Thank you.", "label": "report"}
+{"text": "Hey dispatch, just left Dayton depot - that escalator was smoother than my AC jokes. Thanks for the coffee run earlier!", "label": "social"}
+{"text": "Job done on cooling tower at Leeds depot, cleared E59 by replacing control board. On site 3h. Back now.", "label": "report"}
+{"text": "Good morning team,\n\nJust finished up at the Leeds depot. The cooling tower was throwing an E45 fault code, so I replaced the filter bank which sorted it out nicely. Total time on site was 2 hours 47 minutes and everything is now running smoothly.\n\nHave a great day!\n\nCheers,  \nMark", "label": "report"}
+{"text": "Hi Dispatch, just finished up at the Columbus depot. The cooling tower was throwing an E10 fault code, so I replaced the drive belt and got everything running smoothly again. I was on site for about 45 minutes. Let me know if you need anything else! Have a great day, Mike.", "label": "report"}
+{"text": "Hey, tell Dave at the Dayton depot his traction lift joke finally worked - I'm still laughing! Thanks for the backup earlier.", "label": "social"}
+{"text": "Hey dispatch, just wrapped up on that rooftop unit at the Columbus depot. Thanks for the coffee run this morning\u2014saved my ass! \ud83d\ude02", "label": "social"}
+{"text": "Stuck in traffic leaving Dayton depot, rooftop unit job gonna be late. Sorry.", "label": "delay"}
+{"text": "Cheers Bob, that traction lift at Leeds depot was a right diva today but she's purring now. Tell the lads the joke about the lift repairman who went up in the world. Ta!", "label": "social"}
+{"text": "Hi, what are the Leeds depot opening hours today? Thanks.", "label": "question"}
+{"text": "Just fixed that chiller at Leeds depot, cheers for the brew this morning Steve, proper hero. Still laughing at your joke btw \ud83d\ude02", "label": "social"}
+{"text": "Cheers Dave, that brew from the Leeds depot went down a treat \ud83d\ude02", "label": "social"}
+{"text": "Good morning team,\n\nJust finished up at the Columbus depot. The chiller was throwing an E45 fault code, so I replaced the thermostat. Everything is now running smoothly. Total time on site was 3 hours 44 minutes.\n\nHave a great day!\nMike", "label": "report"}
+{"text": "Job done at Bradford depot. Chiller had E31 fault, replaced the brake coil. Tough one, knackered now. 3h28 on site.", "label": "report"}
+{"text": "Cheers Steve, just finished swapping the bearings on that noisy air handler at Bradford depot. The lads there reckon it sounds smoother than my missus after a few gins! \ud83d\ude06", "label": "social"}
+{"text": "On site at Bradford depot but job's been cancelled. Rescheduling for next week.", "label": "cancel"}
+{"text": "Job done at Columbus. Cooling tower had E52, replaced pressure switch. On site 1.5 hrs. Back to depot now.", "label": "report"}
+{"text": "Running late, stuck in traffic heading from Leeds depot. Rooftop unit at next site will be delayed.", "label": "delay"}
+{"text": "Job cancelled at Dayton depot - chiller rescheduled for next week.", "label": "cancel"}
+{"text": "Hi team, just finished up at the Dayton depot. The boiler was throwing an E59 fault code, so I replaced the landing sensor and everything is now running smoothly. Total time on site was 1 hour 6 minutes. Have a great rest of the day!  \n\nCheers,  \nMike", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The heat pump was throwing an E17 fault code, so I replaced the brake coil and got everything running smoothly again. All done in 45 minutes on site. Cheers! \ud83d\ude0a\n\nBest,  \nMike", "label": "report"}
+{"text": "Thanks for the backup on that Dayton depot air handler swap\u2014thing was heavier than my ex's emotional baggage! \ud83d\ude06", "label": "social"}
+{"text": "Job done Dayton air handler E52 condenser fan replaced 2hrs on site.", "label": "report"}
+{"text": "Can you get the van in for repair at Dayton depot this arvo? Split system call needs the recovery machine and some 410a stock. Thanks.", "label": "stock"}
+{"text": "Job done at Columbus depot, fixed hydraulic lift with E59 fault by replacing pressure switch. On site 2h. Cheers.", "label": "report"}
+{"text": "Job done at Dayton, boiler had E17, replaced expansion valve. On site 4hrs. Heading back now.", "label": "report"}
+{"text": "Hey, what's the warranty on the new filters from the Columbus depot?", "label": "question"}
+{"text": "Can you send someone from the Columbus depot to assist? Need help finishing this AC repair. Thanks.", "label": "request"}
+{"text": "Just finished at Bradford depot on the hydraulic lift, tricky E38 fault took 111 mins. Replaced the door operator, now heading back. Knackered.", "label": "report"}
+{"text": "Arrived at Columbus depot, starting on the air handler now. Nothing finished yet.", "label": "arrival"}
+{"text": "the escalator at columbus is back up and running fault code e10 fixed by replacing the landing sensor time on site was 3 hours 19 minutes", "label": "report"}
+{"text": "Still waiting on the part from Columbus depot. Found a faulty valve on the boiler but couldn't fix it yet, no parts replaced. Will update when it arrives.", "label": "unfixed"}
+{"text": "the split system in bradford showed fault code e17 i replaced the door operator and was on site for 1 hour 53 minutes", "label": "report"}
+{"text": "Hey, what are the Columbus depot opening hours today?", "label": "question"}
+{"text": "Hey dispatch, just wrapped the RTU on the Columbus depot roof. Thanks for the cold drinks in the truck, lifesaver up there! \ud83d\ude02", "label": "social"}
+{"text": "Job cancelled at Dayton depot, boiler not ready. Rescheduling for next week.", "label": "cancel"}
+{"text": "Job done on heat pump at Dayton. Cleared E38 by replacing landing sensor. On site 60 mins. Heading back.", "label": "report"}
+{"text": "Hey, what are the opening hours for the Dayton depot tomorrow?", "label": "question"}
+{"text": "Hey, what are the Dayton depot opening hours today? Thanks.", "label": "question"}
+{"text": "the air handler in dayton showed e59 so i replaced the control board and was on site for 154 minutes", "label": "report"}
+{"text": "Fault found on AC unit at Bradford depot, can't fix yet. No parts replaced, still waiting on parts.", "label": "unfixed"}
+{"text": "the split system at bradford depot had fault code e17 i replaced the expansion valve and was on site for 4h32", "label": "report"}
+{"text": "Hi team, just finished up at the Bradford depot. The heat pump was throwing an E31 fault code, so I replaced the condenser fan which sorted it out nicely. All tested and working well now. Total time on site was 180 minutes. Cheers! \ud83d\ude0a", "label": "report"}
+{"text": "Hey, what are the Columbus depot's opening hours today? Need to swing by for a part.", "label": "question"}
+{"text": "Can you send someone from Bradford depot to assist? Need to book a visit for this lift fault.", "label": "request"}
+{"text": "Good afternoon, just completed the job at Leeds depot. Replaced the faulty landing sensor on the split system which was displaying error code E17. Time on site: 1h30. Unit now fully operational.", "label": "report"}
+{"text": "Just finished at Dayton depot on the heat pump, fault E10. Replaced the door operator. Tough job, I'm wrecked. 1h on site.", "label": "report"}
+{"text": "Can you check the Leeds depot for the traction lift part and let me know the warranty details?", "label": "question"}
+{"text": "Hey dispatch, can you get a new compressor sent over from Dayton depot? The chiller here needs it and my van\u2019s low on stock. Cheers.", "label": "stock"}
+{"text": "Job done Leeds air handler E45 control board replaced 1hr on site.", "label": "report"}
+{"text": "Just finished at Leeds depot. Cooling tower had E10 fault, replaced the encoder. Tough job, I'm knackered. 2 hours 30 mins on site.", "label": "report"}
+{"text": "Job done at Columbus depot. Boiler had E45 fault, replaced contactor. Tough job, I'm wrecked. 128 mins on site.", "label": "report"}
+{"text": "Job done on heat pump at Leeds depot, cleared E31 by replacing brake coil. On site 55 mins. Heading off.", "label": "report"}
+{"text": "Escalator Columbus E17, replaced relief valve. On site 2.5hrs.", "label": "report"}
+{"text": "Job done at Bradford, cooling tower had E38, replaced filter bank. On site 62 mins. Back now.", "label": "report"}
+{"text": "Hey dispatch, just wrapped up at the Columbus depot\u2014thanks for the heads-up on that boiler acting up again. Told it a joke but it still wouldn't stop giving off steam \ud83d\ude02", "label": "social"}
+{"text": "Job done at Dayton, heat pump had E17 fault. Replaced condenser fan. On site 180 mins. All gud now.", "label": "report"}
+{"text": "Hey dispatch, can you get a new pump and some 22mm fittings ready for me at Bradford depot? Also the van's got a coolant leak that needs looking at. I'm at the cooling tower job now. Cheers.", "label": "stock"}
+{"text": "Hey dispatch, can you get a new compressor for a split system sent over from Dayton depot? Van's also got a flat, needs repair ASAP. Cheers.", "label": "stock"}
+{"text": "Job done at Bradford depot, hydraulic lift had E24 fault. Replaced condenser fan, on site 1hr 49mins. All gud now.", "label": "report"}
+{"text": "Job done at Dayton, cooling tower had E10. Replaced the compressor, on site 3 hrs 55min. All gud now.", "label": "report"}
+{"text": "Just finished at Dayton depot. Chiller had E10 fault, replaced the pump seal. Tough job, I'm wrecked. On site 176 minutes. Heading back.", "label": "report"}
+{"text": "Job done at Columbus, cooling tower had E52, replaced the relief valve. On site 1.5hrs. Back to depot.", "label": "report"}
+{"text": "Hey dispatch, found a faulty valve on the boiler at Columbus depot but can't fix yet, no parts replaced and still waiting on supply. Will update soon.", "label": "unfixed"}
+{"text": "Job done at Columbus, heat pump E59 fixed by replacing landing sensor. On site 93 mins. Heading back now.", "label": "report"}
+{"text": "Can you book a visit for the rooftop unit at Columbus depot? Need another tech to assist on this one.", "label": "request"}
+{"text": "Job done at Columbus depot. Cooling tower had E52 fault, replaced control board. Tough one, took 2h30 on site. Knackered now.", "label": "report"}
+{"text": "just finished on the split system at columbus cleared the e52 fault replaced the pressure switch was on site for 82 minutes heading back now", "label": "report"}
+{"text": "Job done at Dayton, fixed hydraulic lift E38 by replacing pump seal. Took 3hrs on site. \n\nBack at van now.", "label": "report"}
+{"text": "Hey Dispatch Team, just wrapped up at the Columbus depot. The cooling tower was throwing an E52 fault code, so I replaced the condenser fan and got everything running smoothly again. All tested and good to go now. Spent about 60 minutes on site. Have a great rest of the day!  \n\nCheers,  \nTech Mike", "label": "report"}
+{"text": "Hey dispatch, can you get a new fan belt and some glycol stock sent over from Dayton depot? Also the van's got a coolant leak that needs looking at. Stuck at the cooling tower job.", "label": "stock"}
+{"text": "Just finished at Columbus depot. Chiller had E38 fault, took 4h total on site. Replaced the landing sensor. Tough job, I'm wiped. Heading back.", "label": "report"}
+{"text": "Hey thanks for the quick parts run, that heat pump at the Columbus depot is finally behaving like it\u2019s not from the Stone Age \ud83d\ude02", "label": "social"}
+{"text": "Stuck in traffic near the Columbus depot, running about 25 min late.", "label": "delay"}
+{"text": "Running late, stuck in traffic heading out from Bradford depot. Will update ETA shortly.", "label": "delay"}
+{"text": "Still waiting on a new PCB for the AC in Bradford depot. Found faulty board but no parts on van, not fixed yet.", "label": "unfixed"}
+{"text": "Hi Dispatch, just finished up at the Columbus depot. The boiler was throwing an E52 fault code so I replaced the relief valve. All tested and working nicely now. I was on site for about 1.5 hours. Cheers!", "label": "report"}
+{"text": "Still waiting on a new board for the AHU in suite 4, found the fault but no part yet. Columbus depot says tomorrow. Not fixed.", "label": "unfixed"}
+{"text": "Can you send someone from Leeds depot to assist on this job? Need to book a visit please.", "label": "request"}
+{"text": "Job done, rooftop unit Leeds E38, thermostat replaced, 280mins on site.", "label": "report"}
+{"text": "Good afternoon, just completed the call at Leeds depot. Replaced the faulty contactor on the rooftop unit after diagnosing E59 fault. Time on site: 90 minutes. Job now complete.", "label": "report"}
+{"text": "the air handler in bradford showed fault code e45 i replaced the door operator and was on site for 51 minutes", "label": "report"}
+{"text": "the rooftop unit at columbus is all fixed fault code was e52 i replaced the relief valve and was on site for 150 minutes", "label": "report"}
+{"text": "just finished on the traction lift at leeds depot fault code was e17 replaced the control board time on site was 45 minutes all good now", "label": "report"}
+{"text": "Hey Dispatch, just finished up at the Dayton depot. The heat pump was throwing an E45 fault code, so I replaced the expansion valve and got it running smoothly again. All done and tested \u2013 was on site for about 45 minutes. Let me know if you need anything else! Cheers, Mike", "label": "report"}
+{"text": "Job done Leeds air handler E38 filter bank replaced. 30min on site.", "label": "report"}
+{"text": "Running late, stuck in traffic from Bradford depot. On way to the chiller now.", "label": "delay"}
+{"text": "the traction lift at bradford is back up and running fault code e59 sorted i replaced the compressor and was on site for 30 minutes", "label": "report"}
+{"text": "Arrived at Columbus depot, starting on the rooftop unit now. Nothing finished yet.", "label": "arrival"}
+{"text": "Just finished at Leeds depot on the hydraulic lift, fault E24. Replaced the pump seal. On site 30 mins, job was a proper slog. Knackered now.", "label": "report"}
+{"text": "Still waiting on parts from Leeds depot. Found faulty boiler valve but unable to fix yet, no parts replaced. Awaiting update.", "label": "unfixed"}
+{"text": "Hey dispatch, at Dayton depot on a split system call - need the vac pump and a new flare kit from stock, van's got a flat too.", "label": "stock"}
+{"text": "Still waiting on the part from Columbus depot for the rooftop unit. Found the fault but can't fix it yet, no replacement done.", "label": "unfixed"}
+{"text": "Hey dispatch, just wrapping up at the Columbus depot. Heat pump had E59 fault, replaced the door operator. Tough job, I'm beat. On site 1 hour 5 minutes.", "label": "report"}
+{"text": "Can you please send someone from Dayton depot to book a visit on the cooling tower? Needs urgent attention.", "label": "request"}
+{"text": "On site at Leeds depot. Where's the spare escalator motor for this job, any update?", "label": "question"}
+{"text": "Can you get the Dayton depot to drop off a new circ pump for the boiler and swap the van in for repair? The AC one's playing up again.", "label": "stock"}
+{"text": "Fault found on hydraulic lift at Columbus depot. Unable to repair yet, no parts replaced, still waiting on parts. Will update when available.", "label": "unfixed"}
+{"text": "Hi Dispatch, just finished up at the Leeds depot. The heat pump was throwing an E17 fault code, so I replaced the door operator which sorted it out nicely. All tested and working well now. Total time on site was 4h57. Have a good rest of the day! Cheers, Mike", "label": "report"}
+{"text": "Hey dispatch, just wrapped at Columbus depot\u2014air handler's purring like a kitten now. Thanks for the coffee tip, you legend! \ud83d\ude0e", "label": "social"}
+{"text": "the split system at dayton is all fixed fault code was e17 replaced the encoder and was on site for 60 minutes", "label": "report"}
+{"text": "Arrived at Bradford depot, starting on the traction lift now. Nothing finished yet.", "label": "arrival"}
+{"text": "Traction lift Bradford E38, replaced condenser fan. On site 1.5hrs.", "label": "report"}
+{"text": "Running late, stuck in traffic heading back from Bradford depot. Heat pump job at next site will be delayed.", "label": "delay"}
+{"text": "Just finished at Leeds depot on the hydraulic lift, tricky E38 fault took me 45 mins on site. Replaced the thermostat, job done but I'm knackered.", "label": "report"}
+{"text": "the rooftop unit at leeds depot had fault code e31 i replaced the landing sensor and was on site for 147 minutes", "label": "report"}
+{"text": "Good afternoon, just finished the job at Bradford depot. Replaced the faulty contactor on the split system after diagnosing E10 fault. Time on site: 2h. All now working correctly.", "label": "report"}
+{"text": "On site at Bradford depot. Traction lift needs reset, can you send torque wrench set and new brake pads to me? Also van's got a flat, needs sorting.", "label": "stock"}
+{"text": "Hi, what time does the Leeds depot open tomorrow?", "label": "question"}
+{"text": "Hey dispatch, can you get the Columbus depot to send a new cooling tower fan belt and some refrigerant stock to site? Also, the van needs the brakes looked at ASAP. Thanks.", "label": "stock"}
+{"text": "Still waiting on the Dayton depot for the control board. Found the fault on the AC unit but can't fix yet, no parts replaced. Will update when it arrives.", "label": "unfixed"}
+{"text": "Hi team, just finished up at the Bradford depot. The chiller was throwing fault code E38, so I replaced the encoder and got everything running smoothly again. Total time on site was 215 minutes. All tested and working well now. Have a good rest of the day!  \nCheers,  \nMike", "label": "report"}

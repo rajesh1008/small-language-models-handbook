@@ -1,0 +1,37 @@
+{
+ "train": {
+  "request": 31,
+  "unfixed": 36,
+  "report": 295,
+  "question": 35,
+  "delay": 29,
+  "arrival": 22,
+  "cancel": 30,
+  "stock": 37,
+  "social": 35
+ },
+ "dev": {
+  "report": 5,
+  "arrival": 5,
+  "cancel": 5,
+  "delay": 5,
+  "question": 5,
+  "request": 5,
+  "social": 5,
+  "stock": 5,
+  "unfixed": 5
+ },
+ "test": {
+  "report": 62,
+  "arrival": 6,
+  "social": 10,
+  "stock": 6,
+  "unfixed": 8,
+  "question": 7,
+  "request": 4,
+  "delay": 11,
+  "cancel": 8
+ },
+ "overlap_train_test": 0,
+ "overlap_dev_test": 0
+}

@@ -1,0 +1,45 @@
+{"text": "Just finished at Dayton depot on the cooling tower. Tough one - E24 fault took forever to trace, replaced the pressure switch. On site 180 minutes, pretty wiped out now.", "label": "report"}
+{"text": "Escalator Bradford E10, replaced pressure switch, 2hrs on site.", "label": "report"}
+{"text": "Good afternoon, just completed the call at Leeds depot. The rooftop unit was showing fault code E38; I replaced the control board. Total time on site: 2.5 hours. Job now complete.", "label": "report"}
+{"text": "Good afternoon, just completed the job at Dayton depot. The escalator was showing fault code E24; I replaced the encoder. Time on site: 1h. Equipment now fully operational. Thank you.", "label": "report"}
+{"text": "Good afternoon, just completed the escalator repair at Dayton depot. Fault code E17 was logged; replaced the brake coil. Time on site: 1h. Job finished and equipment returned to service.", "label": "report"}
+{"text": "Arrived at Bradford depot, starting on the boiler now. Nothing finished yet.", "label": "arrival"}
+{"text": "Arrived at Dayton depot, starting on the lifts and AC now. Nothing finished yet.", "label": "arrival"}
+{"text": "Arrived at Columbus depot, starting on the boiler now. Nothing finished yet.", "label": "arrival"}
+{"text": "Arrived at Dayton depot, starting on the rooftop unit now. Nothing finished yet.", "label": "arrival"}
+{"text": "Arrived at Bradford depot, starting work on the lift now. Nothing finished yet.", "label": "arrival"}
+{"text": "Job cancelled at Columbus depot. Customer rescheduled the split system for next week.", "label": "cancel"}
+{"text": "Sorry, job at Leeds depot cancelled by customer. Can we reschedule for tomorrow?", "label": "cancel"}
+{"text": "Sorry, escalator at Columbus depot is down again. Customer just called to cancel/reschedule for next week.", "label": "cancel"}
+{"text": "On site at Columbus depot. Customer cancelled the split system call, rescheduling for next week.", "label": "cancel"}
+{"text": "Job cancelled at Bradford depot - chiller site rescheduled for tomorrow.", "label": "cancel"}
+{"text": "Running late, stuck behind an accident on 71. Will be at the Columbus depot rooftop unit as soon as I can.", "label": "delay"}
+{"text": "Stuck in traffic near Leeds depot, running about 30 mins late.", "label": "delay"}
+{"text": "Stuck in traffic leaving Leeds depot, hydraulic lift job is gonna be late, sorry.", "label": "delay"}
+{"text": "Stuck at Columbus depot waiting on a replacement pump for the chiller, running about 45 min late.", "label": "delay"}
+{"text": "Running late, stuck in traffic from the Dayton depot. Heat pump job is next but won't make it on time.", "label": "delay"}
+{"text": "Hey, what's the opening hours for the Columbus depot? Need to pick up a boiler part first thing.", "label": "question"}
+{"text": "Any idea what time the Leeds depot closes today?", "label": "question"}
+{"text": "Hey, what's the warranty status on the air handler from the Columbus depot?", "label": "question"}
+{"text": "Any update on the boiler part from Bradford depot? Cheers.", "label": "question"}
+{"text": "Can you check the Columbus depot for the escalator handrail part and let me know their opening hours today?", "label": "question"}
+{"text": "Can you send someone from Bradford depot to assist on this site? Need help with the lift repair. Thanks.", "label": "request"}
+{"text": "Hey dispatch, can you send someone from Columbus depot to check a boiler issue here? Need to book a visit ASAP.", "label": "request"}
+{"text": "Can you send someone from Leeds depot to book a visit on the cooling tower? Thanks.", "label": "request"}
+{"text": "Can you send someone from the Columbus depot to assist on this site? Need to book a follow-up visit.", "label": "request"}
+{"text": "Can you book a visit for the split system at Dayton depot? Needs a full service, no parts on the van. Thanks.", "label": "request"}
+{"text": "Thanks for the heads-up on that rooftop unit at the Dayton depot \u2013 saved me a trip up there with the wrong filters again. You're a legend, even if your jokes aren't.", "label": "social"}
+{"text": "Hey thanks for the heads up on that dodgy air handler at Leeds depot - nearly lost a finger but she's purring now. Fancy a brew later?", "label": "social"}
+{"text": "Cheers Bob, that Bradford depot boiler joke had me chuckling all the way up the lift shaft! \ud83d\ude02", "label": "social"}
+{"text": "Hey thanks for the backup on that call, made it to the Columbus depot just in time for their terrible coffee. Still better than yesterday's \ud83d\ude02", "label": "social"}
+{"text": "Thanks for the coffee this morning, you legend. Back at Columbus depot now \ud83d\ude02", "label": "social"}
+{"text": "Hey, can you get the ladder hoist fixed on van 47 at Bradford depot? It's not safe to use. Cheers.", "label": "stock"}
+{"text": "Can you get the Leeds depot to send a replacement PCB for the boiler and a new set of van brakes? Need them ASAP.", "label": "stock"}
+{"text": "On site at Dayton depot, chiller's down. Need the big vacuum pump and 2 bottles of 410a from the van, it's got a puncture on the rear tyre too. Cheers.", "label": "stock"}
+{"text": "Can you get the Dayton depot to drop off a new compressor kit and some 3/8 flare fittings to the site? Van's also got a flat on the rear driver side, needs sorting ASAP. Still up on the rooftop unit.", "label": "stock"}
+{"text": "Hey dispatch, can you get a new drive belt and some 410A refrigerant sent to me at the Columbus depot? Van's also got a flat on the rear passenger side. Cheers.", "label": "stock"}
+{"text": "Hey Dispatch, found a bad contactor on the RTU at Dayton depot but no parts on van yet. Still waiting on a replacement, no fix yet.", "label": "unfixed"}
+{"text": "Hey dispatch, found a faulty escalator motor at Columbus depot but no parts on van yet. Still waiting on a replacement, no fix or parts swapped. Update when I hear back.", "label": "unfixed"}
+{"text": "Hey, found a faulty pressure switch on the AC unit at Dayton depot but couldn't fix yet, no parts replaced and still waiting on a replacement. Will update when I have more.", "label": "unfixed"}
+{"text": "Still at Leeds depot on the air handler fault. Found the issue but can't fix yet, no parts replaced, still waiting on a decision from site. Will update when I can.", "label": "unfixed"}
+{"text": "Hey dispatch, found faulty pressure switch on the AC at Dayton depot. Can't fix yet, still waiting on parts. No replacement done.", "label": "unfixed"}
