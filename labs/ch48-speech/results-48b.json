@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "filed_status": 200,
+  "filed_spoken": "Filed for Leeds.",
+  "refused_status": 422,
+  "refused_spoken": "I could not file that, please add the missing details.",
+  "empty_posts": false,
+  "fixture_budget_ms": 3400.0,
+  "label": "fake STT/TTS and fake door, not a Whisper dest"
+}

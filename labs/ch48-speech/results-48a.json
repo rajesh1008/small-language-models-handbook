@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "pcm_bytes_1s_16k_mono_s16": 32000,
+  "wav_roundtrip_samples": 16000,
+  "downsample_48k_to_16k_samples": 8000,
+  "downsample_duration_s": 0.5,
+  "label": "PCM/WAV fixture, not a Whisper dest"
+}

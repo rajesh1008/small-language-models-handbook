@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "total_ms": 3400.0,
+  "stages": [
+    {
+      "name": "capture_and_vad",
+      "ms": 120.0
+    },
+    {
+      "name": "stt",
+      "ms": 1800.0
+    },
+    {
+      "name": "door",
+      "ms": 1200.0
+    },
+    {
+      "name": "tts_to_first_audio",
+      "ms": 250.0
+    },
+    {
+      "name": "playback_start",
+      "ms": 30.0
+    }
+  ],
+  "label": "fixture waterfall, not a Whisper dest"
+}

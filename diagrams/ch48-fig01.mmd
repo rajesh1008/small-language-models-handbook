@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    actor Clerk
+    participant VAD as Voice activity
+    participant STT as Recogniser
+    participant Pipe as Voice pipeline
+    participant Door as Fieldnote door
+    participant TTS as Speaker
+    Clerk->>VAD: Speaks a job
+    VAD->>STT: End of turn, clip
+    STT->>Pipe: Transcript
+    Pipe->>Door: POST /v1/extract
+    alt 200 filed
+        Door-->>Pipe: 200 and record
+        Pipe->>TTS: Filed for depot
+        TTS->>Clerk: Spoken filing
+    else 422 not filed
+        Door-->>Pipe: 422
+        Pipe->>TTS: Could not file
+        TTS->>Clerk: Spoken refusal
+    end
+    Note over Clerk,TTS: The pipeline does not file. 200 still means the door filed
