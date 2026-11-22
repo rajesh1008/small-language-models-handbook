@@ -1,0 +1,15 @@
+sequenceDiagram
+    autonumber
+    participant Dr as Drafter
+    participant Tg as Target
+    participant Door as Fieldnote door
+    Dr->>Dr: Propose gamma tokens
+    Dr->>Tg: Prefix plus the draft
+    Tg->>Tg: One verification pass
+    alt First rejection
+        Tg->>Tg: Residual draw at the failed position
+    else Whole draft accepted
+        Tg->>Tg: Bonus token from the next row
+    end
+    Tg-->>Door: Text so far
+    Note over Dr,Door: Filing waits for the schema. Ratios keep the target distribution

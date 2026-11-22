@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cosine": 0.987005,
+  "tight_hit": false,
+  "loose_hit_minutes": 12,
+  "true_minutes": 45,
+  "false_hit": true,
+  "label": "toy vectors, not a dest embedding model"
+}

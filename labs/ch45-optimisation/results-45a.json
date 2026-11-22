@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "tokens": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "accepts": [
+    3,
+    3
+  ],
+  "mean_accepted": 3.0,
+  "target_passes": 2,
+  "n_tokens": 8,
+  "gamma": 3,
+  "label": "toy Leviathan accept/reject, not a dest timing"
+}

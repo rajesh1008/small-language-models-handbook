@@ -1,0 +1,7 @@
+flowchart LR
+    Clerk[Clerk or agent] --> Door[Fieldnote door]
+    Door --> P[Prefill pool]
+    P -->|"KV blocks for the ticket"| D[Decode pool]
+    D --> Door
+    Door -->|200 filed| Job[Job system]
+    Door -->|422 not filed| Log[Log]
