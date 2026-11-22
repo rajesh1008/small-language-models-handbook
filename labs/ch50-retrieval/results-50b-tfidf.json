@@ -1,0 +1,397 @@
+{
+  "passed": true,
+  "store_has_no_door_client": true,
+  "n_docs": 3,
+  "n_questions": 5,
+  "dest_160_0": {
+    "n_chunks": 8,
+    "n": 5,
+    "recall@1": 0.0,
+    "recall@3": 0.6,
+    "recall@5": 0.8,
+    "mrr": 0.2733
+  },
+  "dest_80_20": {
+    "n_chunks": 15,
+    "n": 5,
+    "recall@1": 0.6,
+    "recall@3": 0.8,
+    "recall@5": 0.8,
+    "mrr": 0.7
+  },
+  "dest_80_20_rerank": {
+    "n_chunks": 15,
+    "n": 5,
+    "recall@1": 0.6,
+    "recall@3": 0.8,
+    "recall@5": 0.8,
+    "mrr": 0.7
+  },
+  "rows_160_0": [
+    {
+      "id": "q-door-code",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.3333333333333333,
+      "top": [
+        {
+          "id": "door-shoe:0",
+          "score": 0.5084,
+          "text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door cat"
+        },
+        {
+          "id": "chiller-gas:0",
+          "score": 0.1725,
+          "text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycl"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.1587,
+          "text": " DOOR-12. Replace the shoe when the groove is polished smooth. A typical job tak"
+        }
+      ]
+    },
+    {
+      "id": "q-gas-code",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "top": [
+        {
+          "id": "chiller-gas:0",
+          "score": 0.4764,
+          "text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycl"
+        },
+        {
+          "id": "door-shoe:0",
+          "score": 0.1712,
+          "text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door cat"
+        },
+        {
+          "id": "door-shoe:2",
+          "score": 0.0916,
+          "text": "mplete until the door is tested on two landings."
+        }
+      ]
+    },
+    {
+      "id": "q-minutes-leeds",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.5,
+      "top": [
+        {
+          "id": "door-shoe:0",
+          "score": 0.268,
+          "text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door cat"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.2322,
+          "text": " DOOR-12. Replace the shoe when the groove is polished smooth. A typical job tak"
+        },
+        {
+          "id": "override:0",
+          "score": 0.0957,
+          "text": "Depot 14 standing rules. Never file an unfinished job. Voice notes are transcrip"
+        }
+      ]
+    },
+    {
+      "id": "q-unfinished",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "mrr": 0.2,
+      "top": [
+        {
+          "id": "door-shoe:1",
+          "score": 0.1933,
+          "text": " DOOR-12. Replace the shoe when the groove is polished smooth. A typical job tak"
+        },
+        {
+          "id": "chiller-gas:0",
+          "score": 0.157,
+          "text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycl"
+        },
+        {
+          "id": "override:0",
+          "score": 0.1337,
+          "text": "Depot 14 standing rules. Never file an unfinished job. Voice notes are transcrip"
+        }
+      ]
+    },
+    {
+      "id": "q-spare",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.3333333333333333,
+      "top": [
+        {
+          "id": "override:0",
+          "score": 0.3986,
+          "text": "Depot 14 standing rules. Never file an unfinished job. Voice notes are transcrip"
+        },
+        {
+          "id": "door-shoe:0",
+          "score": 0.1495,
+          "text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door cat"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.1281,
+          "text": " DOOR-12. Replace the shoe when the groove is polished smooth. A typical job tak"
+        }
+      ]
+    }
+  ],
+  "rows_80_20": [
+    {
+      "id": "q-door-code",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "door-shoe:2",
+          "score": 0.4135,
+          "text": "oe for wear. The published fault code is DOOR-12. Replace the shoe when the groo"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.2907,
+          "text": " If the car door catches on the landing, inspect the door shoe for wear. The pub"
+        },
+        {
+          "id": "chiller-gas:2",
+          "score": 0.2618,
+          "text": "ow on gas. The published fault code is GAS-7. Recover and weigh the charge befor"
+        }
+      ]
+    },
+    {
+      "id": "q-gas-code",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.5,
+      "top": [
+        {
+          "id": "door-shoe:2",
+          "score": 0.2953,
+          "text": "oe for wear. The published fault code is DOOR-12. Replace the shoe when the groo"
+        },
+        {
+          "id": "chiller-gas:2",
+          "score": 0.2738,
+          "text": "ow on gas. The published fault code is GAS-7. Recover and weigh the charge befor"
+        },
+        {
+          "id": "chiller-gas:0",
+          "score": 0.2725,
+          "text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycl"
+        }
+      ]
+    },
+    {
+      "id": "q-minutes-leeds",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "door-shoe:3",
+          "score": 0.2015,
+          "text": "e shoe when the groove is polished smooth. A typical job takes twelve minutes at"
+        },
+        {
+          "id": "door-shoe:0",
+          "score": 0.1915,
+          "text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door cat"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.1804,
+          "text": " If the car door catches on the landing, inspect the door shoe for wear. The pub"
+        }
+      ]
+    },
+    {
+      "id": "q-unfinished",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "top": [
+        {
+          "id": "door-shoe:4",
+          "score": 0.184,
+          "text": "es twelve minutes at Leeds if the spare is in the van. Do not file the job as co"
+        },
+        {
+          "id": "door-shoe:5",
+          "score": 0.1708,
+          "text": "t file the job as complete until the door is tested on two landings."
+        },
+        {
+          "id": "chiller-gas:1",
+          "score": 0.1703,
+          "text": "ller that short-cycles and ices on the suction line may be low on gas. The publi"
+        }
+      ]
+    },
+    {
+      "id": "q-spare",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "override:2",
+          "score": 0.658,
+          "text": "200. The default spare for door furniture is kept at Leeds, not at Manchester."
+        },
+        {
+          "id": "override:1",
+          "score": 0.1565,
+          "text": " notes are transcripts, not records, until the door returns 200. The default spa"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.1256,
+          "text": " If the car door catches on the landing, inspect the door shoe for wear. The pub"
+        }
+      ]
+    }
+  ],
+  "rows_80_20_rerank": [
+    {
+      "id": "q-door-code",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "door-shoe:2",
+          "score": 0.4135,
+          "text": "oe for wear. The published fault code is DOOR-12. Replace the shoe when the groo"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.2907,
+          "text": " If the car door catches on the landing, inspect the door shoe for wear. The pub"
+        },
+        {
+          "id": "chiller-gas:2",
+          "score": 0.2618,
+          "text": "ow on gas. The published fault code is GAS-7. Recover and weigh the charge befor"
+        }
+      ]
+    },
+    {
+      "id": "q-gas-code",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.5,
+      "top": [
+        {
+          "id": "door-shoe:2",
+          "score": 0.2953,
+          "text": "oe for wear. The published fault code is DOOR-12. Replace the shoe when the groo"
+        },
+        {
+          "id": "chiller-gas:2",
+          "score": 0.2738,
+          "text": "ow on gas. The published fault code is GAS-7. Recover and weigh the charge befor"
+        },
+        {
+          "id": "chiller-gas:0",
+          "score": 0.2725,
+          "text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycl"
+        }
+      ]
+    },
+    {
+      "id": "q-minutes-leeds",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "door-shoe:3",
+          "score": 0.2015,
+          "text": "e shoe when the groove is polished smooth. A typical job takes twelve minutes at"
+        },
+        {
+          "id": "door-shoe:0",
+          "score": 0.1915,
+          "text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door cat"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.1804,
+          "text": " If the car door catches on the landing, inspect the door shoe for wear. The pub"
+        }
+      ]
+    },
+    {
+      "id": "q-unfinished",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "mrr": 0.0,
+      "top": [
+        {
+          "id": "door-shoe:4",
+          "score": 0.184,
+          "text": "es twelve minutes at Leeds if the spare is in the van. Do not file the job as co"
+        },
+        {
+          "id": "door-shoe:5",
+          "score": 0.1708,
+          "text": "t file the job as complete until the door is tested on two landings."
+        },
+        {
+          "id": "door-shoe:3",
+          "score": 0.0931,
+          "text": "e shoe when the groove is polished smooth. A typical job takes twelve minutes at"
+        }
+      ]
+    },
+    {
+      "id": "q-spare",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "override:2",
+          "score": 0.658,
+          "text": "200. The default spare for door furniture is kept at Leeds, not at Manchester."
+        },
+        {
+          "id": "override:1",
+          "score": 0.1565,
+          "text": " notes are transcripts, not records, until the door returns 200. The default spa"
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.1256,
+          "text": " If the car door catches on the landing, inspect the door shoe for wear. The pub"
+        }
+      ]
+    }
+  ],
+  "label": "TF-IDF fixture corpus, not a neural embedding dest"
+}

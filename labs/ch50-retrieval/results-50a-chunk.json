@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "text_len": 95,
+  "needle": "DOOR-12",
+  "prefix_len": 37,
+  "size": 40,
+  "chunks_overlap_0": 3,
+  "chunks_holding_needle_overlap_0": 0,
+  "chunks_overlap_8": 3,
+  "chunks_holding_needle_overlap_8": 1,
+  "split_example": [
+    "R-12 is the published door-shoe fault co"
+  ],
+  "held_example": [
+    "Code DOOR-12 is the published door-shoe "
+  ],
+  "label": "character-chunk fixture, not an embedding dest"
+}

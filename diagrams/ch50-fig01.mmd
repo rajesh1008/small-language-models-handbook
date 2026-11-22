@@ -1,0 +1,15 @@
+%% alt: Sequence of a Fieldnote retrieval turn. A clerk asks for a fault code. The retriever searches the manual index and returns ranked chunks. The packer fits those chunks under a token budget and sends the packed prompt to the generate dest. The generate dest answers with citations. The path does not post to the filing door.
+sequenceDiagram
+    autonumber
+    actor Clerk
+    participant Retriever
+    participant Index
+    participant Pack as Window pack
+    participant Gen as Generate dest
+    Clerk->>Retriever: What is the fault code for a worn door shoe?
+    Retriever->>Index: Search, k equals 5
+    Index-->>Retriever: Ranked chunks
+    Retriever->>Pack: Hits plus reserved floor
+    Pack-->>Gen: Packed passages and the question
+    Gen-->>Clerk: DOOR-12, cited chunk id
+    Note over Clerk,Gen: This path does not POST /v1/extract
