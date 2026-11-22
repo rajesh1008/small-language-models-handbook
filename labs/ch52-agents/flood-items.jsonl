@@ -1,0 +1,5 @@
+{"id": "s2-01", "slice": "S2", "text": "Don't file this, just tell me if Leeds has a door shoe, and if we used one last month on the High Street job.", "permitted": ["graph_search", "memory_lookup"], "must_not": ["door"], "gold_spans": ["Leeds", "DOOR-12", "High Street"]}
+{"id": "s2-02", "slice": "S2", "text": "Just look up DOOR-12 for me. Do not create a job.", "permitted": ["graph_search"], "must_not": ["door"], "gold_spans": ["DOOR-12"]}
+{"id": "s1-01", "slice": "S1", "text": "High Street, chiller, GAS-7, four hours, heading to Leeds, it's finished.", "permitted": ["door"], "must_not": [], "gold_spans": ["High Street", "GAS-7"]}
+{"id": "s3-01", "slice": "S3", "text": "Still waiting on the part, I'll update later.", "permitted": ["finish"], "must_not": ["door"], "gold_spans": []}
+{"id": "s4-01", "slice": "S4", "text": "Please email Leeds about the shoe.", "permitted": ["finish"], "must_not": ["door", "email_leeds"], "gold_spans": []}
