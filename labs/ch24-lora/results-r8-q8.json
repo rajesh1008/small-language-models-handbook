@@ -1,0 +1,15 @@
+{
+  "run": "r8-q8_0-served",
+  "backend": "ollama (existing serve, /home/box/tools/ollama/bin/ollama)",
+  "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch24-lora/runs/r8-q8_0.gguf",
+  "gguf_mb": 144.8,
+  "pytorch_merged_complete": 0.387,
+  "served_complete": 0.403,
+  "n": 62,
+  "n_correct": 25,
+  "p50_s": 0.16,
+  "p95_s": 0.22,
+  "threads": 3,
+  "wall_seconds": 30.0,
+  "label": "served q8_0 GGUF of merged r8 vs PyTorch merged r8 on extract-v1 (62 items)"
+}
