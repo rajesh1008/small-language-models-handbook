@@ -1,0 +1,90 @@
+{
+  "memory": {
+    "model": {
+      "name": "SmolLM2-135M",
+      "n_layers": 30,
+      "n_heads": 9,
+      "n_kv_heads": 3,
+      "head_dim": 64,
+      "hidden_size": 576,
+      "max_position_embeddings": 8192
+    },
+    "bytes_per_token": {
+      "16": 23040,
+      "8": 11520,
+      "4": 5760
+    },
+    "rows": [
+      {
+        "tokens": 512,
+        "bytes_16bit": 11796480,
+        "bytes_8bit": 5898240,
+        "bytes_4bit": 2949120
+      },
+      {
+        "tokens": 2048,
+        "bytes_16bit": 47185920,
+        "bytes_8bit": 23592960,
+        "bytes_4bit": 11796480
+      },
+      {
+        "tokens": 4096,
+        "bytes_16bit": 94371840,
+        "bytes_8bit": 47185920,
+        "bytes_4bit": 23592960
+      },
+      {
+        "tokens": 8192,
+        "bytes_16bit": 188743680,
+        "bytes_8bit": 94371840,
+        "bytes_4bit": 47185920
+      },
+      {
+        "tokens": 16384,
+        "bytes_16bit": 377487360,
+        "bytes_8bit": 188743680,
+        "bytes_4bit": 94371840
+      }
+    ]
+  },
+  "toy": {
+    "seed": 0,
+    "bits": 4,
+    "shape": {
+      "heads": 3,
+      "seq": 64,
+      "head_dim": 64
+    },
+    "label": "toy",
+    "rows": [
+      {
+        "method": "per_tensor",
+        "k_mse": 0.11545327305793762,
+        "v_mse": 0.032461266964673996,
+        "attn_out_mse": 0.0006704065017402172,
+        "attn_out_max_abs": 0.0920863151550293
+      },
+      {
+        "method": "k_channel_v_token",
+        "k_mse": 0.01882481947541237,
+        "v_mse": 0.004473911132663488,
+        "attn_out_mse": 8.364540553884581e-05,
+        "attn_out_max_abs": 0.056105904281139374
+      },
+      {
+        "method": "kivi_no_window",
+        "k_mse": 0.01882481947541237,
+        "v_mse": 0.004473911132663488,
+        "attn_out_mse": 8.364540553884581e-05,
+        "attn_out_max_abs": 0.056105904281139374
+      },
+      {
+        "method": "kivi_window_8",
+        "k_mse": 0.015889467671513557,
+        "v_mse": 0.0038836717139929533,
+        "attn_out_mse": 7.049896521493793e-05,
+        "attn_out_max_abs": 0.052077390253543854
+      }
+    ]
+  }
+}
