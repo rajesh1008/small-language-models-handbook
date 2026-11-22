@@ -11,7 +11,7 @@ from transformers import BertConfig, BertForSequenceClassification, GPT2Config, 
 torch.set_num_threads(1)
 
 from common import lr_at
-from finetune_decoder import gen_example, pad_batch, score_labels
+from finetune_decoder import as_id_list, gen_example, head_logits, last_real_index, pad_batch, prompt_ids, score_labels
 from finetune_encoder import train
 from memory_budget import state_bytes
 from metrics import accuracy, confusion, ece, fit_temperature, macro_f1, mcnemar_exact, paired_bootstrap
@@ -79,6 +79,59 @@ class TinyTests(unittest.TestCase):
         out = m(input_ids=x, attention_mask=att, labels=yy)
         out.loss.backward()
         self.assertTrue(any(p.grad is not None for p in m.parameters()))
+
+    def test_prompt_ids_unwraps_batch_encoding(self):
+        # transformers 5 returns a BatchEncoding from apply_chat_template(tokenize=True)
+        class HFStyle(TinyTokenizer):
+            def apply_chat_template(self, msgs, **kw):
+                from transformers.tokenization_utils_base import BatchEncoding
+                ids = [2, 3, 4]
+                if kw.get("return_dict") is False:
+                    return ids
+                return BatchEncoding({"input_ids": ids, "attention_mask": [1, 1, 1]})
+
+        tok = HFStyle()
+        self.assertEqual(prompt_ids(tok, "hello"), [2, 3, 4])
+        ids, y = gen_example(tok, "hello", "report")
+        self.assertIsInstance(ids, list)
+        self.assertEqual(ids[:3], [2, 3, 4])
+        self.assertEqual(y[:3], [-100] * 3)
+
+    def test_as_id_list_shapes(self):
+        self.assertEqual(as_id_list([1, 2]), [1, 2])
+        self.assertEqual(as_id_list({"input_ids": [[7, 8]]}), [7, 8])
+        self.assertEqual(as_id_list(torch.tensor([[9, 10]])), [9, 10])
+
+    def test_last_real_index_is_batch_invariant(self):
+        # short message [1,2,3] alone, then right-padded next to a longer one
+        short = torch.tensor([[1, 2, 3]])
+        mask1 = torch.tensor([[1, 1, 1]])
+        padded = torch.tensor([[1, 2, 3, 0, 0], [4, 5, 6, 7, 8]])
+        mask2 = torch.tensor([[1, 1, 1, 0, 0], [1, 1, 1, 1, 1]])
+        self.assertEqual(int(last_real_index(mask1)[0]), 2)
+        self.assertEqual(int(last_real_index(mask2)[0]), 2)
+        self.assertEqual(int(last_real_index(mask2)[1]), 4)
+
+    def test_head_learns_on_tiny_decoder(self):
+        from transformers import GPT2ForSequenceClassification
+        torch.manual_seed(0)
+        cfg = GPT2Config(vocab_size=32, n_positions=64, n_embd=16, n_layer=1, n_head=2,
+                         num_labels=len(LABELS), pad_token_id=0, eos_token_id=1)
+        m = GPT2ForSequenceClassification(cfg)
+        tok = TinyTokenizer()
+        rows = ([{"text": "repair done", "label": "report"}] * 6 +
+                [{"text": "running late", "label": "delay"}] * 6)
+        a = SimpleNamespace(lr=1e-5, head_lr=0.05, batch=4, epochs=8, mode="head", seed=0)
+        from finetune_decoder import train as dec_train
+        dec_train(m, tok, rows, rows, a, log=lambda x: None)
+        m.eval()
+        from finetune_decoder import encode_head
+        def pred(text):
+            enc = encode_head(tok, text, max_length=16)
+            logits = head_logits(m, enc["input_ids"], enc["attention_mask"])[0]
+            return LABELS[int(logits.argmax())]
+        self.assertEqual(pred("repair done"), "report")
+        self.assertEqual(pred("running late"), "delay")
 
     def test_encoder_full_update(self):
         torch.manual_seed(1)

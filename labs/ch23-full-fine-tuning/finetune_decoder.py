@@ -29,13 +29,78 @@ SYSTEM = ("Route the technician's message. Reply with one word: report (a finish
 IGNORE = -100
 
 
+def as_id_list(ids):
+    """Normalise tokenizer output to a flat list of ints.
+
+    transformers 5's apply_chat_template(..., tokenize=True) returns a BatchEncoding
+    by default, not a list. Adding that object to label ids raises TypeError.
+    """
+    if not isinstance(ids, (list, tuple, torch.Tensor)):
+        ids = ids["input_ids"]
+    if isinstance(ids, torch.Tensor):
+        ids = ids.tolist()
+    if ids and isinstance(ids[0], (list, tuple)):
+        ids = ids[0]
+    return [int(x) for x in ids]
+
+
 def prompt_ids(tok, text):
     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": text}]
-    return tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=True)
+    try:
+        ids = tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=True, return_dict=False)
+    except TypeError:
+        ids = tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=True)
+    return as_id_list(ids)
 
 
 def label_ids(tok, lab):
-    return tok(lab, add_special_tokens=False)["input_ids"]
+    out = tok(lab, add_special_tokens=False)
+    return as_id_list(out["input_ids"] if hasattr(out, "keys") or isinstance(out, dict) else out)
+
+
+def last_real_index(attention_mask):
+    """Rightmost position with mask 1, for each row. Independent of pad_token == eos."""
+    idx = torch.arange(attention_mask.size(-1), device=attention_mask.device)
+    return (idx * attention_mask.long()).argmax(dim=-1)
+
+
+def decoder_backbone(model):
+    """The transformer under a sequence-classification or causal wrapper."""
+    if hasattr(model, "score") and hasattr(model, "model"):
+        return model.model
+    if hasattr(model, "score") and hasattr(model, "transformer"):
+        return model.transformer
+    raise AttributeError(f"no decoder backbone on {type(model).__name__}")
+
+
+def head_logits(model, input_ids, attention_mask):
+    """9-way scores from the last *real* token, pooled via the attention mask."""
+    hidden = decoder_backbone(model)(input_ids=input_ids, attention_mask=attention_mask, use_cache=False).last_hidden_state
+    i = last_real_index(attention_mask)
+    return model.score(hidden[torch.arange(hidden.size(0), device=hidden.device), i])
+
+
+def encode_head(tok, texts, max_length=160):
+    """Right-padded batch with an attention mask, even if the tokenizer omitted one."""
+    tok.padding_side = "right"
+    if isinstance(texts, str):
+        texts = [texts]
+    enc = tok(texts, return_tensors="pt", padding=True, truncation=True, max_length=max_length)
+    ids = enc["input_ids"]
+    if not isinstance(ids, torch.Tensor):
+        ids = torch.tensor(ids)
+    if ids.dim() == 1:
+        ids = ids.unsqueeze(0)
+    if "attention_mask" in enc and enc["attention_mask"] is not None:
+        mask = enc["attention_mask"]
+        if not isinstance(mask, torch.Tensor):
+            mask = torch.tensor(mask)
+        if mask.dim() == 1:
+            mask = mask.unsqueeze(0)
+    else:
+        pad_id = tok.pad_token_id
+        mask = torch.ones_like(ids) if pad_id is None else (ids != pad_id).long()
+    return {"input_ids": ids, "attention_mask": mask}
 
 
 def pad_batch(seqs, labels, pad_id):
@@ -74,9 +139,9 @@ def predict(model, tok, rows, mode):
     preds, confs = [], []
     for r in rows:
         if mode == "head":
-            enc = tok(r["text"], return_tensors="pt", truncation=True, max_length=160)
+            enc = encode_head(tok, r["text"])
             with torch.no_grad():
-                logits = model(**enc).logits[0]
+                logits = head_logits(model, enc["input_ids"], enc["attention_mask"])[0]
         else:
             logits = score_labels(model, tok, r["text"])
         c, i = softmax_conf(logits[None])
@@ -86,19 +151,31 @@ def predict(model, tok, rows, mode):
 
 
 def train(model, tok, rows, dev, a, log=print):
-    opt = torch.optim.AdamW(model.parameters(), lr=a.lr, weight_decay=0.0)
+    # A newly initialised 9-way score layer needs a higher rate than the pretrained body.
+    # Lab 23b's first head run used 1e-5 for both; loss stayed near ln(9) and test accuracy
+    # was 6/122 (always "stock") — that row is not a task result.
+    head_lr = getattr(a, "head_lr", None)
+    if a.mode == "head" and head_lr is not None:
+        head, body = [], []
+        for n, p in model.named_parameters():
+            (head if n.startswith("score") else body).append(p)
+        opt = torch.optim.AdamW([{"params": body, "lr": a.lr}, {"params": head, "lr": head_lr}], weight_decay=0.0)
+        peaks = (a.lr, head_lr)
+    else:
+        opt = torch.optim.AdamW(model.parameters(), lr=a.lr, weight_decay=0.0)
+        peaks = (a.lr,)
     total = ((len(rows) + a.batch - 1) // a.batch) * a.epochs
     rng, step, history, best, best_state = random.Random(a.seed), 0, [], -1.0, None
     pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
     for ep in range(a.epochs):
         model.train()
         for b in batches(rows, a.batch, rng):
-            for g in opt.param_groups:
-                g["lr"] = lr_at(step, total, a.lr)
+            for g, peak in zip(opt.param_groups, peaks):
+                g["lr"] = lr_at(step, total, peak)
             if a.mode == "head":
-                enc = tok([r["text"] for r in b], return_tensors="pt", padding=True, truncation=True, max_length=160)
+                enc = encode_head(tok, [r["text"] for r in b])
                 y = torch.tensor([LABELS.index(r["label"]) for r in b])
-                loss = F.cross_entropy(model(**enc).logits.float(), y)
+                loss = F.cross_entropy(head_logits(model, enc["input_ids"], enc["attention_mask"]).float(), y)
             else:
                 ex = [gen_example(tok, r["text"], r["label"]) for r in b]
                 x, y, att = pad_batch([s for s, _ in ex], [t for _, t in ex], pad)
@@ -106,6 +183,12 @@ def train(model, tok, rows, dev, a, log=print):
                 loss = F.cross_entropy(logits.reshape(-1, logits.size(-1)), y[:, 1:].reshape(-1), ignore_index=IGNORE)
             opt.zero_grad()
             loss.backward()
+            if a.mode == "head" and step == 0:
+                g = model.score.weight.grad
+                log(json.dumps({"step": 0, "loss": round(loss.item(), 4),
+                                "score_grad_norm": None if g is None else round(float(g.norm()), 6)}))
+                if g is None:
+                    raise RuntimeError("score.weight.grad is None: the classification head is not being trained")
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             opt.step()
             step += 1
@@ -129,6 +212,8 @@ def main(argv=None):
     ap.add_argument("--mode", choices=["zero-shot", "generate", "head"], default="generate")
     ap.add_argument("--name", default="dec")
     ap.add_argument("--lr", type=float, default=1e-5)
+    ap.add_argument("--head-lr", type=float, default=1e-3,
+                    help="Learning rate for the new classification head (mode=head only).")
     ap.add_argument("--epochs", type=int, default=2)
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--seed", type=int, default=0)
@@ -143,19 +228,26 @@ def main(argv=None):
     tr, dev, te = jl(f"{d}/route-train.jsonl"), jl(f"{d}/route-dev.jsonl"), jl(f"{d}/route-test.jsonl")
     hard = jl(f"{d}/route-hard.jsonl") if Path(f"{d}/route-hard.jsonl").exists() else []
     tok = AutoTokenizer.from_pretrained(a.model)
+    if tok.pad_token_id is None:
+        tok.pad_token = tok.eos_token
+    tok.padding_side = "right"
     if a.mode == "head":
-        if tok.pad_token_id is None:
-            tok.pad_token = tok.eos_token
         model = AutoModelForSequenceClassification.from_pretrained(a.model, num_labels=len(LABELS))
-        model.config.pad_token_id = tok.pad_token_id     # the head reads the last non-pad token
+        # Keep config in sync, but training/prediction pool via the attention mask, not pad_token == eos.
+        model.config.pad_token_id = tok.pad_token_id
+        if hasattr(model.config, "get_text_config"):
+            model.config.get_text_config().pad_token_id = tok.pad_token_id
     else:
         model = AutoModelForCausalLM.from_pretrained(a.model)
     if a.checkpointing:
         model.gradient_checkpointing_enable()
+        if hasattr(model, "enable_input_require_grads"):
+            model.enable_input_require_grads()
     history, secs = ([], 0.0) if a.mode == "zero-shot" else timed(lambda: train(model, tok, tr, dev, a))
     (pred, conf), test_secs = timed(lambda: predict(model, tok, te, a.mode))
     gold = [r["label"] for r in te]
-    out = {"name": a.name, "model": a.model, "mode": a.mode, "lr": a.lr, "epochs": a.epochs,
+    out = {"name": a.name, "model": a.model, "mode": a.mode, "lr": a.lr,
+           "head_lr": a.head_lr if a.mode == "head" else None, "epochs": a.epochs,
            "params": sum(p.numel() for p in model.parameters()), "train_seconds": round(secs),
            "ms_per_message": round(1000 * test_secs / len(te), 1), "history": history, "test": report(gold, pred, conf)}
     if hard:
