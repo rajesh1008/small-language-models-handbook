@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    actor Agent
+    participant Router
+    participant Registry
+    participant Extract as Extract dest
+    participant Schema
+    Agent->>Router: POST role=extract, text, request_id
+    Router->>Registry: route(extract)
+    Registry-->>Router: dest and endpoint
+    Router->>Extract: /v1/extract
+    Extract->>Schema: parse and complete
+    alt complete record
+        Schema-->>Extract: filed true
+        Extract-->>Router: 200 filed true
+        Router-->>Agent: 200 filed true, dest
+    else invalid or incomplete
+        Schema-->>Extract: filed false
+        Extract-->>Router: 422 filed false
+        Router-->>Agent: 422, not a job
+    end

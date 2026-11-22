@@ -1,0 +1,9 @@
+flowchart TB
+    Caller[Clerk or agent] --> Door[HTTP door /health /ready /v1/extract]
+    Door --> Handlers[handle_extract]
+    Handlers --> Backend[Backend: fake, sidecar, or library]
+    Handlers --> Schema[parse_record and complete]
+    Schema --> File{filed?}
+    File -->|yes, 200| Job[Job system]
+    File -->|no, 422| Log[Log, not a job]
+    Door -.-> Dest[dest string and stamps]
