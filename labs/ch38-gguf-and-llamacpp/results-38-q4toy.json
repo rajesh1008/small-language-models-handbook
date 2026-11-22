@@ -1,0 +1,15 @@
+{
+  "seed": 0,
+  "blocks": 8,
+  "block_size": 32,
+  "levels": "int -8..7, scale=amax/7",
+  "mse_mean": 0.009019456803798676,
+  "mse_max": 0.016781244426965714,
+  "max_abs_err_mean": 0.1610548347234726,
+  "max_abs_err_max": 0.21247529983520508,
+  "scale_min": 0.2777521439961025,
+  "scale_max": 0.4437624045780727,
+  "bytes_per_block_payload": 18,
+  "payload_bytes_8_blocks": 144,
+  "fp32_bytes_8_blocks": 1024
+}

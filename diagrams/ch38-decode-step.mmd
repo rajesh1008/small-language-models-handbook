@@ -1,0 +1,14 @@
+sequenceDiagram
+    autonumber
+    actor Loop as Serve loop
+    participant RT as llama.cpp runtime
+    participant Cache as KV cache
+    participant Ker as Quant kernel family
+    Loop->>RT: Next token (decode) or prompt tokens (prefill)
+    RT->>Cache: Read cached keys and values for past positions
+    RT->>Ker: Matmuls at the file's ggml type and this CPU's instruction set
+    Ker-->>RT: Partials without unpacking every weight to 16-bit RAM
+    RT->>Cache: Write the new position
+    RT-->>Loop: Logits for the new position
+    Loop->>Loop: Sample or apply a grammar, then check stop
+    Note over Loop,Ker: Prefill and decode are sibling passes, not one tok/s
