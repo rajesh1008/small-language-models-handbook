@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    participant P as Previous layer
+    participant Q as NF4 store (frozen W)
+    participant L as Adapted layer
+    participant A as Adapter A, B (bf16)
+    participant N as Next layer
+    participant O as Optimiser (32-bit state for A, B)
+    P->>L: activation x
+    L->>Q: dequantise W to bf16
+    Q-->>L: W (temporary)
+    L->>L: W x
+    L->>A: x
+    A-->>L: s B A x
+    L->>N: W x + s B A x
+    N-->>L: gradient dy
+    L->>Q: dequantise W again
+    Q-->>L: W (temporary)
+    L->>P: dx = W^T dy + s A^T B^T dy
+    L->>O: gradients for A and B only
+    O->>A: update A, B
+    Note over Q: Only the 4-bit copy persists between uses

@@ -1,0 +1,10 @@
+sequenceDiagram
+    participant App as Serve loop
+    participant Bind as IoBinding
+    participant Sess as ORT session
+    participant EP as Provider buffers
+    App->>Bind: bind input_ids, past cache, logits
+    App->>Sess: run with the binding
+    Sess->>EP: compute on bound buffers
+    EP-->>Bind: logits and new cache, in place
+    Bind-->>App: next token, without a fresh host copy

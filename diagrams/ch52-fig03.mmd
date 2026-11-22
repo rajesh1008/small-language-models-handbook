@@ -1,0 +1,13 @@
+flowchart TB
+  U["Message"] --> R["Router dest<br/>no write tools"]
+  R -->|complete report| Door["Door dest"]
+  R -->|lookup| Sp["Specialists: graph, memory, extract"]
+  R -->|unclear| P["Ask a person"]
+  Sp --> W["Writer dest<br/>no write tools"]
+  Sp --> V["Verifier dest<br/>no write tools"]
+  V -->|proposal ok and write requested| H["Harness confirm"]
+  H -->|person yes| Door
+  H -->|person no| W
+  Door --> Out["Filed or 422"]
+  W --> Out2["Reply, nothing filed"]
+  P --> Out2

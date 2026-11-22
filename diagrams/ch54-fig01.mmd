@@ -1,0 +1,29 @@
+sequenceDiagram
+  participant T as Technician
+  participant H as Host
+  participant R as Router
+  participant A as Cheap dest (SLM, modest P)
+  participant V as Escalation check (no writes)
+  participant B as Dear dest or heavier P
+  participant C as Confirm UI
+  T->>H: message
+  H->>R: route
+  alt door_only and no cue
+    R->>A: extract N=1
+    A-->>H: record
+    H->>C: confirm if policy requires
+  else lookup or abstain
+    R->>A: modest P or abstain dest
+    A-->>V: candidate or abstain
+    V-->>H: pass or escalate
+    alt escalate
+      H->>B: same message, budget cap
+      B-->>V: second candidate
+      V-->>H: pick or ask
+    end
+    opt write proposed
+      H->>C: show record and original message
+      C-->>H: yes or no
+    end
+  end
+  H->>T: reply or filed or refused

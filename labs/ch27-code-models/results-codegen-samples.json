@@ -1,0 +1,322 @@
+[
+  {
+    "id": "add_minutes",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "from datetime import datetime, timedelta\n\ndef add_minutes(h, m, plus):\n    \"\"\"\n    Add the provided hours, minutes, and duration in minutes, all integers,\n    and returns a (hour, minute) pair with hour in 0..23, minute in 0..59.\n    \"\"\"\n    hours = int(h) + timedelta(hours=str(timedelta(minutes=int(m))))\n    mins = int(m) + timedelta(minutes=int(minutes))\n    num_minutes = int(seconds=s) * 60\n    second = int(seconds = s + f\"s\")\n\n    hour_seconds = (hours * 3600) + (mins * 60) + num_minutes\n    minute_seconds = (minutes * 60) + second\n    return (hour_seconds, minute_seconds, second)",
+        "raw": "Here is a Python function that fulfills your requirements:\n\n```python\nfrom datetime import datetime, timedelta\n\ndef add_minutes(h, m, plus):\n    \"\"\"\n    Add the provided hours, minutes, and duration in minutes, all integers,\n    and returns a (hour, minute) pair with hour in 0..23, minute in 0..59.\n    \"\"\"\n    hours = int(h) + timedelta(hours=str(timedelta(minutes=int(m))))\n    mins = int(m) + timedelta(minutes=int(minutes))\n    num_minutes = int(seconds=s) * 60\n    second = int(seconds = s + f\"s\")\n\n    hour_seconds = (hours * 3600) + (mins * 60) + num_minutes\n    minute_seconds = (minutes * 60) + second\n    return (hour_seconds, minute_seconds, second)\n```\n\nThis function uses the `datetime` module to parse the input hours, minutes, and duration into hours, minutes, and seconds, respectively, and then multiplies them together. Finally, it uses the `timedelta` module to generate a tuple of hour,"
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "def add_minutes(h, m, plus):\n    if not (0 <= h <= 23 and 0 <= m <= 59):\n        raise ValueError(\"Invalid time (hours and minutes may exceed 23 or 59)\")\n\n    hour = h + 12\n    minute = m + 30\n    if minute < 0 or minute > 59:\n        raise ValueError(\"Invalid minute (minutes may wrap past midnight)\")\n\n    response = (hour, minute, plus)\n\n    return response",
+        "raw": "Here's a Python function that uses a loop to add minutes:\n\n```python\ndef add_minutes(h, m, plus):\n    if not (0 <= h <= 23 and 0 <= m <= 59):\n        raise ValueError(\"Invalid time (hours and minutes may exceed 23 or 59)\")\n\n    hour = h + 12\n    minute = m + 30\n    if minute < 0 or minute > 59:\n        raise ValueError(\"Invalid minute (minutes may wrap past midnight)\")\n\n    response = (hour, minute, plus)\n\n    return response\n```\n\nThis function first checks if the hour and minute are within the valid range. If not, it raises a ValueError with a message indicating the invalid time. Then it uses a loop to add the hour, minute, and duration of the time to the response. After adding the hours, minutes, and duration, it returns the updated response.\n\nYou can use this function like this:\n\n```python\nprint(add_minutes(12, 12, 10))  # Output: (12, 12, 10)\n```"
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "def add_minutes(h, m, plus):\n    if h >= 0 and h < 23 and m >= 0 and m < 59:\n        hour, minute = h, m\n        return ('00'+str(hour)+':' + str(minute))\n    else:\n        return 'Invalid hour/minute value. Hours must be between 0-23, minutes should be between 0-59.'",
+        "raw": "Here is a Python function that adds the hours, minutes, and duration, and returns a (hour, minute) pair with hour in 0..23 and minute in 0..59:\n\n```python\ndef add_minutes(h, m, plus):\n    if h >= 0 and h < 23 and m >= 0 and m < 59:\n        hour, minute = h, m\n        return ('00'+str(hour)+':' + str(minute))\n    else:\n        return 'Invalid hour/minute value. Hours must be between 0-23, minutes should be between 0-59.'\n```\n\nYou can use this function like this:\n\n```python\nresult = add_minutes(8, 6, 18)\nprint(result)  # Output: (0: 'Invalid hour/minute value. Hours must be between 0-23, minutes should be between 0-59.')\n\nresult = add_minutes(12, 7, 24)\nprint(result)  # Output: (0: 'Invalid hour/minute value. Hours must be between 0-23,"
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "import datetime\n\ndef add_minutes(h, m, plus):\n    hour = h % 12\n    minute = minute % 60\n    return (hour, minute)",
+        "raw": "Here is a Python function that fulfills the requirements:\n\n```python\nimport datetime\n\ndef add_minutes(h, m, plus):\n    hour = h % 12\n    minute = minute % 60\n    return (hour, minute)\n```\n\nIn this function, we first check if the number of minutes is between 0 and 59. If not, we return any number in the range. If the number of minutes is 0, we return (hour, minute) with hour in 0..23 and minute in 0..59.\n\nThe `%` operator is used to remove the fractional part of the number of minutes.\n\nThe function returns a tuple containing the hour, minute values, and a string with hour and minute parts separated by commas.\n\nYou can use this function like this:\n\n```python\nprint(add_minutes(12, 30, 60))  # Output: (12, 30, 60)\nprint(add_minutes(12, 30, 60))  # Output: (12, 30, 22)\nprint(add_"
+      },
+      {
+        "i": 4,
+        "syntax": false,
+        "pass": false,
+        "code": "To solve this problem, we can iterate over the days of the week (0..5) and get each minute. Then, we can add the number of minutes that wrap past midnight to the hour.\n\n```python\ndef add_minutes(hours, minutes, plus):\n    hours_and_minutes = [hours, minutes, \"in\", 0] + [hours_and_minutes[0]]\n    hours_and_minutes.append(hours_and_minutes[-1])\n    minutes_and_minutes = [minutes, minutes, \"in\", 0] + [minutes_and_minutes[1]]\n    hours_and_minutes = [hours, minutes, \"in\", 0] + [hours_and_minutes[0]] + [hours_and_minutes[-1]]\n    hours_and_minutes.append(hours_and_minutes[-1])\n    minutes_and_minutes = [minutes, minutes, \"in\", 0] + [minutes_and_minutes[-1]]\n    hours_and_minutes.append(hours_and_minutes[-1])\n    minutes_and_minutes = [minutes, minutes, \"in\", 0] + [minutes_and_minutes[-",
+        "raw": "To solve this problem, we can iterate over the days of the week (0..5) and get each minute. Then, we can add the number of minutes that wrap past midnight to the hour.\n\n```python\ndef add_minutes(hours, minutes, plus):\n    hours_and_minutes = [hours, minutes, \"in\", 0] + [hours_and_minutes[0]]\n    hours_and_minutes.append(hours_and_minutes[-1])\n    minutes_and_minutes = [minutes, minutes, \"in\", 0] + [minutes_and_minutes[1]]\n    hours_and_minutes = [hours, minutes, \"in\", 0] + [hours_and_minutes[0]] + [hours_and_minutes[-1]]\n    hours_and_minutes.append(hours_and_minutes[-1])\n    minutes_and_minutes = [minutes, minutes, \"in\", 0] + [minutes_and_minutes[-1]]\n    hours_and_minutes.append(hours_and_minutes[-1])\n    minutes_and_minutes = [minutes, minutes, \"in\", 0] + [minutes_and_minutes[-"
+      }
+    ]
+  },
+  {
+    "id": "parse_hhmm",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "def parse_hhmm(text):\n    if not isinstance(text, str):\n        raise ValueError('Input must be a string')\n\n    hours, minutes = text.split(':')\n    hours = int(hours[0])\n    minutes = int(minutes[0])\n\n    if hours > 23 or minutes > 59:\n        raise ValueError('Invalid hours: %s, minutes: %s' % (minutes, hours))\n    return hours, minutes",
+        "raw": "```python\ndef parse_hhmm(text):\n    if not isinstance(text, str):\n        raise ValueError('Input must be a string')\n\n    hours, minutes = text.split(':')\n    hours = int(hours[0])\n    minutes = int(minutes[0])\n\n    if hours > 23 or minutes > 59:\n        raise ValueError('Invalid hours: %s, minutes: %s' % (minutes, hours))\n    return hours, minutes\n```"
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "def parse_hhmm(text):\n    try:\n        hours = int(text.split(':')[1].split(':')[0])\n        minutes = int(text.split(':')[1].split(':')[0])\n        if hours <= 0 or minutes <= 0:\n            raise ValueError(\"Invalid time format: hours must be 0..23 or minutes must be 0..59\")\n        return (hours, minutes)\n    except ValueError as e:\n        print(f\"Error parsing time '{text}': {e}\")\n        return (0, 0)",
+        "raw": "```python\ndef parse_hhmm(text):\n    try:\n        hours = int(text.split(':')[1].split(':')[0])\n        minutes = int(text.split(':')[1].split(':')[0])\n        if hours <= 0 or minutes <= 0:\n            raise ValueError(\"Invalid time format: hours must be 0..23 or minutes must be 0..59\")\n        return (hours, minutes)\n    except ValueError as e:\n        print(f\"Error parsing time '{text}': {e}\")\n        return (0, 0)\n```"
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "import re\n\ndef parse_hhmm(text):\n    try:\n        return re.search(r'\\d{2}/\\d{2}/\\d{2}', text).group(1).split('.')[1],\n        re.search(r'\\d{2}', text).group(0).split('.')[0]\n    except ValueError:\n        raise ValueError(f'Bad string: Invalid HH:MM format. Expected: 24-hour clock')",
+        "raw": "To parse HH:MM or HH:MM, 24-hour clock strings and return integers, we can use a simple `re` module to extract the hour, minute, and two-digit part.\n\n```python\nimport re\n\ndef parse_hhmm(text):\n    try:\n        return re.search(r'\\d{2}/\\d{2}/\\d{2}', text).group(1).split('.')[1],\n        re.search(r'\\d{2}', text).group(0).split('.')[0]\n    except ValueError:\n        raise ValueError(f'Bad string: Invalid HH:MM format. Expected: 24-hour clock')\n```\n\nHere's how you can use this function:\n\n```python\ntext = \"09:30 AM\"\nresult = parse_hhmm(text)\nprint(\"hour:\", result[1])\nprint(\"minutes:\", result[0])\n```"
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "import time\n\ndef parse_hhmm(text):\n    try:\n        hour, minute = map(int, text.split(':'))\n        if hour > 12:\n            raise ValueError('H:MM must be 12 or before the number of hours, minutes, and seconds.')\n        elif hour < 0:\n            raise ValueError('HH must be in the range of 0 to 23.')\n        elif minute >= 12 and minute <= 59:\n            raise ValueError('minute must be between 0 and 59.')\n        else:\n            raise ValueError('minute must be a number between 0 and 59.')\n    except ValueError:\n        print('Invalid input: date or time')\n        return ()\n    return (hour, minute)",
+        "raw": "```python\nimport time\n\ndef parse_hhmm(text):\n    try:\n        hour, minute = map(int, text.split(':'))\n        if hour > 12:\n            raise ValueError('H:MM must be 12 or before the number of hours, minutes, and seconds.')\n        elif hour < 0:\n            raise ValueError('HH must be in the range of 0 to 23.')\n        elif minute >= 12 and minute <= 59:\n            raise ValueError('minute must be between 0 and 59.')\n        else:\n            raise ValueError('minute must be a number between 0 and 59.')\n    except ValueError:\n        print('Invalid input: date or time')\n        return ()\n    return (hour, minute)\n```\n\nHere's an example usage of this function:\n\n```python\nprint(parse_hhmm('12:35'))  # Output: (12, 35)\nprint(parse_hhmm('12:35:00'))  # Output: 12:35:00\nprint(parse_hhmm('12:35:00 12"
+      },
+      {
+        "i": 4,
+        "syntax": true,
+        "pass": false,
+        "code": "def parse_hhmm(text):\n    try:\n        components = text.split(':')\n        match = re.match(r'(\\d{2}){2}(0[0-9]{2})?((\\d{2}){2})?', components)\n        if match:\n            hour, minute = match.groups()\n            hour = int(hour)\n            minute = int(minute)\n        else:\n            raise ValueError('Bad string')\n        return (int(hour), int(minute))\n    except ValueError as e:\n        raise ValueError(\"Bad string\")",
+        "raw": "```python\ndef parse_hhmm(text):\n    try:\n        components = text.split(':')\n        match = re.match(r'(\\d{2}){2}(0[0-9]{2})?((\\d{2}){2})?', components)\n        if match:\n            hour, minute = match.groups()\n            hour = int(hour)\n            minute = int(minute)\n        else:\n            raise ValueError('Bad string')\n        return (int(hour), int(minute))\n    except ValueError as e:\n        raise ValueError(\"Bad string\")\n```\n\nThis implementation uses Python's built-in `re.match` function to extract every hour and minute from the provided text. If an hour and minute are found, it splits the text into hours and minutes, converts them to integers, and returns the two values. If a bad string is encountered, the function raises a `ValueError` with an appropriate message."
+      }
+    ]
+  },
+  {
+    "id": "fault_code",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "import re\n\ndef normalise_fault(fault_code):\n    pattern = r'^[A-Za-z0-9._%+-]+(\\.?[A-Za-z0-9.-]+)*$'\n    if re.match(pattern, fault_code):\n        return fault_code.strip(re.compile(['^']).group(1), 'g').upper()\n    else:\n        return None",
+        "raw": "Here is the implementation:\n\n```python\nimport re\n\ndef normalise_fault(fault_code):\n    pattern = r'^[A-Za-z0-9._%+-]+(\\.?[A-Za-z0-9.-]+)*$'\n    if re.match(pattern, fault_code):\n        return fault_code.strip(re.compile(['^']).group(1), 'g').upper()\n    else:\n        return None\n```"
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "import re\n\ndef normalise_fault(fault_code):\n    pattern = r\"^\\d+$\"\n    err_code = re.search(pattern, fault_code).group(1)\n    if err_code == 'OK':\n        return err_code\n    else:\n        return None",
+        "raw": "```python\nimport re\n\ndef normalise_fault(fault_code):\n    pattern = r\"^\\d+$\"\n    err_code = re.search(pattern, fault_code).group(1)\n    if err_code == 'OK':\n        return err_code\n    else:\n        return None\n```\n\nThis function uses a regular expression to match the fault code against a pattern. It uses the `re.search()` function to search for the pattern within the fault code and returns the matched value if found, or `None` otherwise. This ensures that the fault code is not in any valid format."
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "def normalise_fault(fault_code):\n    lines = fault_code.split()\n    cleaned_lines = [line.strip().upper() for line in lines if 1 <= (int(line[-1]) <= 9)]\n\n    if not cleaned_lines:\n        return None\n    elif len(cleaned_lines) == 4:\n        return cleaned_lines[0].upper() + cleaned_lines[1].upper() + cleaned_lines[2].upper() + cleaned_lines[3].upper()\n    else:\n        return None",
+        "raw": "Here is a Python function that normalises a fault code:\n\n```python\ndef normalise_fault(fault_code):\n    lines = fault_code.split()\n    cleaned_lines = [line.strip().upper() for line in lines if 1 <= (int(line[-1]) <= 9)]\n\n    if not cleaned_lines:\n        return None\n    elif len(cleaned_lines) == 4:\n        return cleaned_lines[0].upper() + cleaned_lines[1].upper() + cleaned_lines[2].upper() + cleaned_lines[3].upper()\n    else:\n        return None\n```"
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "def normalise_fault(fault):\n    if fault == '??':\n        return None\n    if fault.startswith('?'):\n        return fault\n\n    if fault.endswith('?') or ('-', '*'):\n        return fault\n\n    if fault.endswith('') and fault.startswith('?'):\n        return fault\n\n    if fault.endswith('*'):\n        return fault\n\n    print(f'Invalid fault code: {fault}')\n    return None",
+        "raw": "Here's how you can implement the function in Python:\n\n```python\ndef normalise_fault(fault):\n    if fault == '??':\n        return None\n    if fault.startswith('?'):\n        return fault\n\n    if fault.endswith('?') or ('-', '*'):\n        return fault\n\n    if fault.endswith('') and fault.startswith('?'):\n        return fault\n\n    if fault.endswith('*'):\n        return fault\n\n    print(f'Invalid fault code: {fault}')\n    return None\n```\n\nThe `normalise_fault` function first checks if the fault is '??' or '?' and returns None. If it's '?', it strips spaces and upper-cases the fault code. It then checks if it's '?*', '-', '*', or '?' and returns the appropriate match. If it's not, it prints an error message and returns None.\n\nThe example usage demonstrates how to call the function with the given fault code, strip spaces and upper-case the code, and return the resulting fault code."
+      },
+      {
+        "i": 4,
+        "syntax": true,
+        "pass": false,
+        "code": "def normalise_fault(fault_code):\n    text = fault_code.strip()\n    text = text.upper()\n    text = text.replace('.', '')\n    if text.count('.') < 2:\n        return None\n    return text",
+        "raw": "Here's a Python function to normalise a fault code and strip spaces, upper-cases, and digits:\n\n```python\ndef normalise_fault(fault_code):\n    text = fault_code.strip()\n    text = text.upper()\n    text = text.replace('.', '')\n    if text.count('.') < 2:\n        return None\n    return text\n```\n\nThis function first strips any spaces and upper-case letters from the fault code. It then converts the text back into a string. If it correctly converts the fault code to a string, it returns it. If it fails, it returns None."
+      }
+    ]
+  },
+  {
+    "id": "depot_tag",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "import re\n\ndef depot_tag(name):\n    pattern = r\"^\\s*(?P<depot_name>[0-9]{3}\\s*\\s(?P<depot_name_suffix>.*)\\s*)\\s*\\((?P<depot_name_type>\\s*\\s*(?P<depot_name_type_suffix>.*)\\s*)\\s*\\((?P<depot_name_type_suffix>.*)\\s*)\\s*\\((?P<depot_name_type>.*)\\s*\\((?P<depot_name_suffix>.*)\\s*)\\s*\\((?P<depot_name_type_suffix>.*)\\s*)\\((?P<depot_name_type>.*)$\"\n    match = re.search(pattern, name)\n    if match:\n        return match.group(1)\n    else:\n        return None",
+        "raw": "Here's a Python function that uses regular expressions to map a depot name to a three-letter tag:\n\n```python\nimport re\n\ndef depot_tag(name):\n    pattern = r\"^\\s*(?P<depot_name>[0-9]{3}\\s*\\s(?P<depot_name_suffix>.*)\\s*)\\s*\\((?P<depot_name_type>\\s*\\s*(?P<depot_name_type_suffix>.*)\\s*)\\s*\\((?P<depot_name_type_suffix>.*)\\s*)\\s*\\((?P<depot_name_type>.*)\\s*\\((?P<depot_name_suffix>.*)\\s*)\\s*\\((?P<depot_name_type_suffix>.*)\\s*)\\((?P<depot_name_type>.*)$\"\n    match = re.search(pattern, name)\n    if match:\n        return match.group(1)\n    else:\n        return None\n```\n\nThis function uses a regular expression to match the required four parts:\n\n*"
+      },
+      {
+        "i": 1,
+        "syntax": false,
+        "pass": false,
+        "code": "Here's how you can implement this:\n\n```python\ndef depot_tag(name):\n    if name.isspace():\n        return name\n    tag = 'NTH' if name.startswith('NTH') else 'STH'\n    tag = tag.upper() if name.endswith('TH') else tag.lower()\n    return tag\n\ndef depot_tag_encoder(name):\n    if name.startswith('NTH'):\n        return 'NTH'\n    return name\n\n# Example usage:\nprint(depot_tag('north'))  # Output: North\nprint(depot_tag('south'))  # Output: South\nprint(depot_tag('east'))  # Output: East\nprint(depot_tag('northwest'))  # Output: North\nprint(depot_tag('north'))  # Output: NTH\nprint(depot_tag('southwest'))  # Output: South\nprint(depot_tag('west'))  # Output: West\nprint(depot_tag('eastwest'))  # Output: Eastwest\nprint(depot_tag('northwestwest'))  # Output: Northwestwest\nprint(depot",
+        "raw": "Here's how you can implement this:\n\n```python\ndef depot_tag(name):\n    if name.isspace():\n        return name\n    tag = 'NTH' if name.startswith('NTH') else 'STH'\n    tag = tag.upper() if name.endswith('TH') else tag.lower()\n    return tag\n\ndef depot_tag_encoder(name):\n    if name.startswith('NTH'):\n        return 'NTH'\n    return name\n\n# Example usage:\nprint(depot_tag('north'))  # Output: North\nprint(depot_tag('south'))  # Output: South\nprint(depot_tag('east'))  # Output: East\nprint(depot_tag('northwest'))  # Output: North\nprint(depot_tag('north'))  # Output: NTH\nprint(depot_tag('southwest'))  # Output: South\nprint(depot_tag('west'))  # Output: West\nprint(depot_tag('eastwest'))  # Output: Eastwest\nprint(depot_tag('northwestwest'))  # Output: Northwestwest\nprint(depot"
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "def depot_tag(name):\n    name = name.replace(\" \", \" \").replace(\"-\", \".\")\n    if len(name) > 0:\n        return name\n    else:\n        return None",
+        "raw": "To map a depot name to a three-letter tag, you need to iterate through the names in the format \"ddd-xxxx-xx-xxxx-xx\", where each name is a string of digits. If the name has extra spaces, you need to replace it with a single space. Otherwise, you need to add the additional name to the tag.\n\nHere is the implementation of the function using the provided format:\n\n```python\ndef depot_tag(name):\n    name = name.replace(\" \", \" \").replace(\"-\", \".\")\n    if len(name) > 0:\n        return name\n    else:\n        return None\n```\n\nThe function `depot_tag` takes a given name as an argument. It iterates through the names in the format \"ddd-xxxx-xx-xxxx-xx\", where each name is a string of digits. If the name has extra spaces, it replaces them with a single space. Otherwise, it adds the additional name to the tag. If the name does not have extra spaces, it returns None. Otherwise, it returns the original name."
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "def depot_tag(name):\n    name = name.lower()\n    label = name[4:]\n    if label.isalnum():\n        return label, label.lower()\n    elif \"north\" in label:\n        return label, \"north\"\n    elif \"south\" in label:\n        return label, \"south\"\n    elif \"east\" in label:\n        return label, \"east\"\n    elif \"west\" in label:\n        return label, \"west\"\n    else:\n        return None",
+        "raw": "To map a depot name to a three-letter tag using Python, you can use the `str.lower()` and `str.isalnum()` methods to convert the name to lower case and alphanumeric, respectively. Then, you can use `str.split()` to split the name into words, and use them to extract the three letter tag. Finally, you can convert the tag to lowercase and check if it matches the provided name.\n\nHere's how you can implement this function using Python's built-in string methods:\n\n```python\ndef depot_tag(name):\n    name = name.lower()\n    label = name[4:]\n    if label.isalnum():\n        return label, label.lower()\n    elif \"north\" in label:\n        return label, \"north\"\n    elif \"south\" in label:\n        return label, \"south\"\n    elif \"east\" in label:\n        return label, \"east\"\n    elif \"west\" in label:\n        return label, \"west\"\n    else:\n        return None\n```\n\nThis function first converts the name to lower case and alphanumeric to check if it matches the provided name. Then, it extracts the three letter tag from the"
+      },
+      {
+        "i": 4,
+        "syntax": true,
+        "pass": false,
+        "code": "def depot_tag(name):\n    words = name.split()\n    return 'NTH, STH, EST, WST, CTL, case-insensitive, ignoring extra spaces'",
+        "raw": "To map a depot name to a three-letter tag, we can use the `str.split()` method to split the name into a list of words and then use the `str.split()` method again to split the words back into individual letters. We can then use the `str.lstrip()` method to remove extra spaces from the middle of the words. Finally, we check if the name is not empty and return None if it is.\n\nHere is the implementation:\n\n```python\ndef depot_tag(name):\n    words = name.split()\n    return 'NTH, STH, EST, WST, CTL, case-insensitive, ignoring extra spaces'\n```"
+      }
+    ]
+  },
+  {
+    "id": "count_open",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "def count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if status.lower() == 'open':\n            open_count += 1\n    return open_count",
+        "raw": "Here's a Python function that achieves the specified behavior:\n\n```python\ndef count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if status.lower() == 'open':\n            open_count += 1\n    return open_count\n```\n\nThis implementation iterates over the given list of strings, and for each string, it checks if it's open or not. If it's open, it increments the open_count variable. Finally, it returns the open_count.\n\nIf you want to make it case-insensitive, you can preprocess the list to check if the string is in lowercase before checking if it's open:\n\n```python\ndef count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if status.lower() in 'aeiou':\n            open_count += 1\n    return open_count\n```"
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "def count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if status.lower() in ['open', 'in progress']:\n            open_count += 1\n    return open_count",
+        "raw": "To count the number of open or in progress status strings, you can use a loop and the `lower()` method to strip any characters that are not open, and then convert them to lowercase. Here's how you can do it:\n\n```python\ndef count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if status.lower() in ['open', 'in progress']:\n            open_count += 1\n    return open_count\n```\n\nThe function `count_open` takes a list of statuses, and returns the number of open statuses. It iterates over each status string in the list. If the status string is open, it increments a counter. If it's in progress, it increments another counter. Finally, it returns the total number of open statuses."
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "def count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if 'open' in status:\n            open_count += 1\n    return open_count",
+        "raw": "```python\ndef count_open(statuses):\n    open_count = 0\n    for status in statuses:\n        if 'open' in status:\n            open_count += 1\n    return open_count\n```\n\nThis function uses a `for` loop to iterate over each status in `statuses`, and checks if the status matches the pattern of 'open' or 'in progress'. If it does, the count is incremented. The function returns the total count of open statuses."
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "def count_open(statuses):\n    \"\"\"\n    Count the number of open or in progress open strings.\n    \"\"\"\n    output = 0\n    for status in statuses:\n        if status.isalnum():\n            output += 1\n    return output",
+        "raw": "Here's a Python function that implements this approach:\n\n```python\ndef count_open(statuses):\n    \"\"\"\n    Count the number of open or in progress open strings.\n    \"\"\"\n    output = 0\n    for status in statuses:\n        if status.isalnum():\n            output += 1\n    return output\n```"
+      },
+      {
+        "i": 4,
+        "syntax": true,
+        "pass": false,
+        "code": "def count_open(statuses):\n    if all(s.islower() for s in statuses):\n        return len(statuses)\n    else:\n        return 0",
+        "raw": "Here is the implementation:\n\n```python\ndef count_open(statuses):\n    if all(s.islower() for s in statuses):\n        return len(statuses)\n    else:\n        return 0\n```"
+      }
+    ]
+  },
+  {
+    "id": "next_slot",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "def next_slot(taken, start, end, width):\n    if width < 0 or start < 0 or end < 0:\n        return None\n\n    if start < end:\n        t = next_slot(taken[start:end], start + width, end)\n    else:\n        t = next_slot(taken[start:end], start, end + width)\n\n    return t",
+        "raw": "```python\ndef next_slot(taken, start, end, width):\n    if width < 0 or start < 0 or end < 0:\n        return None\n\n    if start < end:\n        t = next_slot(taken[start:end], start + width, end)\n    else:\n        t = next_slot(taken[start:end], start, end + width)\n\n    return t\n```\n\nThis implementation uses the built-in `next` function to retrieve the next slot based on the given conditions. It returns None if no consecutive slots exist. If the width is negative, it will not return any consecutive slots for the given bounds.\n\nThe implementation keeps track of the slot index `start` and `end` to avoid infinite loops and consider the overlapping intervals. The `next_slot` function iterates through the `taken` list and updates the slot index accordingly.\n\nThe `next_slot` function then retrieves the next consecutive slot using the `next` function, and then increments the `start` of the slot. This ensures that one slot is retrieved at a time.\n\nThe `next_slot` function handles the overlapping intervals as follows:\n1. If the slot index"
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "def next_slot(taken, start, end, width):\n    if not all(t in [start, end-width] for t in taken):\n        return None\n    \n    for t in taken:\n        if t <= start or t >= end:\n            return t\n    return None",
+        "raw": "```python\ndef next_slot(taken, start, end, width):\n    if not all(t in [start, end-width] for t in taken):\n        return None\n    \n    for t in taken:\n        if t <= start or t >= end:\n            return t\n    return None\n```\n\nThis function takes a list of [a, b) intervals and a start and end length `width`, and returns the first integer t in [start, end-width] such that [t, t+width] does not overlap any taken interval. It uses the `all` function to check if all elements in the list are in the given `taken` list. If all elements are present, it returns the element. If none is present, it returns `None`."
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "from typing import List\n\ndef next_slot(taken: List[List[int]], start: int, end: int, width: int) -> int:\n    start_index = min(len(taken), width)\n    t = min(len(taken), width)\n    if t >= start_index + width and t <= end_index - width:\n        return t\n    if t == 0:  # 0-indexed\n        return None\n    if width > 0:\n        t = next_slot(taken[t - 1], start, end, width)\n    else:\n        t = next_slot(taken[1], start, end, width)\n    return t",
+        "raw": "```python\nfrom typing import List\n\ndef next_slot(taken: List[List[int]], start: int, end: int, width: int) -> int:\n    start_index = min(len(taken), width)\n    t = min(len(taken), width)\n    if t >= start_index + width and t <= end_index - width:\n        return t\n    if t == 0:  # 0-indexed\n        return None\n    if width > 0:\n        t = next_slot(taken[t - 1], start, end, width)\n    else:\n        t = next_slot(taken[1], start, end, width)\n    return t\n```\n\nThis implementation uses the `min` function to find the first integer t such that [t, t+width) does not overlap any taken interval `t`. The function returns the integer `t` if `t` is valid, or None if it has no suitable second integer t. It then iterates over the `t`-th element of `taken` and the `t`-th element of `taken[t - 1]` until it finds a non-overlapping interval that does"
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "def next_slot(taken, start, end, width):\n    if not (isinstance(taken, list) and len(taken) == 1) or len(taken) == 1:\n        for i in range(start, end):\n            if i not in taken or 1 <= i < len(taken):\n                return i\n\n    t = next(taken)\n    return int(t)",
+        "raw": "```python\ndef next_slot(taken, start, end, width):\n    if not (isinstance(taken, list) and len(taken) == 1) or len(taken) == 1:\n        for i in range(start, end):\n            if i not in taken or 1 <= i < len(taken):\n                return i\n\n    t = next(taken)\n    return int(t)\n```\n\nThis function iterates through the input list and returns the first integer that does not overlap with any of the intervals. It then extracts the first two numbers from the result and compares them with the start and end bounds of the current interval. If the second number is less than the first, it means that the interval already has a second element, and the function returns the second integer. If the interval does not have a second element, the function returns the last element. If the interval has a second element, the function extracts the second number and compares it with the start and end bounds of the interval. If the first number is greater than or equal to the second number, the function returns the first integer.\n\nThis approach preserves the integrity of the input list by keeping track of the index of the first integer that is not included"
+      },
+      {
+        "i": 4,
+        "syntax": false,
+        "pass": false,
+        "code": "You can solve this problem using a loop and a while loop to iterate through the given list, check if there are any overlapping intervals, and increment the corresponding value in the `t` and `t+width` variables.\n\n```python\ndef next_slot(taken, start, end, width):\n    t = 0\n    t_max = 0\n    t_min = 0\n    t = start\n    t_max_length = start + end - 1\n\n    while t <= end:\n        if t_max <= t:\n            t_max = t_max_length\n            t_min = t_max - t\n        elif t_min <= t:\n            t_min = t_max\n            t_max = t_min + 1\n        else:\n            t += 1\n\n        if t_max <= t_min + width:\n            t_min = t_max\n            t_max = t_min + width\n            t = t_min\n            t_max_length = t_max - t\n            t_max = t_max_length + 1\n            t = t_min\n            t_max = t_max_length - t_min - 1\n\n        t +=",
+        "raw": "You can solve this problem using a loop and a while loop to iterate through the given list, check if there are any overlapping intervals, and increment the corresponding value in the `t` and `t+width` variables.\n\n```python\ndef next_slot(taken, start, end, width):\n    t = 0\n    t_max = 0\n    t_min = 0\n    t = start\n    t_max_length = start + end - 1\n\n    while t <= end:\n        if t_max <= t:\n            t_max = t_max_length\n            t_min = t_max - t\n        elif t_min <= t:\n            t_min = t_max\n            t_max = t_min + 1\n        else:\n            t += 1\n\n        if t_max <= t_min + width:\n            t_min = t_max\n            t_max = t_min + width\n            t = t_min\n            t_max_length = t_max - t\n            t_max = t_max_length + 1\n            t = t_min\n            t_max = t_max_length - t_min - 1\n\n        t += "
+      }
+    ]
+  },
+  {
+    "id": "safe_int",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "def safe_int(text, default=0):\n    if text is None or default == 0:\n        return default\n    return text + int(text)",
+        "raw": "```python\ndef safe_int(text, default=0):\n    if text is None or default == 0:\n        return default\n    return text + int(text)\n```\n\nThis implementation checks the given text (if it is not None or a string, or the default is set to the specified default value, otherwise it returns default) and returns the value as a number. If the text is not of the correct type, the appropriate default value is generated and returned. \n\nYou can use this function like this:\n\n```python\nsafe_int('This is a string with a leading minus')  # Returns 0\nsafe_int('This is a string with a leading plus')  # Returns 1\nsafe_int('-This is a string without a leading minus')  # Returns 0\nsafe_int('This is a string with a leading plus')  # Returns 1\nsafe_int('This is a base-10 integer')  # Returns 1\nsafe_int('This is a base-10 integer without a leading plus')  # Returns 0\nsafe_int('This is a base-10 integer')  # Returns 1\n```"
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "def safe_int(text, default=0):\n    try:\n        return int(text, 10)\n    except ValueError:\n        return default",
+        "raw": "Here's a Python function that returns the correct integer if it's a base-10 integer, excluding the leading plus or minus sign, and otherwise returns default:\n\n```python\ndef safe_int(text, default=0):\n    try:\n        return int(text, 10)\n    except ValueError:\n        return default\n```\n\nThis function works by using the built-in `int` function with a try-except block, catching `ValueError` exceptions when the `10` argument is not a 10-digit number.\n\nYou can test this function with different inputs like this:\n\n```python\nprint(safe_int(\"10\"))  # Output: 10\nprint(safe_int(-10))  # Output: -10\nprint(safe_int(\"10'))  # Output: 10\nprint(safe_int(\"abc\"))  # Output: 0\n```"
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "def safe_int(text, default=None):\n    if text.isdigit() and text.is_lower():\n        return int(text)\n    elif text.isdigit() and text.startswith('-'):\n        return int(text[1:])\n    elif text.isdigit() and not text.startswith('-'):\n        return int(text)\n    else:\n        return default",
+        "raw": "```python\ndef safe_int(text, default=None):\n    if text.isdigit() and text.is_lower():\n        return int(text)\n    elif text.isdigit() and text.startswith('-'):\n        return int(text[1:])\n    elif text.isdigit() and not text.startswith('-'):\n        return int(text)\n    else:\n        return default\n```\n\nExample usage:\n\n```python\nprint(safe_int(\"1234567890\"))  # Returns 1234567890 as expected\nprint(safe_int(\"abcdefghijklmnopqrstuvwxyz\"))  # Returns 0\n```"
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "def safe_int(text, default=None):\n    if not isinstance(text, str):\n        return default\n    if text.isdigit() and text.isdecimal():\n        if text == '+' or text == '-':\n            return int(text)\n    text = text.strip()\n    if text == '' or text == '-':\n        return default\n    return text",
+        "raw": "Here's a Python function called `safe_int` that returns `default` if `text` is a base-10 integer stripped without a leading plus or minus, and otherwise returns `default` if `text` is a base-10 integer stripped without a leading plus or minus.\n\n```python\ndef safe_int(text, default=None):\n    if not isinstance(text, str):\n        return default\n    if text.isdigit() and text.isdecimal():\n        if text == '+' or text == '-':\n            return int(text)\n    text = text.strip()\n    if text == '' or text == '-':\n        return default\n    return text\n```\n\nThis function iterates over the input string `text` and checks if it's a base-10 integer stripped without a leading plus or minus, and returns the corresponding integer if valid. If the input string is not a base-10 integer stripped without a leading plus or minus, it returns the default (default is set to `','` by default)."
+      },
+      {
+        "i": 4,
+        "syntax": true,
+        "pass": false,
+        "code": "def safe_int(text, default=0):\n    return int(text) if text.startswith('0') else default",
+        "raw": "Here's an example of how to implement the function safely using Python's built-in functions and string methods:\n\n```python\ndef safe_int(text, default=0):\n    return int(text) if text.startswith('0') else default\n```\n\nThis function uses Python's built-in string methods `isdigit()` to check if the string contains a leading plus or minus sign. If it does, it returns the default value. Otherwise, it returns the string itself.\n\nNote: This function does not handle empty strings. If you want to handle empty strings, you can modify the function like this:\n\n```python\ndef safe_int(text):\n    return int(text) if text.strip() else default\n```"
+      }
+    ]
+  },
+  {
+    "id": "initials",
+    "samples": [
+      {
+        "i": 0,
+        "syntax": true,
+        "pass": false,
+        "code": "def initials(name):\n    return name.split(' ')[0].upper() + name.split(' ')[1:-1]",
+        "raw": "```python\ndef initials(name):\n    return name.split(' ')[0].upper() + name.split(' ')[1:-1]\n```\n\nThis implementation uses the `split` method to split the input string `name` into a list of words, and then uses `upper` method to capitalize the first letter of each word without using any space. The `-1` argument is used to include the end of the list in the output.\n\nYou can use this function like this:\n\n```python\nprint(initials(\"John Doe\"))  # Output: \"john-doe\"\nprint(initials(\"Jane Doe\"))  # Output: \"jane-doe\"\nprint(initials(\"Alice Langley\"))  # Output: \"alice-lau-ngl\"\n```\n\nNote that this function assumes that the input string only contains spaces and has no whitespace. If the input string can contain spaces, you may need to modify the function to handle this case."
+      },
+      {
+        "i": 1,
+        "syntax": true,
+        "pass": false,
+        "code": "import re\n\ndef initials(name):\n    words = re.findall(r'\\w+', name)\n    return [word for word in words if '_' in word]",
+        "raw": "You can use a regular expression to split the string into words and then use the built-in `split()` method to combine the words into individual strings. However, this approach can be inefficient for large strings due to the overhead of the regular expression.\n\nHere's one solution:\n\n```python\nimport re\n\ndef initials(name):\n    words = re.findall(r'\\w+', name)\n    return [word for word in words if '_' in word]\n```\n\nThis function uses a regular expression to match words with a hyphen as the separator and a word boundary that starts or ends with a hyphen. The `re.findall()` function returns a list of all words that match the pattern. The `if __name__ == '__main__':` block is used to define the main class of the program."
+      },
+      {
+        "i": 2,
+        "syntax": true,
+        "pass": false,
+        "code": "def initials(name):\n    return ''.join(word.lower() for word in name.split())",
+        "raw": "Here's how you could do it:\n\n```python\ndef initials(name):\n    return ''.join(word.lower() for word in name.split())\n```\n\nThis function splits the input string into a list of words using whitespace, capitalizes the first letter of each word, and joins them with a hyphen (`''`). It then joins the entire string with a hyphen without any spaces. \n\nYou can use this function like this:\n\n```python\nprint(initials('John Smith'))  # Output: 'Jn Smith'\n```"
+      },
+      {
+        "i": 3,
+        "syntax": true,
+        "pass": false,
+        "code": "def initials(name):\n    name = name.strip().lower()\n    first_letter = name[0].lower()\n    if first_letter not in [' ', '-', '!', '?']:\n        return ''\n    return first_letter[0].upper() + first_letter[1:-1]",
+        "raw": "Here's how you can implement the function in Python:\n\n```python\ndef initials(name):\n    name = name.strip().lower()\n    first_letter = name[0].lower()\n    if first_letter not in [' ', '-', '!', '?']:\n        return ''\n    return first_letter[0].upper() + first_letter[1:-1]\n```"
+      },
+      {
+        "i": 4,
+        "syntax": true,
+        "pass": false,
+        "code": "def initials(name):\n    words = name.split()\n    initials = ''\n    for word in words:\n        if word != '':\n            if not len(word) == 1:\n                continue\n        else:\n            letters = ' ' * len(word)\n            initials += letters[0] + '' + letters[1:]\n\n    return initials",
+        "raw": "Here is the Python function to identify the first letter of a person's name, separated by whitespace, and joined with no spaces:\n\n```python\ndef initials(name):\n    words = name.split()\n    initials = ''\n    for word in words:\n        if word != '':\n            if not len(word) == 1:\n                continue\n        else:\n            letters = ' ' * len(word)\n            initials += letters[0] + '' + letters[1:]\n\n    return initials\n```\n\nThis function first splits the input name into words. It then iterates over each word, looking for a non-empty word and adding it to the initials string. The empty words (including spaces) are excluded from the final letter of the words. The function returns the initials string."
+      }
+    ]
+  }
+]

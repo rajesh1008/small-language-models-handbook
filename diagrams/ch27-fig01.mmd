@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant E as Editor
+    participant A as Assistant
+    participant M as Local code model
+    participant T as Tests
+    E->>A: selection, instruction, file path
+    A->>A: build prompt (signature or instruction)
+    A->>M: generate up to n samples
+    M-->>A: completions
+    A->>T: run unit tests on each sample
+    T-->>A: pass or fail
+    alt a sample passes
+        A-->>E: proposed patch, tests green
+    else none pass
+        A-->>E: best effort plus the failures, no write
+    end
+    E->>E: person applies or edits the patch

@@ -1,0 +1,27 @@
+sequenceDiagram
+  participant T as Technician
+  participant H as Host and confirm UI
+  participant C as MCP client
+  participant D as Generate dest
+  participant S as MCP server (tools)
+  T->>H: message
+  H->>C: start turn
+  C->>D: transcript plus tool list
+  D-->>C: thought and action (or tool call)
+  C->>C: parse, catalogue, schema
+  alt write or irreversible
+    C->>H: confirmation request
+    H->>T: show the effect
+    T-->>H: yes or no
+    H-->>C: decision
+  end
+  alt confirmed or read
+    C->>S: tools/call
+    S-->>C: result or error
+    C->>D: observation
+  else denied
+    C->>D: confirmation_denied (or stop)
+  end
+  D-->>C: finish or another action
+  C->>H: final or ask
+  H->>T: reply

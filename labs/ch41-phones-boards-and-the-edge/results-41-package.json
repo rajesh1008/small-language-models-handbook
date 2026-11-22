@@ -1,0 +1,5 @@
+{
+  "status": "waiting",
+  "reason": "not_an_edge_dest",
+  "note": "reader-run Lab 41-R4; do not invent a package size or backend"
+}

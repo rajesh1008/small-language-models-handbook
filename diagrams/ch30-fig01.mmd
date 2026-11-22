@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant X as Input x
+    participant W as Weights W
+    participant Q as Affine map
+    participant G as Integer GEMM
+    participant S as Scale
+    X->>Q: q_x = clip(round(x/s_x + z_x))
+    W->>Q: q_w = clip(round(W/s_w + z_w))
+    Q->>G: (q_x - z_x), (q_w - z_w)
+    G->>S: INT32 accumulator
+    S-->>X: y = s_x s_w · acc + b

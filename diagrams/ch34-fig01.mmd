@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant X as New token
+    participant Q as Query, 16-bit
+    participant C as Stored cache
+    participant D as Dequant of K and V
+    participant A as Attention
+    X->>Q: project Q at this step
+    C->>D: load snapped K and V, keep a short float window
+    Q->>A: scores against dequantised K
+    D->>A: values, dequantised, plus the float window
+    A->>C: append this step's K and V, snapped except the window

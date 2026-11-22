@@ -1,0 +1,47 @@
+classDiagram
+  class Host {
+    +session
+    +identity
+    +confirm(tool, args) bool
+    +emit(reply)
+  }
+  class Harness {
+    +catalogue
+    +budget
+    +log
+    +run(message) Result
+    +step(raw) StepResult
+  }
+  class Catalogue {
+    +tools
+    +get(name) Tool
+    +schema_miss(tool, args)
+  }
+  class Tool {
+    +name
+    +schema
+    +side_effect
+    +run(args)
+  }
+  class Transcript {
+    +turns
+    +append(role, text)
+  }
+  class Budget {
+    +max_steps
+    +max_tokens
+    +max_seconds
+    +max_writes
+    +spent() bool
+  }
+  class Client {
+    +list_tools()
+    +call(name, args, token)
+  }
+  Host --> Harness
+  Harness --> Catalogue
+  Harness --> Transcript
+  Harness --> Budget
+  Harness --> Client
+  Catalogue --> Tool
+  Client --> Tool : via MCP or in-process

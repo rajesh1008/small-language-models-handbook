@@ -1,0 +1,12 @@
+flowchart LR
+    subgraph disk [Disk, assumed 2 GiB/s]
+      D[Layers not in RAM]
+    end
+    subgraph cpu [CPU RAM, assumed 16 GiB/s link]
+      C[Prefetch window]
+    end
+    subgraph gpu [GPU, assumed 100 GiB/s local]
+      G[Resident layers plus workspace]
+    end
+    D -->|stage| C
+    C -->|stage| G

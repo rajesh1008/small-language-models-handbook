@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant X as Calibration X
+    participant H as Hessian H equals X transpose X
+    participant W as Weight row
+    participant Q as Grid snap
+    X->>H: form H and invert with a damp
+    loop each column i in the group
+        W->>Q: snap current w_i with the group's s
+        Q->>W: error e equals w_i minus snap
+        H->>W: tail minus e times H inverse row over H inverse diagonal
+    end
+    W->>X: product X W_q transpose, compared with X W transpose

@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant B as 16-bit baseline
+    participant C as Calibration set
+    participant V as Validation set
+    participant R as Range rule
+    participant S as Published set
+    B->>C: artefact frozen
+    C->>R: fit s, z, optional migrate
+    R->>V: error_report, optional task row
+    alt validation holds
+        R->>S: one look, per-field table
+    else validation fails
+        R->>C: fix the set or the grain, not the scoreboard
+    end

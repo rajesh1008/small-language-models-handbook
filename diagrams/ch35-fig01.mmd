@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant X as Incoming activation
+    participant W as Float weight
+    participant S as Frozen scale
+    participant Q as Snap and dequant, STE
+    participant Y as Layer output
+    participant L as Loss
+    X->>Y: multiply by snapped weight
+    W->>Q: fake quant with frozen s
+    S->>Q: s and z, not updated this step
+    Q->>Y: dequantised values on the grid
+    Y->>L: task loss
+    L->>Q: gradient
+    Q->>W: STE, treat the snap as the identity

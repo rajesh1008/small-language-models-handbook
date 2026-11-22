@@ -1,0 +1,9 @@
+flowchart LR
+  T["Technician message"] --> H["Host: session, identity, confirm UI"]
+  H --> C["Client / runner"]
+  C --> D["Generate dest"]
+  D -->|thought or action| C
+  C -->|parse, bound, log| S["Tool servers"]
+  S -->|observation or refusal| C
+  C -->|final or stop| H
+  H -->|filed, refused, or asked| T

@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor User
+    participant Gate as Rule gate
+    participant Lib as Approved library
+    participant Model as Small model
+    User->>Gate: message
+    alt emergency cues
+        Gate-->>User: fixed emergency message
+    else prescription or diagnosis
+        Gate-->>User: fixed refusal
+    else general question
+        Gate->>Lib: retrieve
+        alt no passage
+            Gate-->>User: abstain
+        else passage found
+            Gate->>Model: paraphrase this passage only
+            Model-->>Gate: wording
+            Gate-->>User: wording, passage, and footer
+        end
+    end

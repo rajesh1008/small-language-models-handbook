@@ -1,0 +1,24 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2824.57it/s]
+{"step": 0, "val_loss": 1.5816, "bpb_web": 0.8234}
+{"step": 10, "loss": 0.8806, "targets": 345, "grad_norm": 1.921, "seconds": 48.0}
+{"step": 20, "loss": 0.3442, "targets": 339, "grad_norm": 1.344, "seconds": 71.8}
+{"step": 30, "loss": 0.1508, "targets": 344, "grad_norm": 0.289, "seconds": 95.0}
+{"step": 40, "loss": 0.1958, "targets": 345, "grad_norm": 0.336, "seconds": 122.3}
+{"step": 50, "loss": 0.1443, "targets": 345, "grad_norm": 0.163, "seconds": 148.8, "val_loss": 0.1365, "bpb_web": 0.8458}
+{"step": 60, "loss": 0.1323, "targets": 342, "grad_norm": 0.202, "seconds": 196.4}
+{"step": 70, "loss": 0.1166, "targets": 343, "grad_norm": 0.193, "seconds": 220.7}
+{"step": 80, "loss": 0.0767, "targets": 342, "grad_norm": 0.117, "seconds": 245.9}
+{"step": 90, "loss": 0.0715, "targets": 346, "grad_norm": 0.09, "seconds": 271.8}
+{"step": 100, "loss": 0.0838, "targets": 337, "grad_norm": 0.163, "seconds": 297.7, "val_loss": 0.0781, "bpb_web": 0.856}
+{"step": 110, "loss": 0.0616, "targets": 344, "grad_norm": 0.139, "seconds": 345.3}
+{"step": 120, "loss": 0.0604, "targets": 338, "grad_norm": 0.133, "seconds": 372.3}
+{"step": 130, "loss": 0.0534, "targets": 342, "grad_norm": 0.07, "seconds": 397.1}
+{"step": 140, "loss": 0.0674, "targets": 341, "grad_norm": 0.256, "seconds": 423.1}
+{"step": 150, "loss": 0.0617, "targets": 338, "grad_norm": 0.245, "seconds": 450.7, "val_loss": 0.0661, "bpb_web": 0.8611}
+{"step": 160, "loss": 0.0648, "targets": 344, "grad_norm": 0.278, "seconds": 498.9}
+{"step": 170, "loss": 0.0678, "targets": 343, "grad_norm": 0.17, "seconds": 525.4}
+{"step": 180, "loss": 0.074, "targets": 341, "grad_norm": 0.277, "seconds": 552.9}
+{"step": 190, "loss": 0.0846, "targets": 343, "grad_norm": 0.469, "seconds": 580.9}
+{"step": 200, "loss": 0.0569, "targets": 345, "grad_norm": 0.095, "seconds": 609.3, "val_loss": 0.0618, "bpb_web": 0.862}
+{"run": "rs16", "model": "HuggingFaceTB/SmolLM2-135M", "variant": "lora", "rank": 16, "alpha": 16.0, "rslora": true, "targets": "all", "qlora": false, "lr": 0.0002, "steps": 200, "adapted_layers": 210, "trainable": 4884480, "total": 139399488, "adapter_mb_bf16": 9.77, "train_seconds": 630, "s_per_step": 3.15, "peak_rss_gb": 1.86, "start": {"step": 0, "val_loss": 1.5816, "bpb_web": 0.8234}, "end": {"step": 200, "loss": 0.0569, "targets": 345, "grad_norm": 0.095, "seconds": 609.3, "val_loss": 0.0618, "bpb_web": 0.862}, "eval_only": false, "complete": 0.613, "valid_json": 1.0, "stopped": 1.0, "mean_tokens": 41.9, "fields": {"equipment": 0.984, "depot": 1.0, "fault_code": 1.0, "minutes": 0.645, "part": 0.984}}

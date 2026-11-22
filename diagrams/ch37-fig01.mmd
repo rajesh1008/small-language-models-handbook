@@ -1,0 +1,16 @@
+flowchart LR
+    subgraph train [Training side]
+      ST[safetensors weights]
+      PT[PyTorch module]
+    end
+    subgraph export [Export]
+      OX[ONNX graph: ops, initializers, opset]
+    end
+    subgraph serve [Serve]
+      EP[Execution provider]
+      RT[ONNX Runtime session]
+    end
+    ST --> PT
+    PT --> OX
+    OX --> RT
+    EP --> RT

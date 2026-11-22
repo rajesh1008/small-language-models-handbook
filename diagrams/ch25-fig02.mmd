@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    participant App as Fieldnote app
+    participant Reg as Tool registry
+    participant Dec as Constrained decoder
+    participant LM as Language model
+    participant M as Grammar matcher
+    App->>Reg: schema for the record (or the tools)
+    Reg-->>App: JSON Schema
+    App->>Dec: prompt + grammar compiled from the schema
+    loop every generated token
+        Dec->>LM: next-token logits (KV cache)
+        LM-->>Dec: scores for 49,152 tokens
+        Dec->>M: candidates in order of probability
+        M-->>Dec: first token that keeps a valid prefix
+        Note over Dec,M: end token allowed only when the record is complete
+    end
+    Dec-->>App: record text (valid by construction)
+    App->>Reg: parse, then validate (enums, dates, rules)
+    Reg-->>App: Call or ValidationError

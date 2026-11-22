@@ -1,0 +1,27 @@
+sequenceDiagram
+    autonumber
+    participant D as Data builder
+    participant T as Trainer
+    participant E as Evaluator
+    participant Q as Tester
+    participant R as Release record
+    D->>D: label, de-duplicate, split by label
+    D->>D: check train-test overlap is zero, freeze test
+    D->>T: route-train.jsonl
+    loop each epoch
+        T->>T: forward, cross-entropy, backward, AdamW step
+        T->>E: score route-dev.jsonl
+        E-->>T: dev macro-F1
+        T->>T: keep the best epoch
+    end
+    T->>Q: chosen checkpoint
+    Q->>Q: unit tests, behavioural tests, calibration
+    alt any test fails
+        Q-->>T: stop and fix
+    else all pass
+        Q->>E: score frozen route-test.jsonl, once
+        E->>E: paired comparison with the base model
+        E->>R: report, confusion matrix, intervals
+    end
+    D->>R: data hashes and counts
+    T->>R: settings and dev history

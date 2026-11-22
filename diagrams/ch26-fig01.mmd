@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant C as Client
+    participant S as Server
+    participant R as Router
+    participant B as Base weights
+    participant A as Adapter slots
+    C->>S: request (skill=extract)
+    S->>R: activate("extract")
+    R->>A: copy A, B for extract
+    Note over B: unchanged
+    R-->>S: active=extract
+    S->>B: forward (base + extract LoRA)
+    B-->>S: tokens
+    S-->>C: record
+    C->>S: request (skill=route)
+    S->>R: activate("route")
+    R->>A: copy A, B for route
+    S->>B: forward (base + route LoRA)
+    B-->>S: label
+    S-->>C: route

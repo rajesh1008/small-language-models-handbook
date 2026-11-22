@@ -1,0 +1,18 @@
+flowchart LR
+    subgraph L["LoRA"]
+        x1["x"] --> W1["W (frozen)"]
+        x1 --> A1["A (r x in), trained"] --> B1["B (out x r), trained, starts at 0"] --> S1["scale s"]
+        W1 --> P1(("+"))
+        S1 --> P1 --> y1["y"]
+    end
+    subgraph D["DoRA"]
+        W2["W (frozen)"] --> P2(("+"))
+        BA2["s B A, trained"] --> P2 --> N2["divide each row by its norm"] --> M2["times m, one value per row, trained"] --> Y2["apply to x"]
+    end
+    subgraph Q["PiSSA"]
+        W3["W"] --> SVD["SVD"]
+        SVD --> R3["residual W - top r terms (frozen)"]
+        SVD --> AB3["A, B from top r terms (trained)"]
+        R3 --> P3(("+"))
+        AB3 --> P3 --> y3["y"]
+    end

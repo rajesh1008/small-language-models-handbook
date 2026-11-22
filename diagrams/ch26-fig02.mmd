@@ -1,0 +1,11 @@
+flowchart LR
+    x["Hidden state h"] --> r["Adapter router"]
+    x --> b["Frozen base layer"]
+    r -->|"g_extract"| e["Extract LoRA  s B A"]
+    r -->|"g_route"| t["Route LoRA  s B A"]
+    r -->|"g_draft"| d["Draft LoRA  s B A"]
+    b --> s["Sum"]
+    e --> s
+    t --> s
+    d --> s
+    s --> y["h'"]

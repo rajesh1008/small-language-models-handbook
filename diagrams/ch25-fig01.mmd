@@ -1,0 +1,34 @@
+classDiagram
+    class Tool {
+        +str name
+        +str description
+        +dict parameters
+        +Callable handler
+        +bool side_effect
+        +schema() dict
+    }
+    class Call {
+        +str name
+        +dict arguments
+    }
+    class Registry {
+        +dict tools
+        +add(tool)
+        +openai_tools() list
+        +errors(call) list
+        +validate(call) Call
+        +dispatch(call, confirm) result
+    }
+    class ValidationError
+    class Parser {
+        <<module>>
+        +parse_hermes(text) list~Call~
+        +parse_json(text) list~Call~
+        +parse_pythonic(text) list~Call~
+        +sniff(text) str
+    }
+    Registry "1" o-- "*" Tool : holds
+    Parser ..> Call : creates
+    Registry ..> Call : validates
+    Registry ..> ValidationError : raises
+    ValueError <|-- ValidationError

@@ -1,0 +1,12 @@
+{
+  "label": "estimate, not a measured RSS, not a tok/s",
+  "params": 134515008,
+  "type_assumption": "Q4_floor",
+  "weight_floor_bytes": 67257504,
+  "cache_16bit_bytes_per_token": 23040,
+  "context": 2048,
+  "cache_bytes": 47185920,
+  "weight_plus_cache_bytes": 114443424,
+  "buffer_term": "unknown, not included",
+  "probe": "skipped unless PROBE=1 on a free machine; this script will not kill other jobs"
+}

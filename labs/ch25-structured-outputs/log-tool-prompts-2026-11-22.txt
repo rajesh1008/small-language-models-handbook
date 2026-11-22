@@ -1,0 +1,7 @@
+lookup 30
+stock 30
+book 30
+report 30
+near-miss 30
+no-such-tool 30
+wrote 180 rows, dropped 0 that did not contain their argument values

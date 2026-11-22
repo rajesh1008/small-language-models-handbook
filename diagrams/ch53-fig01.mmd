@@ -1,0 +1,17 @@
+sequenceDiagram
+  participant H as Host
+  participant R as Runner
+  participant G as Generate dest
+  participant V as Verifier (no write tools)
+  H->>R: lookup message, budget N
+  loop N candidates
+    R->>G: prompt plus prefix
+    G-->>R: candidate
+    R->>V: score(candidate)
+    V-->>R: score and pass or fail
+  end
+  alt at least one pass
+    R->>H: best passing candidate
+  else none pass
+    R->>H: abstain or ask a person
+  end

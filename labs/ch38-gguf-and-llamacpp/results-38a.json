@@ -1,0 +1,9 @@
+{
+  "status": "waiting",
+  "reason": "convert not started; set RUN_CONVERT=1 when the queue reaches a free machine and the model dir is set",
+  "cli": {
+    "llama-quantize": "/home/box/tools/ollama/lib/ollama/llama-quantize"
+  },
+  "convert_present": true,
+  "model_dir_env": "SLM_135M_DIR"
+}

@@ -1,16 +1,34 @@
+# Local runs, caches, and virtualenvs. Results JSON stays tracked.
 runs/
+**/runs/
 __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
+venv/
 scoreboard.csv
+.cache/
+**/hf_cache/
+*.egg-info/
+dist/
+build/
+
+# Model weights and shards. Do not publish these.
 *.gguf
 *.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx.data
 labs/ch05-building-sparrow/runs-*/
 labs/ch06-inside-a-modern-small-model/runs-long/
 labs/ch13-data-for-pretraining/data/
 labs/ch14-training-a-tokenizer/tok-*.json
 labs/ch16-the-training-loop/runs-resume/
 labs/ch17-pretraining-sparrow/data/
-*.safetensors
 labs/ch18-supervised-fine-tuning/runs/*-model/
+
+# Machine-local lab scratch
+*.done
+labs/**/*.err

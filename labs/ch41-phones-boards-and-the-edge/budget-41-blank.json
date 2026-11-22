@@ -1,0 +1,16 @@
+{
+  "dest": null,
+  "parent_hash": null,
+  "artefact_hash": null,
+  "runtime_pin": null,
+  "latency_ms_warm_p95": null,
+  "latency_ms_cold_p95": null,
+  "include": [
+    "tokenize",
+    "infer",
+    "schema"
+  ],
+  "power_rung": 1,
+  "power_note": "vendor, not measured",
+  "note": "Fill before Lab 41-R1. None of these fields is a result."
+}

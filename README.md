@@ -43,6 +43,12 @@ The tests run on any CPU in a few seconds. The labs that talk to a local model n
 | 6 | `compare_architectures.py` | MHA, GQA, MQA, MLA and MoE side by side |
 | 7 | `kv_cache_size.py`, `roofline.py` | Memory and speed from first principles |
 
+## Later chapters
+
+Labs continue through Parts II to X in `labs/chNN-*/`. Each folder has the scripts for that chapter, and where a lab was measured for the book, the results JSON is checked in next to the script. You will need a local model server for some of them; the script and the chapter say which dest to load.
+
+Model weight files (GGUF, safetensors, PyTorch `.pt` and similar) are not in this repository. Labs that need a weight tell you which public snapshot to download, and `.gitignore` keeps those files out of commits.
+
 ## Licence
 
 MIT. See `LICENSE`.

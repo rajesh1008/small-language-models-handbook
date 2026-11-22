@@ -1,0 +1,10 @@
+{
+  "status": "waiting",
+  "reason": "not_an_edge_dest",
+  "columns": [
+    "elapsed_s",
+    "tickets_or_tok_s",
+    "temperature_or_state"
+  ],
+  "note": "reader-run Lab 41-R2 on a phone or board; do not invent a curve"
+}

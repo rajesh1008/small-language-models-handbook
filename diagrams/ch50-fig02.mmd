@@ -1,4 +1,3 @@
-%% alt: Architecture of the Fieldnote indexing pipeline. A versioned manual is split into chunks. A sparse or dense encoder turns each chunk into a vector. An index stores the vectors and the chunk text. A later query uses the same encoder, searches the index, optionally reranks, and packs hits for the generate dest. Reindex follows a new manual version. The pipeline does not file jobs.
 flowchart LR
     Manual[Versioned manual] --> Chunker[Chunker]
     Chunker --> Encoder[Sparse or dense encoder]
