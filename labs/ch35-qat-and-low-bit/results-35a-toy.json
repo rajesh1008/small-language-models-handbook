@@ -1,0 +1,45 @@
+{
+  "seed": 0,
+  "shape": {
+    "out": 8,
+    "in": 16,
+    "n": 64
+  },
+  "grid": {
+    "qmin": -4,
+    "qmax": 3
+  },
+  "label": "toy",
+  "rows": [
+    {
+      "method": "qat_lr_3e-4_no_warmup",
+      "ptq_mse": 1.0087224245071411,
+      "qat_mse": 0.9982857704162598,
+      "steps": 300,
+      "lr": 0.0003,
+      "warmup_steps": 0,
+      "qmin": -4,
+      "qmax": 3
+    },
+    {
+      "method": "qat_lr_1e-3_no_warmup",
+      "ptq_mse": 1.0087224245071411,
+      "qat_mse": 1.899595856666565,
+      "steps": 300,
+      "lr": 0.001,
+      "warmup_steps": 0,
+      "qmin": -4,
+      "qmax": 3
+    },
+    {
+      "method": "qat_lr_3e-4_warmup_100_at_8bit",
+      "ptq_mse": 1.0087224245071411,
+      "qat_mse": 1.097357153892517,
+      "steps": 300,
+      "lr": 0.0003,
+      "warmup_steps": 100,
+      "qmin": -4,
+      "qmax": 3
+    }
+  ]
+}
