@@ -1,0 +1,15 @@
+{
+  "seed": 0,
+  "shape_w": [
+    32,
+    64
+  ],
+  "planted_outlier_cols": 3,
+  "mse_dequant": 0.1561296135187149,
+  "mse_int": 0.1561296433210373,
+  "mse_mixed": 2.244477582280524e-05,
+  "mixed_outlier_cols_detected": 3,
+  "mixed_cols": 64,
+  "max_abs_ref": 96.65705108642578,
+  "note": "synthetic; not a Fieldnote quality row"
+}
