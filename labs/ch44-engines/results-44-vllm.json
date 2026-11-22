@@ -1,0 +1,5 @@
+{
+  "ready": false,
+  "reason": "no CUDA device on this box",
+  "label": "waiting; not a dest measurement"
+}

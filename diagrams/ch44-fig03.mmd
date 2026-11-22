@@ -1,0 +1,17 @@
+flowchart LR
+    subgraph Logical["Logical sequences"]
+        S0["A: 168 tokens, 11 blocks"]
+        S1["B: 104 tokens, 7 blocks"]
+        S2["C: 72 tokens, 5 blocks"]
+        S3["D: 56 tokens, 4 blocks"]
+    end
+    subgraph Physical["Physical pool"]
+        P["Blocks 0 to N. Each holds 16 token slots"]
+        F["Free list"]
+    end
+    S0 --> P
+    S1 --> P
+    S2 --> P
+    S3 --> P
+    P --> F
+    S0 -.->|"shared stem, refcount 2"| S1

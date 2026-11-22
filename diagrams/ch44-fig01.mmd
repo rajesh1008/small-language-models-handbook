@@ -1,0 +1,19 @@
+sequenceDiagram
+    autonumber
+    participant S as Scheduler
+    participant M as Block manager
+    participant W as Worker
+    participant A as Ticket A (decode)
+    participant B as Ticket B (decode)
+    participant C as Ticket C (waiting)
+    participant D as Ticket D (preempted)
+    S->>M: How many blocks are free
+    M-->>S: Eight free
+    S->>M: Reserve two for C prefill and one for A
+    M-->>S: Blocks reserved
+    S->>W: Prefill C, decode A and B
+    W->>C: First new token
+    W->>A: One token
+    W->>B: One token
+    S->>S: D waits. Not enough slack to reschedule
+    Note over S,D: The door files later. This step only moves tokens

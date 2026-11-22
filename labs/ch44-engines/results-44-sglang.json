@@ -1,0 +1,5 @@
+{
+  "ready": false,
+  "reason": "SGLang path is reader-run; no launch on this box",
+  "label": "waiting; not a dest measurement"
+}

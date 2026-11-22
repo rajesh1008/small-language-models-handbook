@@ -1,0 +1,31 @@
+classDiagram
+    class LLMEngine {
+        +add_request()
+        +step()
+    }
+    class Scheduler {
+        +waiting
+        +running
+        +schedule()
+    }
+    class BlockManager {
+        +alloc()
+        +free()
+        +fork_cow()
+    }
+    class Worker {
+        +execute_model()
+    }
+    class Sequence {
+        +block_table
+        +tokens
+    }
+    class FieldnoteDoor {
+        +handle_extract()
+    }
+    LLMEngine --> Scheduler
+    LLMEngine --> BlockManager
+    LLMEngine --> Worker
+    Scheduler --> Sequence
+    Sequence --> BlockManager : looks up physical blocks
+    FieldnoteDoor ..> LLMEngine : generate backend

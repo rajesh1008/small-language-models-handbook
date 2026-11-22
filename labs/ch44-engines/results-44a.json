@@ -1,0 +1,29 @@
+{
+  "block_size": 16,
+  "max_len": 2048,
+  "n_seqs": 4,
+  "prefills": [
+    128,
+    64,
+    32,
+    16
+  ],
+  "n_decode": 40,
+  "used_tokens": 400,
+  "paged_slots": 432,
+  "contiguous_slots": 8192,
+  "waste_paged_slots": 32,
+  "waste_contiguous_slots": 7792,
+  "slot_ratio_paged_over_contig": 0.0527,
+  "bytes_used_if_135m_f16": 9216000,
+  "bytes_paged_if_135m_f16": 9953280,
+  "bytes_contig_if_135m_f16": 188743680,
+  "blocks_per_seq": [
+    11,
+    7,
+    5,
+    4
+  ],
+  "free_blocks_left": 493,
+  "label": "slot arithmetic and a toy allocator, not a vLLM dest timing"
+}
