@@ -1,0 +1,21 @@
+classDiagram
+    class MemoryStore {
+        write()
+        get()
+        retrieve()
+        supersede()
+        compact()
+        pack()
+        active_items()
+    }
+    class MemoryItem {
+        id
+        kind
+        text
+        source_ids
+        created_at
+        superseded_by
+        compacted_into
+        active
+    }
+    MemoryStore "1" --> "*" MemoryItem : holds

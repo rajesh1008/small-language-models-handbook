@@ -1,0 +1,14 @@
+sequenceDiagram
+    autonumber
+    actor Clerk
+    participant Store as Memory store
+    participant Pack as Window pack
+    Clerk->>Store: Write long-term, default depot Leeds
+    Store-->>Clerk: Item m1, active
+    Clerk->>Store: Supersede m1, default depot Manchester
+    Store-->>Clerk: Item m2, m1.superseded_by is m2
+    Clerk->>Store: Retrieve default depot
+    Store-->>Clerk: m2 only
+    Pack->>Store: Active items
+    Store-->>Pack: m2, not m1
+    Note over Clerk,Pack: The old text is kept. Packing skips superseded items
