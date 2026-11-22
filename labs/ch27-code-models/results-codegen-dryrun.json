@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "tasks": 8,
+    "all_gold_pass": true,
+    "bad": []
+  },
+  "rows": [
+    {
+      "id": "add_minutes",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "parse_hhmm",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "fault_code",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "depot_tag",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "count_open",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "next_slot",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "safe_int",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    },
+    {
+      "id": "initials",
+      "gold_syntax": true,
+      "gold_passes": true,
+      "prompt_leaks_gold": false
+    }
+  ]
+}
