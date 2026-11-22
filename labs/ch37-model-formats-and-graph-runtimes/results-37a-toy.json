@@ -1,0 +1,75 @@
+{
+  "label": "toy",
+  "supported_spec": [
+    "Add",
+    "Constant",
+    "Gemm",
+    "Identity",
+    "MatMul",
+    "Reshape"
+  ],
+  "graphs": {
+    "linear-fp32": {
+      "ir_version": 7,
+      "opset": [
+        13
+      ],
+      "producer": "pytorch",
+      "n_nodes": 1,
+      "ops": {
+        "MatMul": 1
+      },
+      "inputs": [
+        "x"
+      ],
+      "outputs": [
+        "y"
+      ],
+      "sha256": "c9973695b5baae965e2c99b63972d48f6b47b68d47d98e96d4f79a9725bd7c77",
+      "bytes": 287,
+      "supported_spec": [
+        "Add",
+        "Constant",
+        "Gemm",
+        "Identity",
+        "MatMul",
+        "Reshape"
+      ],
+      "missing_ops": [],
+      "covered": true
+    },
+    "qd": {
+      "ir_version": 8,
+      "opset": [
+        13
+      ],
+      "producer": "",
+      "n_nodes": 2,
+      "ops": {
+        "DequantizeLinear": 1,
+        "QuantizeLinear": 1
+      },
+      "inputs": [],
+      "outputs": [
+        "y"
+      ],
+      "sha256": "d442424b23b8af1a02ba4f417f39bf87d2db6a24fd6107ae1a1bf77718c1c476",
+      "bytes": 666,
+      "supported_spec": [
+        "Add",
+        "Constant",
+        "Gemm",
+        "Identity",
+        "MatMul",
+        "Reshape"
+      ],
+      "missing_ops": [
+        "DequantizeLinear",
+        "QuantizeLinear"
+      ],
+      "covered": false
+    }
+  },
+  "pickle_refused": true,
+  "note": "Toy coverage against a deliberately small op set. Not a 135M ORT provider claim."
+}
