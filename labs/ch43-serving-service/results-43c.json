@@ -1,0 +1,10 @@
+{
+  "replay_filed": true,
+  "replay_422": true,
+  "cap_ok": true,
+  "drain_ok": true,
+  "cap_status": 503,
+  "tickets_after_replay": 2,
+  "passed": true,
+  "label": "Lab 43-C canary: replay, cap, drain on a fake backend, not a dest timing"
+}
