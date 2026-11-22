@@ -1,0 +1,14 @@
+sequenceDiagram
+    autonumber
+    actor App
+    participant CM as Core ML
+    participant Pol as Requested compute-unit policy
+    participant Prof as Profiler
+    App->>CM: Load hashed .mlpackage
+    App->>Pol: Request CPU, CPU+GPU, or a policy that includes the ANE
+    Pol->>CM: Place each op or fall back
+    CM-->>App: Prefill (static shapes may use the ANE)
+    CM-->>App: Decode steps (often GPU or CPU if the cache grows)
+    App->>Prof: Ask which units actually ran
+    Prof-->>App: Unit mix, including fallback
+    Note over App,Prof: The requested policy is not the evidence

@@ -1,0 +1,11 @@
+flowchart LR
+    Pool["Unified memory pool\nweights, cache, activations, app"]
+    CPU["CPU\nhonest fallback"]
+    GPU["GPU Metal\nMLX, llama.cpp Metal,\nCore ML GPU policy"]
+    ANE["Neural Engine\nCore ML only\nstatic-shape appetite"]
+    Pool --- CPU
+    Pool --- GPU
+    Pool --- ANE
+    CPU -.->|"fallback"| GPU
+    ANE -.->|"unsupported op or dynamic decode"| CPU
+    ANE -.->|"unsupported op or dynamic decode"| GPU
