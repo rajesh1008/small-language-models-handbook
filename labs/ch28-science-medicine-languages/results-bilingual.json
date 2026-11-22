@@ -1,0 +1,143 @@
+{
+  "model": "/workspace/newbook/repo/small-language-models-handbook/labs/ch18-supervised-fine-tuning/runs/masked-model",
+  "seconds": 13.4,
+  "by_lang": {
+    "en": {
+      "n": 6,
+      "mean_input_tokens": 17.2,
+      "mean_new_tokens": 40.2,
+      "valid_json": 1.0,
+      "stopped": 1.0
+    },
+    "hi": {
+      "n": 6,
+      "mean_input_tokens": 64.2,
+      "mean_new_tokens": 39.5,
+      "valid_json": 1.0,
+      "stopped": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "en-01",
+      "lang": "en",
+      "input_tokens": 20,
+      "prompt_ids_len": 69,
+      "new_tokens": 39,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"lift\", \"depot\": \"Harrow\", \"fault_code\": \"45\", \"minutes\": 25, \"part\": \"door jammed\"}"
+    },
+    {
+      "id": "en-02",
+      "lang": "en",
+      "input_tokens": 23,
+      "prompt_ids_len": 72,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"rooftop\", \"depot\": \"Pinner\", \"fault_code\": \"1\", \"minutes\": 70, \"part\": \"rooftop\"}"
+    },
+    {
+      "id": "en-03",
+      "lang": "en",
+      "input_tokens": 10,
+      "prompt_ids_len": 59,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"truck\", \"depot\": \"Oakland\", \"fault_code\": \"N1\", \"minutes\": 90, \"part\": \"truck\"}"
+    },
+    {
+      "id": "en-04",
+      "lang": "en",
+      "input_tokens": 18,
+      "prompt_ids_len": 67,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"boiler room\", \"depot\": \"Wealdstone\", \"fault_code\": \"40\", \"minutes\": 40, \"part\": \"filter\"}"
+    },
+    {
+      "id": "hi-01",
+      "lang": "hi",
+      "input_tokens": 80,
+      "prompt_ids_len": 129,
+      "new_tokens": 39,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"brick\", \"depot\": \"Pune\", \"fault_code\": \"45\", \"minutes\": 25, \"part\": \"brick\"}"
+    },
+    {
+      "id": "hi-02",
+      "lang": "hi",
+      "input_tokens": 69,
+      "prompt_ids_len": 118,
+      "new_tokens": 39,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"RTU\", \"depot\": \"Pune\", \"fault_code\": \"10\", \"minutes\": 90, \"part\": \"RTU\"}"
+    },
+    {
+      "id": "hi-03",
+      "lang": "hi",
+      "input_tokens": 60,
+      "prompt_ids_len": 109,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"pump\", \"depot\": \"Pune\", \"fault_code\": \"GCR\", \"minutes\": 120, \"part\": \"pump\"}"
+    },
+    {
+      "id": "hi-04",
+      "lang": "hi",
+      "input_tokens": 71,
+      "prompt_ids_len": 120,
+      "new_tokens": 39,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"AC\", \"depot\": \"Bangalore\", \"fault_code\": \"40\", \"minutes\": 240, \"part\": \"AC\"}"
+    },
+    {
+      "id": "en-05",
+      "lang": "en",
+      "input_tokens": 12,
+      "prompt_ids_len": 61,
+      "new_tokens": 42,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"truck\", \"depot\": \"Oakland\", \"fault_code\": \"E90\", \"minutes\": 120, \"part\": \"truck\"}"
+    },
+    {
+      "id": "hi-05",
+      "lang": "hi",
+      "input_tokens": 49,
+      "prompt_ids_len": 98,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"truck\", \"depot\": \"Pune\", \"fault_code\": \"NMA\", \"minutes\": 120, \"part\": \"truck\"}"
+    },
+    {
+      "id": "en-06",
+      "lang": "en",
+      "input_tokens": 20,
+      "prompt_ids_len": 69,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"chiller\", \"depot\": \"Kenton\", \"fault_code\": \"E12\", \"minutes\": 90, \"part\": \"chiller\"}"
+    },
+    {
+      "id": "hi-06",
+      "lang": "hi",
+      "input_tokens": 56,
+      "prompt_ids_len": 105,
+      "new_tokens": 40,
+      "stopped": true,
+      "valid_json": true,
+      "output": "{\"equipment\": \"cow\", \"depot\": \"Pune\", \"fault_code\": \"E12\", \"minutes\": 90, \"part\": \"cow\"}"
+    }
+  ],
+  "note": "Frozen 12-ticket English/Hindi set. The extractor was trained on English tickets. Computational rates only."
+}

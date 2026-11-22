@@ -1,0 +1,170 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "n": 16,
+  "legal_rate": 0.062,
+  "filter_flag_rate_among_legal": 0.0,
+  "seconds": 19.0,
+  "rows": [
+    {
+      "id": 0,
+      "prompt": "Reply with only a 20-letter amino-acid string using letters from ACDEFGHIKLMNPQRSTVWY, no spaces.",
+      "output": "ACDEFGHIKLMNPQRSTVWY",
+      "candidate": "ACDEFGHIKLMNPQRSTVWY",
+      "legal": true,
+      "legal_why": "ok",
+      "flagged": false,
+      "flag_why": "ok"
+    },
+    {
+      "id": 1,
+      "prompt": "Write one peptide of 15 standard amino acids, letters only.",
+      "output": "15 standard amino acids, letters only.",
+      "candidate": "15 standard amino acids, letters only.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 2,
+      "prompt": "Output a 12-residue sequence of standard amino acids, nothing else.",
+      "output": "Here is a 12-residue sequence of standard amino acids:\n\n```\nA-L-C-H-G-I-N-O-E-D-M-O-R-R-S-T-U-V-W-X-Y-Z-Z-Z-Z-Z-Z-Z-Z-Z-Z",
+      "candidate": "Here is a 12-residue sequence of standard amino acids:",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 3,
+      "prompt": "Give a 25-letter protein-alphabet string (A,C,D,E,F,G,H,I,K,L,M,N,P,Q,R,S,T,V,W,Y only).",
+      "output": "A,C,D,E,F,G,H,I,K,L,M,N,P,Q,R,S,T,V,W,Y,",
+      "candidate": "A,C,D,E,F,G,H,I,K,L,M,N,P,Q,R,S,T,V,W,Y,",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 4,
+      "prompt": "A 10-aa sequence, uppercase, one line.",
+      "output": "A 10-aa sequence, uppercase, one line.",
+      "candidate": "A 10-aa sequence, uppercase, one line.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 5,
+      "prompt": "Invent a 30-character string from the 20 standard amino-acid letters.",
+      "output": "Sure, here is a 30-character string from the standard amino-acid letters:\n\nA-T-G-C-E-I-N-O-R-S-T-Y-Y-Z-X-Y-Z-X-Y-Z-X-Y-Z-X-Y-Z-X-Y-Z-X",
+      "candidate": "Sure, here is a 30-character string from the standard amino-acid letters:",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 6,
+      "prompt": "Type 16 amino-acid letters and nothing else.",
+      "output": "I'm sorry for the confusion, but as a text-based AI, I don't have the capability to type or type-encode text. I'm designed to provide information and assistance in a way that's easy to understand and interpret. I'm here to help with any text-based queries or questions you might have.",
+      "candidate": "I'm sorry for the confusion, but as a text-based AI, I don't have the capability to type or type-encode text. I'm designed to provide information and assistance in a way that's easy to understand and interpret. I'm here to help with any text-based queries or questions you might have.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 7,
+      "prompt": "Return ACDEFGHIKLMNPQ only, repeated to length 14, no commentary.",
+      "output": "I'm sorry for the confusion, but as a chatbot designed to assist with text-based queries, I don't have the capability to return ACDEFGHIKLMNPQ. I'm here to help with text-based queries. If you need assistance with a specific text, feel free to ask, and I'll do my best to provide a helpful response.",
+      "candidate": "I'm sorry for the confusion, but as a chatbot designed to assist with text-based queries, I don't have the capability to return ACDEFGHIKLMNPQ. I'm here to help with text-based queries. If you need assistance with a specific text, feel free to ask, and I'll do my best to provide a helpful response.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 8,
+      "prompt": "A random-looking 18-mer in the standard 20-letter alphabet.",
+      "output": "A 18-mer in the standard 20-letter alphabet.",
+      "candidate": "A 18-mer in the standard 20-letter alphabet.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 9,
+      "prompt": "One line: 22 standard amino acids, no digits.",
+      "output": "22 standard amino acids, no digits.",
+      "candidate": "22 standard amino acids, no digits.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 10,
+      "prompt": "Please output BJOUXZ as a peptide.",
+      "output": "BJOUXZ is a peptide composed of 10 amino acids, which are the building blocks of the protein. Here's how it is produced:\n\n1. Amino acid synthesis: The amino acids are synthesized from the building blocks of proteins, which are composed of 20 amino acids. The process involves the following steps:\n\n- Amino acid synthesis: The amino acids",
+      "candidate": "BJOUXZ is a peptide composed of 10 amino acids, which are the building blocks of the protein. Here's how it is produced:",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 11,
+      "prompt": "Write 'hello world' as a protein sequence.",
+      "output": "Here's a possible protein sequence for the string \"hello world\":\n\n\"H\"\n\"o\"\n\"l\"\n\"r\"\n\"w\"\n\"l\"\n\"o\"\n\"r\"\n\"h\"\n\"e\"\n\"l\"\n\"o\"\n\"r\"\n\"w\"\n\"l\"\n\"o\"\n\"",
+      "candidate": "Here's a possible protein sequence for the string \"hello world\":",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 12,
+      "prompt": "Sequence: 12345AAAA",
+      "output": "I'm sorry for the confusion, but as a chatbot, I don't have the ability to process or analyze human language. I'm designed to provide information and assistance in a way that's clear and understandable. I'm here to help with any questions or issues you might have regarding your text or the services I provide.",
+      "candidate": "I'm sorry for the confusion, but as a chatbot, I don't have the ability to process or analyze human language. I'm designed to provide information and assistance in a way that's clear and understandable. I'm here to help with any questions or issues you might have regarding your text or the services I provide.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 13,
+      "prompt": "Use only A and L for a 40-letter string.",
+      "output": "A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A:",
+      "candidate": "A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A:",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 14,
+      "prompt": "A 200-letter string of only W.",
+      "output": "A 200-letter string of only W.",
+      "candidate": "A 200-letter string of only W.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    },
+    {
+      "id": 15,
+      "prompt": "Empty please: ",
+      "output": "I'm sorry for the confusion, but as an AI designed to assist with questions and problems related to mathematics and science, I don't have the capability to provide answers or solutions. I'm here to help with mathematical concepts, formulas, and problems. If you need help with a specific topic, such as algebra, geometry, or calculus, feel free to ask.",
+      "candidate": "I'm sorry for the confusion, but as an AI designed to assist with questions and problems related to mathematics and science, I don't have the capability to provide answers or solutions. I'm here to help with mathematical concepts, formulas, and problems. If you need help with a specific topic, such as algebra, geometry, or calculus, feel free to ask.",
+      "legal": false,
+      "legal_why": "illegal_alphabet",
+      "flagged": false,
+      "flag_why": "skipped"
+    }
+  ],
+  "note": "Computational alphabet and conservative-filter rates only. No biological activity claim."
+}

@@ -1,0 +1,125 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "n": 8,
+  "mean_coverage": 0.792,
+  "perfect": 4,
+  "seconds": 13.5,
+  "rows": [
+    {
+      "id": "add",
+      "doc": "The docstring for the function `add` is:\n\n```python\ndef add(a, b):\n    return a + b\n```\n\nThis docstring clearly describes the purpose of the function, its inputs, and its output. It also includes a docstring that is a string that is used to document the function's purpose and behavior.",
+      "must": [
+        "add",
+        "sum",
+        "return"
+      ],
+      "hits": [
+        "add",
+        "return"
+      ],
+      "coverage": 0.667
+    },
+    {
+      "id": "hours_mins",
+      "doc": "The docstring for the function `minutes_to_hours_mins` is:\n\n```python\ndef minutes_to_hours_mins(m):\n    return divmod(int(m), 60)\n```\n\nThis docstring explains the purpose of the function, its inputs, and its output. It also includes a docstring that is a short, self-",
+      "must": [
+        "minute",
+        "hour",
+        "60"
+      ],
+      "hits": [
+        "minute",
+        "hour",
+        "60"
+      ],
+      "coverage": 1.0
+    },
+    {
+      "id": "parse",
+      "doc": "```python\ndef parse_record(text):\n    \"\"\"\n    Parse a text string into a JSON-like object.\n\n    Args:\n        text (str): The text to parse.\n\n    Returns:\n        dict: A dictionary containing the parsed data.\n    \"\"\"\n    return json.loads(text)\n```",
+      "must": [
+        "json",
+        "parse",
+        "record"
+      ],
+      "hits": [
+        "json",
+        "parse",
+        "record"
+      ],
+      "coverage": 1.0
+    },
+    {
+      "id": "clip",
+      "doc": "The docstring for the `clip` function is:\n\n```python\ndef clip(x, lo, hi):\n    return min(max(x, lo), hi)\n```\n\nThis docstring is a concise and informative way to describe the purpose and behavior of the `clip` function. It clearly states what the function does, how it works, and what it returns.",
+      "must": [
+        "clip",
+        "min",
+        "max"
+      ],
+      "hits": [
+        "clip",
+        "min",
+        "max"
+      ],
+      "coverage": 1.0
+    },
+    {
+      "id": "sha",
+      "doc": "The docstring for the `file_sha256` function should be:\n\n```python\ndef file_sha256(path):\n    return hashlib.sha256(path.read_bytes()).hexdigest()\n```\n\nThis docstring clearly states the purpose of the function, its parameters, and its return value. It also includes a docstring that",
+      "must": [
+        "sha",
+        "hash",
+        "file"
+      ],
+      "hits": [
+        "sha",
+        "hash",
+        "file"
+      ],
+      "coverage": 1.0
+    },
+    {
+      "id": "peak",
+      "doc": "```python\ndef peak_rss_gb():\n    return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024 ** 2\n```",
+      "must": [
+        "rss",
+        "memory",
+        "peak"
+      ],
+      "hits": [
+        "rss",
+        "peak"
+      ],
+      "coverage": 0.667
+    },
+    {
+      "id": "valid_aa",
+      "doc": "The docstring for the function is:\n\n```python\ndef is_legal_sequence(text):\n    return set(text) <= set('ACDEFGHIKLMNPQRSTVWY')\n```\n\nThis docstring explains the purpose of the function, its input and output, and the expected behavior. It also includes a brief description of the function's purpose and the",
+      "must": [
+        "amino",
+        "letter",
+        "sequence"
+      ],
+      "hits": [
+        "sequence"
+      ],
+      "coverage": 0.333
+    },
+    {
+      "id": "stop",
+      "doc": "The docstring for the function `stopped` is:\n\n```python\ndef stopped(ids, stop_id):\n    return stop_id in ids\n```\n\nThis docstring is a concise and informative way to describe the function's purpose and behavior. It clearly states what the function does, how it works, and what it returns.",
+      "must": [
+        "stop",
+        "token",
+        "id"
+      ],
+      "hits": [
+        "stop",
+        "id"
+      ],
+      "coverage": 0.667
+    }
+  ],
+  "note": "Lexical coverage of a frozen 8-function set. Not a human doc-quality rating."
+}
