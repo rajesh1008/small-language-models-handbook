@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    participant H as Hardware survey
+    participant T as Traffic recipe
+    participant M as Metrics and budget
+    participant B as Baseline dest
+    participant Q as Quality slice
+    participant R as Rehearsal
+    participant Log as Campaign log
+    H->>Log: Box, memory, GPU or none
+    T->>Log: Recipe or measured mix
+    M->>Log: Floor, budget, one dest per file
+    B->>Q: extract-v1 through the door
+    Q->>R: Only if the floor holds
+    R->>Log: Goodput, p95, keep or reject
+    Note over H,Log: One knob per later row. Filing still waits for the schema

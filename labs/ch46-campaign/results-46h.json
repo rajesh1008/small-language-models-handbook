@@ -1,0 +1,14 @@
+{
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "processor": "",
+  "cpu_count": 8,
+  "mem_total_bytes": 16779689984,
+  "swap_total_bytes": 0,
+  "torch_cuda_available": false,
+  "torch_cuda_version": null,
+  "nvidia": {
+    "nvidia_smi": false
+  },
+  "label": "hardware survey of this process's machine, not a dest timing"
+}

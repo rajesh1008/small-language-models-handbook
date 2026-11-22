@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "baseline": {
+    "dest": "fixture-baseline",
+    "n": 20,
+    "complete_records": 19,
+    "complete_rate": 0.95,
+    "goodput_under_budget": 14,
+    "goodput_rate": 0.7,
+    "p50_ms": 850.0,
+    "p95_ms": 2515.0,
+    "p99_ms": 2743.0,
+    "budget_ms": 1200,
+    "window_s": 30.0,
+    "label": "summarised from a one-dest JSONL, not an invented 135M timing"
+  },
+  "chunked": {
+    "dest": "fixture-chunked",
+    "n": 20,
+    "complete_records": 19,
+    "complete_rate": 0.95,
+    "goodput_under_budget": 15,
+    "goodput_rate": 0.75,
+    "p50_ms": 820.0,
+    "p95_ms": 3015.0,
+    "p99_ms": 3243.0,
+    "budget_ms": 1200,
+    "window_s": 30.0,
+    "label": "summarised from a one-dest JSONL, not an invented 135M timing"
+  },
+  "label": "fixture latencies, not a 135M dest timing"
+}
