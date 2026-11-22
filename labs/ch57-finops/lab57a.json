@@ -1,0 +1,152 @@
+{
+  "lab": "57-A",
+  "stamp": "2026-11-22 20:09 IST (India time)",
+  "kind": "arithmetic fixture, not a Fieldnote electricity bill",
+  "rates": {
+    "kwh_usd": {
+      "value": 0.12,
+      "assumed": true,
+      "note": "example tariff, not this box",
+      "name": "kwh_usd"
+    },
+    "capex_usd": {
+      "value": 1200.0,
+      "assumed": true,
+      "note": "example box",
+      "name": "capex_usd"
+    },
+    "years": 4.0,
+    "hours_per_year": 8766.0,
+    "loaded_usd_per_hour": {
+      "value": 40.0,
+      "assumed": true,
+      "note": "example people rate",
+      "name": "loaded_usd_per_hour"
+    },
+    "api_usd_per_mtok": {
+      "value": 1.0,
+      "assumed": true,
+      "note": "example if a remote dest is allowed",
+      "name": "api_usd_per_mtok"
+    },
+    "remote_allowed": true,
+    "amortised_usd_per_hour": 0.034223134839151265,
+    "notes": [
+      "Lab 57-A fixtures. Not a Fieldnote electricity bill."
+    ]
+  },
+  "request_with_idle_share": {
+    "seconds": 2.0,
+    "electricity_usd": 3.3333333333333333e-06,
+    "amortised_busy_usd": 1.901285268841737e-05,
+    "amortised_idle_share_usd": 0.00017111567419575633,
+    "people_usd": 0.16666666666666666,
+    "billed_usd": 0.0,
+    "energy_joules": 100.0,
+    "energy_kwh": 2.777777777777778e-05,
+    "utilisation": 0.1,
+    "assumed_terms": [
+      "kwh_usd: example tariff, not this box",
+      "capex_usd: example box",
+      "loaded_usd_per_hour: example people rate",
+      "api_usd_per_mtok: example if a remote dest is allowed",
+      "watts_busy: example draw",
+      "watts_idle: example idle"
+    ],
+    "notes": [],
+    "total_usd": 0.16686012852688417
+  },
+  "request_busy_only": {
+    "seconds": 2.0,
+    "electricity_usd": 3.3333333333333333e-06,
+    "amortised_busy_usd": 1.901285268841737e-05,
+    "amortised_idle_share_usd": 0.0,
+    "people_usd": 0.16666666666666666,
+    "billed_usd": 0.0,
+    "energy_joules": 100.0,
+    "energy_kwh": 2.777777777777778e-05,
+    "utilisation": 0.1,
+    "assumed_terms": [
+      "kwh_usd: example tariff, not this box",
+      "capex_usd: example box",
+      "loaded_usd_per_hour: example people rate",
+      "api_usd_per_mtok: example if a remote dest is allowed",
+      "watts_busy: example draw",
+      "watts_idle: example idle"
+    ],
+    "notes": [],
+    "total_usd": 0.16668901285268842
+  },
+  "request_with_200_token_fallback": {
+    "seconds": 2.0,
+    "electricity_usd": 3.3333333333333333e-06,
+    "amortised_busy_usd": 1.901285268841737e-05,
+    "amortised_idle_share_usd": 0.00017111567419575633,
+    "people_usd": 0.16666666666666666,
+    "billed_usd": 0.0002,
+    "energy_joules": 100.0,
+    "energy_kwh": 2.777777777777778e-05,
+    "utilisation": 0.1,
+    "assumed_terms": [
+      "kwh_usd: example tariff, not this box",
+      "capex_usd: example box",
+      "loaded_usd_per_hour: example people rate",
+      "api_usd_per_mtok: example if a remote dest is allowed",
+      "watts_busy: example draw",
+      "watts_idle: example idle"
+    ],
+    "notes": [],
+    "total_usd": 0.16706012852688418
+  },
+  "local_year_20000": {
+    "kind": "local",
+    "n_requests": 20000.0,
+    "electricity_usd": 15.825466666666667,
+    "amortised_usd": 300.0,
+    "people_usd": 1000.0,
+    "billed_usd": 0.0,
+    "fixed_usd": 0.0,
+    "assumed_terms": [
+      "kwh_usd: example tariff, not this box",
+      "capex_usd: example box",
+      "loaded_usd_per_hour: example people rate",
+      "watts_busy: example draw",
+      "watts_idle: example idle"
+    ],
+    "notes": [],
+    "allowed": true,
+    "reason": null,
+    "total_usd": 1315.8254666666667
+  },
+  "remote_year_20000": {
+    "kind": "remote",
+    "n_requests": 20000.0,
+    "electricity_usd": 0.0,
+    "amortised_usd": 0.0,
+    "people_usd": 1000.0,
+    "billed_usd": 4.0,
+    "fixed_usd": 600.0,
+    "assumed_terms": [
+      "api_usd_per_mtok: example if a remote dest is allowed",
+      "loaded_usd_per_hour: example people rate"
+    ],
+    "notes": [],
+    "allowed": true,
+    "reason": null,
+    "total_usd": 1604.0
+  },
+  "breakeven": {
+    "volume": null,
+    "reason": "crossing is at negative volume; one dest is cheaper at all positive volume",
+    "signed_volume": -1437881.2815277374
+  },
+  "breakeven_when_remote_forbidden": {
+    "volume": null,
+    "reason": "remote dest is not allowed; no break-even against a forbidden dest"
+  },
+  "cost_per_success_1usd_10ok": 0.1,
+  "local_fixed": 315.7788,
+  "local_marginal": 0.05000233333333881,
+  "remote_fixed": 600.0,
+  "remote_marginal": 0.05020000000001801
+}
