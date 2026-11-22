@@ -1,0 +1,21 @@
+{
+  "health_dest": "fake:lab43a",
+  "valid_status": 200,
+  "valid_filed": true,
+  "valid_record": {
+    "equipment": "lift",
+    "depot": "Leeds",
+    "fault_code": "E104",
+    "minutes": 45,
+    "part": "door shoe"
+  },
+  "invalid_status": 422,
+  "invalid_filed": false,
+  "invalid_error": "no JSON object in the reply; not filed",
+  "state": {
+    "tickets": 2,
+    "filed": 1
+  },
+  "passed": true,
+  "label": "Lab 43-A canary: fake backend, not a model dest"
+}
