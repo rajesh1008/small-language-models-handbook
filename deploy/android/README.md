@@ -1,0 +1,7 @@
+# Fieldnote Android dest (reader-run)
+
+This tree cannot build a Play-store artefact on the book's Intel Linux box, and it must not invent a clerk-time or an APK size.
+
+Fill Labs 41-R1 and 41-R4 on the dest class you will ship. Freeze a runtime pin (LiteRT-LM, ExecuTorch, or another documented path). Hash the dest package and the parent. Embed those hashes here, next to a stop id, before a release note claims a result.
+
+`refuse_meta.py` checks that a manifest has the required provenance fields. It is a canary, not a dest slice.
