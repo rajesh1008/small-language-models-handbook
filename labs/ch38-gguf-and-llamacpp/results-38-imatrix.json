@@ -1,0 +1,56 @@
+{
+  "when": "2026-11-22 21:53 IST",
+  "corpus": {
+    "path": "runs/imatrix-corpus-sft-train-user.txt",
+    "source": "Chapter 18 SFT train user messages only; extract-v1 test was not used",
+    "n_user": 1354,
+    "bytes": 207917,
+    "sha256": "eae47a2766c0a8ad7e61b30e0ea16300e489a06f6856d3858ac6eef97d0ce403",
+    "imatrix_chunks": 108,
+    "imatrix_n_ctx": 512
+  },
+  "imatrix_file": "runs/masked-135m-f16-imatrix.gguf",
+  "imatrix_quant": {
+    "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q4_k_m-imatrix.gguf",
+    "bytes": 105453792,
+    "grammar": false,
+    "threads": 3,
+    "n": 62,
+    "complete": 0.726,
+    "n_correct": 45,
+    "valid_json": 1.0,
+    "fields": {
+      "equipment": 0.984,
+      "depot": 1.0,
+      "fault_code": 0.984,
+      "minutes": 0.758,
+      "part": 1.0
+    },
+    "p50_s": 0.238,
+    "p95_s": 0.306,
+    "mean_s": 0.237,
+    "peak_rss_gb_script": 0.2216339111328125
+  },
+  "no_imatrix_sibling_q4_k_m": {
+    "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q4_k_m.gguf",
+    "bytes": 105453568,
+    "grammar": false,
+    "threads": 3,
+    "n": 62,
+    "complete": 0.694,
+    "n_correct": 43,
+    "valid_json": 1.0,
+    "fields": {
+      "equipment": 0.984,
+      "depot": 1.0,
+      "fault_code": 0.984,
+      "minutes": 0.742,
+      "part": 0.984
+    },
+    "p50_s": 0.248,
+    "p95_s": 0.329,
+    "mean_s": 0.251,
+    "peak_rss_gb_script": 0.22219467163085938
+  },
+  "wall_s_this_extract": 15.0
+}

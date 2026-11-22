@@ -1,0 +1,43 @@
+{
+  "when": "2026-11-22 21:49 IST",
+  "label": "PyTorch parent, masked 135M, float32, CPU, THREADS=3, not a GGUF row",
+  "model": "/workspace/newbook/repo/small-language-models-handbook/labs/ch18-supervised-fine-tuning/runs/masked-model",
+  "dtype": "float32",
+  "n_threads": 3,
+  "n_prompt": 128,
+  "n_gen": 32,
+  "reps": 3,
+  "peak_rss_gb": 0.9560317993164062,
+  "prefill": {
+    "samples_s": [
+      0.12218233200110262,
+      0.12141853299908689,
+      0.12820831600038218
+    ],
+    "avg_s": 0.12393639366685723,
+    "stddev_s": 0.003719252283271733,
+    "avg_ts": 1033.398205057026,
+    "stddev_ts": 30.509293369118428,
+    "samples_ts": [
+      1047.6146420158757,
+      1054.2047975572445,
+      998.3751755979577
+    ]
+  },
+  "decode": {
+    "samples_s": [
+      0.7545714499974565,
+      0.7185613330002525,
+      0.7188308339973446
+    ],
+    "avg_s": 0.7306545389983512,
+    "stddev_s": 0.020713090824432793,
+    "avg_ts": 43.8194463130876,
+    "stddev_ts": 1.2222231403020984,
+    "samples_ts": [
+      42.40817751600311,
+      44.53342885344034,
+      44.516732569819354
+    ]
+  }
+}

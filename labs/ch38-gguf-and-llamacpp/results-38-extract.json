@@ -1,0 +1,92 @@
+{
+  "when": "2026-11-22 21:51 IST",
+  "protocol": "llama-server b12426, 127.0.0.1:8742, ngl 0, THREADS=3, temp 0, n_predict 72, stop <|im_end|>, no-jinja, extract-v1 test n=62, same system prompt as Chapter 18 SFT. Grammar-on uses a five-key JSON schema in the completion request. Not a Chapter 25 number, not a copied 0.677.",
+  "binary": "/home/box/localllm/llama-b12426/llama-server",
+  "wall_s": 66.6,
+  "runs": [
+    {
+      "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-f16.gguf",
+      "bytes": 270885376,
+      "grammar": false,
+      "threads": 3,
+      "n": 62,
+      "complete": 0.677,
+      "n_correct": 42,
+      "valid_json": 1.0,
+      "fields": {
+        "equipment": 0.984,
+        "depot": 1.0,
+        "fault_code": 1.0,
+        "minutes": 0.694,
+        "part": 0.984
+      },
+      "p50_s": 0.421,
+      "p95_s": 0.58,
+      "mean_s": 0.434,
+      "peak_rss_gb_script": 0.22219467163085938
+    },
+    {
+      "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q8_0.gguf",
+      "bytes": 144810496,
+      "grammar": false,
+      "threads": 3,
+      "n": 62,
+      "complete": 0.677,
+      "n_correct": 42,
+      "valid_json": 1.0,
+      "fields": {
+        "equipment": 0.984,
+        "depot": 1.0,
+        "fault_code": 1.0,
+        "minutes": 0.71,
+        "part": 0.984
+      },
+      "p50_s": 0.169,
+      "p95_s": 0.218,
+      "mean_s": 0.171,
+      "peak_rss_gb_script": 0.22219467163085938
+    },
+    {
+      "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q4_k_m.gguf",
+      "bytes": 105453568,
+      "grammar": false,
+      "threads": 3,
+      "n": 62,
+      "complete": 0.694,
+      "n_correct": 43,
+      "valid_json": 1.0,
+      "fields": {
+        "equipment": 0.984,
+        "depot": 1.0,
+        "fault_code": 0.984,
+        "minutes": 0.742,
+        "part": 0.984
+      },
+      "p50_s": 0.248,
+      "p95_s": 0.329,
+      "mean_s": 0.251,
+      "peak_rss_gb_script": 0.22219467163085938
+    },
+    {
+      "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q8_0.gguf",
+      "bytes": 144810496,
+      "grammar": true,
+      "threads": 3,
+      "n": 62,
+      "complete": 0.677,
+      "n_correct": 42,
+      "valid_json": 1.0,
+      "fields": {
+        "equipment": 0.984,
+        "depot": 1.0,
+        "fault_code": 1.0,
+        "minutes": 0.71,
+        "part": 0.984
+      },
+      "p50_s": 0.151,
+      "p95_s": 0.187,
+      "mean_s": 0.153,
+      "peak_rss_gb_script": 0.22219467163085938
+    }
+  ]
+}

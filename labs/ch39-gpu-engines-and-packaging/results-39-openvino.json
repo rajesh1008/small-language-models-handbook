@@ -1,5 +1,81 @@
 {
-  "status": "waiting",
-  "reason": "openvino_import_failed",
-  "error_type": "ModuleNotFoundError"
+  "when": "2026-11-22 21:54 IST",
+  "status": "ok",
+  "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "nncf": "3.4.0",
+  "device": "CPU",
+  "threads": 3,
+  "onnx": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/masked-135m-fp32.onnx",
+  "onnx_bytes": 4602604,
+  "onnx_data_bytes": 538060032,
+  "shape": [
+    1,
+    16
+  ],
+  "label": "OpenVINO CPU compile-and-forward on the Lab 32c fp32 ONNX; not an extract-v1 dest",
+  "peak_rss_gb_start": 0.09006118774414062,
+  "read_s": 0.05571675100145512,
+  "compile_s": 1.4552369110024301,
+  "ir_xml_bytes": 1852498,
+  "ir_bin_bytes": 269030403,
+  "fp32_forward": {
+    "warmup": 1,
+    "reps": 4,
+    "samples_s": [
+      0.028519054998469073,
+      0.029668060000403784,
+      0.026107573001354467,
+      0.026093402000697097
+    ],
+    "mean_s": 0.027597022500231105,
+    "min_s": 0.026093402000697097,
+    "max_s": 0.029668060000403784,
+    "output_shape": [
+      1,
+      16,
+      49152
+    ],
+    "output_dtype": "float32"
+  },
+  "peak_rss_gb_after_fp32": 1.1271247863769531,
+  "inputs": [
+    "input_ids"
+  ],
+  "available_devices": [
+    "CPU"
+  ],
+  "nncf_int8": {
+    "status": "ok",
+    "quantize_s": 20.46328175099916,
+    "calib_n": 16,
+    "calib": "random int64 input_ids, shape (1,16), seed 1; not a Fieldnote ticket set",
+    "xml_bytes": 3675382,
+    "bin_bytes": 248495489,
+    "forward": {
+      "warmup": 1,
+      "reps": 4,
+      "samples_s": [
+        0.015768918001413113,
+        0.016701373002433684,
+        0.013466077001794474,
+        0.013533064997318434
+      ],
+      "mean_s": 0.014867358250739926,
+      "min_s": 0.013466077001794474,
+      "max_s": 0.016701373002433684,
+      "output_shape": [
+        1,
+        16,
+        49152
+      ],
+      "output_dtype": "float32"
+    },
+    "dump_vs_fp32": {
+      "mse": 464.37519152304714,
+      "max_abs": 89.01485252380371,
+      "last_token_argmax_agree": false
+    }
+  },
+  "peak_rss_gb": 2.396556854248047,
+  "when_end": "2026-11-22 21:55 IST"
 }

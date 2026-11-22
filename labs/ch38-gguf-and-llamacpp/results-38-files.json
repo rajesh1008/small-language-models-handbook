@@ -1,0 +1,237 @@
+{
+  "when": "2026-11-22 21:48 IST",
+  "convert": "llama.cpp convert_hf_to_gguf.py --outtype f16; official HF weights were bfloat16 in the snapshot",
+  "quantize": "llama-quantize b12426",
+  "files": [
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-f16.gguf",
+      "size": 270885376,
+      "sha256": "2a7ad83c40126b1f785debdb485bcf2f16155959b2934407dbe5fccdb9ca0b6b",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 29,
+      "metadata_keys_n": 29,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "Masked Model",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "general.file_type": 1,
+        "general.quantization_version": 2,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0
+      },
+      "type_mix": {
+        "F16": 211,
+        "F32": 61
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    },
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q4_k_m.gguf",
+      "size": 105453568,
+      "sha256": "e52c345fc4d8e7277ffe9623c03dcb80e9d9f2f89901e17ae87f3f2a31c2abaa",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 29,
+      "metadata_keys_n": 29,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "Masked Model",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0,
+        "general.quantization_version": 2,
+        "general.file_type": 15
+      },
+      "type_mix": {
+        "F32": 61,
+        "Q8_0": 15,
+        "Q5_0": 166,
+        "Q6_K": 14,
+        "Q4_K": 16
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    },
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q8_0.gguf",
+      "size": 144810496,
+      "sha256": "0f80d396ccd0c1e8dea8fd68b078d21d22f789dfb55e7be4805577b48e24bdcf",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 29,
+      "metadata_keys_n": 29,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "Masked Model",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0,
+        "general.quantization_version": 2,
+        "general.file_type": 7
+      },
+      "type_mix": {
+        "F32": 61,
+        "Q8_0": 211
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    },
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/smollm2-135m-f16.gguf",
+      "size": 270885472,
+      "sha256": "da50d0000614e91c2b793229ae0b7239063476dbf86c76c6e27bc4d84ed16acb",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 30,
+      "metadata_keys_n": 30,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "general.file_type": 1,
+        "general.quantization_version": 2,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0
+      },
+      "type_mix": {
+        "F16": 211,
+        "F32": 61
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    },
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/smollm2-135m-q4_k_m.gguf",
+      "size": 105453664,
+      "sha256": "3558d0a36938e54b1b05038aebff79ef2f1a2fd078b7382b8c69c672b72a4409",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 30,
+      "metadata_keys_n": 30,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0,
+        "general.quantization_version": 2,
+        "general.file_type": 15
+      },
+      "type_mix": {
+        "F32": 61,
+        "Q8_0": 15,
+        "Q5_0": 166,
+        "Q6_K": 14,
+        "Q4_K": 16
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    },
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/smollm2-135m-q8_0.gguf",
+      "size": 144810592,
+      "sha256": "336dd1095626b2f441db1e9557d6ca6860ba23e80c541104f046b03d16c881b9",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 30,
+      "metadata_keys_n": 30,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0,
+        "general.quantization_version": 2,
+        "general.file_type": 7
+      },
+      "type_mix": {
+        "F32": 61,
+        "Q8_0": 211
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    },
+    {
+      "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch18-supervised-fine-tuning/runs/masked-q8_0.gguf",
+      "size": 144810496,
+      "sha256": "9cfc26a587c23fcc7b3797c8bf6e8e449c79ca94b20fcb35ee40da912a4dafe4",
+      "refused": false,
+      "magic": "GGUF",
+      "version": 3,
+      "n_tensors": 272,
+      "n_kv": 29,
+      "metadata_keys_n": 29,
+      "metadata_of_interest": {
+        "general.architecture": "llama",
+        "general.name": "Masked Model",
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "general.file_type": 7,
+        "general.quantization_version": 2,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.bos_token_id": 0,
+        "tokenizer.ggml.eos_token_id": 0,
+        "tokenizer.ggml.unknown_token_id": 0
+      },
+      "type_mix": {
+        "Q8_0": 211,
+        "F32": 61
+      },
+      "floors": {
+        "note": "135M reference floors, for comparison only if this file is that parent",
+        "f16_weight_only_bytes": 269030016,
+        "q4_weight_only_bytes": 67257504
+      }
+    }
+  ]
+}
