@@ -1,0 +1,25 @@
+{
+  "when": "2026-11-22 21:41 IST",
+  "fp32_safetensors": {
+    "path": "labs/ch18-supervised-fine-tuning/runs/masked-model/model.safetensors",
+    "bytes": 538090408
+  },
+  "q8_0_gguf": {
+    "path": "labs/ch18-supervised-fine-tuning/runs/masked-q8_0.gguf",
+    "bytes": 144810496,
+    "general.architecture": "llama",
+    "general.name": "Masked Model",
+    "general.size_label": "135M",
+    "general.file_type": 7,
+    "general.file_type_note": "llama.cpp llama_ftype MOSTLY_Q8_0; not GGMLQuantizationType 7 (Q5_1)",
+    "n_tensors": 272,
+    "tensor_types": {
+      "Q8_0": 211,
+      "F32": 61
+    },
+    "Q8_0_contract": "FP16 scale per block of 32 INT8 codes"
+  },
+  "served_with_short_context": "not measured",
+  "fp16_export": "not on disk",
+  "bf16_export": "not on disk"
+}

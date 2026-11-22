@@ -1,0 +1,36 @@
+{
+  "tensor": "model.layers.15.mlp.down_proj.weight",
+  "shape": [
+    576,
+    1536
+  ],
+  "min": -2.249326467514038,
+  "max": 3.077500581741333,
+  "mean": -1.3234973266662564e-05,
+  "std": 0.18425334990024567,
+  "maps": {
+    "symmetric_int8": {
+      "mse": 4.822311530006118e-05,
+      "max_abs": 0.02404308319091797,
+      "mean_abs": 0.006013473030179739,
+      "clip_frac": 1.1302806797175435e-06,
+      "unique_codes": 151,
+      "scale": 0.024042973294854164,
+      "zero": 0,
+      "qmin": -128,
+      "qmax": 127
+    },
+    "asymmetric_int8": {
+      "mse": 3.63609469786752e-05,
+      "max_abs": 0.010444790124893188,
+      "mean_abs": 0.0052221231162548065,
+      "clip_frac": 1.1302806797175435e-06,
+      "unique_codes": 170,
+      "scale": 0.020889517840217142,
+      "zero": -20,
+      "qmin": -128,
+      "qmax": 127
+    }
+  },
+  "hist": "/workspace/newbook/repo/small-language-models-handbook/labs/ch30-quantization-from-first-principles/fig-30-1-error-hist.png"
+}

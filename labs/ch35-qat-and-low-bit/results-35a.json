@@ -1,0 +1,37 @@
+{
+  "steps": 40,
+  "lr": 0.0003,
+  "train_n": 64,
+  "qmin": -8,
+  "qmax": 7,
+  "n_wrapped": 210,
+  "ptq": {
+    "complete": 0.0,
+    "valid_json": 0.016,
+    "stopped": 0.0,
+    "mean_tokens": 69.0,
+    "fields": {
+      "equipment": 0.0,
+      "depot": 0.0,
+      "fault_code": 0.0,
+      "minutes": 0.0,
+      "part": 0.0
+    },
+    "seconds": 365.3
+  },
+  "qat": {
+    "complete": 0.0,
+    "valid_json": 0.613,
+    "stopped": 0.984,
+    "mean_tokens": 35.0,
+    "fields": {
+      "equipment": 0.081,
+      "depot": 0.032,
+      "fault_code": 0.081,
+      "minutes": 0.0,
+      "part": 0.0
+    },
+    "train_seconds": 240.1
+  },
+  "seconds": 605.4
+}

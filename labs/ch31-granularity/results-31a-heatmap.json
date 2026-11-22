@@ -1,0 +1,14 @@
+{
+  "tensor": "model.layers.15.mlp.down_proj.weight",
+  "shape": [
+    576,
+    1536
+  ],
+  "row_absmax_min": 0.36581504344940186,
+  "row_absmax_max": 3.077500581741333,
+  "row_absmax_median": 0.7768075466156006,
+  "row_mse_per_tensor_int8_min": 4.581674511427991e-05,
+  "row_mse_per_tensor_int8_max": 5.250528920441866e-05,
+  "row_mse_per_tensor_int8_median": 4.902031650999561e-05,
+  "figure": "/workspace/newbook/repo/small-language-models-handbook/labs/ch31-granularity/fig-31-1-down-proj-grain.png"
+}

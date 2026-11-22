@@ -1,0 +1,134 @@
+{
+  "protocol": "chapter-32-seven-steps",
+  "provider": "CPUExecutionProvider",
+  "model": "/workspace/newbook/repo/small-language-models-handbook/labs/ch18-supervised-fine-tuning/runs/masked-model",
+  "started_unix": 1795353747.865167,
+  "sets": {
+    "cal_path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/cal-manifest.json",
+    "val_path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/val-manifest.json",
+    "cal_sha256": "f578dbce85f6e161ca80c5e1dcee81431e6bc73d0d71dcf328e4850e4f909ac4",
+    "val_sha256": "c77a12c4673f3d934b830151d652f766e30466f9205dbb17fd4da4e9b6e6e399",
+    "n_cal": 1354,
+    "n_ugly": 1154,
+    "n_val": 100
+  },
+  "export": {
+    "onnx_path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/masked-135m-fp32.onnx",
+    "sha256": "4c5cbc799eac85ffa4befd9e5d5710ecefa128fb43519b694f5214af6660c678",
+    "bytes": 4602604,
+    "export_seconds": 32.0,
+    "opset": 13,
+    "seq_used_for_trace": 128,
+    "dtype": "fp32",
+    "artefact": "/workspace/newbook/repo/small-language-models-handbook/labs/ch18-supervised-fine-tuning/runs/masked-model"
+  },
+  "dynamic": {
+    "mode": "dynamic",
+    "weight_type": "QInt8",
+    "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/masked-135m-dyn-int8.onnx",
+    "sha256": "e735c103a0286399186806a5285bf6765de7c327cdd671cf3dfaab75a71a6de5",
+    "bytes": 138867556,
+    "seconds": 4.0,
+    "note": "Dynamic 8-bit does not fit a scale on the calibration set; it is not the static protocol row."
+  },
+  "static": {
+    "mode": "static",
+    "weight_type": "QInt8",
+    "activation_type": "QInt8",
+    "calibrate_method": "MinMax",
+    "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/masked-135m-static-int8.onnx",
+    "sha256": "f52a9e71aaa2554e3568fcf369684aac2abd436a79296a5db14657969665403a",
+    "bytes": 139782587,
+    "seconds": 340.4,
+    "status": "ok"
+  },
+  "fp32_providers": [
+    "CPUExecutionProvider"
+  ],
+  "dump_fp32_vs_dynamic": {
+    "mse": 21.750078201293945,
+    "max_abs": 37.77965545654297,
+    "argmax_agree_last": true,
+    "seq": 110
+  },
+  "dump_fp32_vs_static": {
+    "mse": 115.05492401123047,
+    "max_abs": 54.00302505493164,
+    "argmax_agree_last": false,
+    "seq": 110
+  },
+  "fp32_cal": {
+    "status": "skipped",
+    "reason": "extract-only"
+  },
+  "fp32_val": {
+    "status": "skipped",
+    "reason": "extract-only"
+  },
+  "dynamic_cal": {
+    "status": "skipped",
+    "reason": "extract-only"
+  },
+  "dynamic_val": {
+    "status": "skipped",
+    "reason": "extract-only"
+  },
+  "static_cal": {
+    "status": "skipped",
+    "reason": "extract-only"
+  },
+  "static_val": {
+    "status": "skipped",
+    "reason": "extract-only"
+  },
+  "fp32_extract_v1": {
+    "complete": 0.677,
+    "valid_json": 1.0,
+    "stopped": 1.0,
+    "mean_tokens": 41.8,
+    "fields": {
+      "equipment": 0.984,
+      "depot": 1.0,
+      "fault_code": 1.0,
+      "minutes": 0.694,
+      "part": 0.984
+    },
+    "n": 62,
+    "wall_seconds": 300.9,
+    "set": "extract-v1 test"
+  },
+  "dynamic_extract_v1": {
+    "complete": 0.565,
+    "valid_json": 0.968,
+    "stopped": 0.984,
+    "mean_tokens": 42.2,
+    "fields": {
+      "equipment": 0.919,
+      "depot": 0.968,
+      "fault_code": 0.968,
+      "minutes": 0.613,
+      "part": 0.935
+    },
+    "n": 62,
+    "wall_seconds": 270.2,
+    "set": "extract-v1 test"
+  },
+  "static_extract_v1": {
+    "complete": 0.0,
+    "valid_json": 0.0,
+    "stopped": 0.0,
+    "mean_tokens": 73.3,
+    "fields": {
+      "equipment": 0.0,
+      "depot": 0.0,
+      "fault_code": 0.0,
+      "minutes": 0.0,
+      "part": 0.0
+    },
+    "n": 62,
+    "wall_seconds": 715.4,
+    "set": "extract-v1 test"
+  },
+  "peak_rss_gb": 7.409,
+  "finished_unix": 1795355415.5234363
+}

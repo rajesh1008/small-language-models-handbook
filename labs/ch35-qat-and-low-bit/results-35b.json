@@ -1,0 +1,25 @@
+{
+  "tensor": {
+    "tensor": "model.layers.15.mlp.down_proj.weight",
+    "shape": [
+      576,
+      1536
+    ],
+    "int4_per_tensor": {
+      "mse": 0.011463306844234467,
+      "max_abs": 0.3846876621246338,
+      "mean_abs": 0.0915481373667717,
+      "clip_frac": 1.1302806797175435e-06,
+      "unique_codes": 14
+    },
+    "block16_mse": 0.002679969882592559,
+    "block16_max_abs": 0.3846876621246338
+  },
+  "val_nll_32": {
+    "fp16": 0.0094,
+    "int4": 16.2941,
+    "block16": 5.2046
+  },
+  "seconds": 11.5,
+  "note": "PTQ maps only, 32 val examples. Not a QAT row and not a complete-record rate."
+}

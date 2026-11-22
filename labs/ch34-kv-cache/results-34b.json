@@ -1,0 +1,71 @@
+{
+  "model": "/workspace/newbook/repo/small-language-models-handbook/labs/ch18-supervised-fine-tuning/runs/masked-model",
+  "n": 8,
+  "hit_rate": 0.875,
+  "by_length": {
+    "64": 1.0,
+    "128": 1.0,
+    "256": 1.0,
+    "512": 0.5
+  },
+  "seconds": 5.5,
+  "rows": [
+    {
+      "haystack_target_tokens": 64,
+      "needle": "HARROW",
+      "output": "HARROW = 1\n{\"H\", \"ROW\", \"D",
+      "hit": true,
+      "prompt_tokens": 121
+    },
+    {
+      "haystack_target_tokens": 64,
+      "needle": "E12",
+      "output": "E12: The technician checked the landing doors and noted the usual week",
+      "hit": true,
+      "prompt_tokens": 121
+    },
+    {
+      "haystack_target_tokens": 128,
+      "needle": "HARROW",
+      "output": "HARROW = \"normal\"\n{\"normal\", \"weekday\",",
+      "hit": true,
+      "prompt_tokens": 249
+    },
+    {
+      "haystack_target_tokens": 128,
+      "needle": "E12",
+      "output": "E12: normal weekday traffic\n{\"E12\", \"",
+      "hit": true,
+      "prompt_tokens": 249
+    },
+    {
+      "haystack_target_tokens": 256,
+      "needle": "HARROW",
+      "output": "HARROW = \"normal\"\n{\"normal\", \"normal\", \"",
+      "hit": true,
+      "prompt_tokens": 505
+    },
+    {
+      "haystack_target_tokens": 256,
+      "needle": "E12",
+      "output": "E12: normal weekday traffic\nQuestion: repeat the code mentioned",
+      "hit": true,
+      "prompt_tokens": 505
+    },
+    {
+      "haystack_target_tokens": 512,
+      "needle": "HARROW",
+      "output": "The technician checked the landing doors and noted the usual weekday traffic. The",
+      "hit": false,
+      "prompt_tokens": 1017
+    },
+    {
+      "haystack_target_tokens": 512,
+      "needle": "E12",
+      "output": "E12: normal weekday traffic\nQuestion: repeat the code mentioned",
+      "hit": true,
+      "prompt_tokens": 1017
+    }
+  ],
+  "note": "16-bit greedy needle protocol on short haystacks. Not a 4-bit-cache result, not a 100k-token result."
+}
