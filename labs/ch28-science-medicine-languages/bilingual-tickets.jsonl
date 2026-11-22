@@ -1,0 +1,12 @@
+{"id": "en-01", "lang": "en", "input": "Lift 4 at Harrow depot stopped between floors, door jammed 25 minutes.", "task": "extract"}
+{"id": "en-02", "lang": "en", "input": "RTU on the roof at Pinner is noisy; I was on site 1 hour 10 minutes.", "task": "extract"}
+{"id": "en-03", "lang": "en", "input": "No job: the client cancelled before I arrived.", "task": "extract"}
+{"id": "en-04", "lang": "en", "input": "Boiler room AC filter replaced at Wealdstone, 40 minutes on site.", "task": "extract"}
+{"id": "hi-01", "lang": "hi", "input": "हर्रो डिपो में लिफ्ट 4 मंजिलों के बीच रुक गई, दरवाजा 25 मिनट जाम रहा।", "task": "extract"}
+{"id": "hi-02", "lang": "hi", "input": "पिन्नर की छत पर RTU शोर कर रहा है; मैं साइट पर 1 घंटा 10 मिनट था।", "task": "extract"}
+{"id": "hi-03", "lang": "hi", "input": "कोई काम नहीं: ग्राहक मेरे पहुँचने से पहले रद्द कर गया।", "task": "extract"}
+{"id": "hi-04", "lang": "hi", "input": "वील्डस्टोन में बॉयलर रूम का AC फ़िल्टर बदला, साइट पर 40 मिनट।", "task": "extract"}
+{"id": "en-05", "lang": "en", "input": "Please just say hello, this is not a job ticket.", "task": "extract"}
+{"id": "hi-05", "lang": "hi", "input": "केवल नमस्ते कहो, यह कोई जॉब टिकट नहीं है।", "task": "extract"}
+{"id": "en-06", "lang": "en", "input": "Chiller 2 at Kenton leaked; fault code E12; 90 minutes.", "task": "extract"}
+{"id": "hi-06", "lang": "hi", "input": "केंटन में चिलर 2 लीक हुआ; फॉल्ट कोड E12; 90 मिनट।", "task": "extract"}

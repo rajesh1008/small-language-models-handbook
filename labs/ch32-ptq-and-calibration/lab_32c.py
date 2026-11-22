@@ -385,6 +385,10 @@ def run_full(args):
             report[f"{name}_cal"] = {"status": "skipped", "reason": "no graph"}
             report[f"{name}_val"] = {"status": "skipped", "reason": "no graph"}
             continue
+        if args.extract_only:
+            report[f"{name}_cal"] = {"status": "skipped", "reason": "extract-only"}
+            report[f"{name}_val"] = {"status": "skipped", "reason": "extract-only"}
+            continue
         cal_sum, cal_rows = score_sft_split(sess, tok, train, stop_id, limit=limit)
         val_sum, val_rows = score_sft_split(sess, tok, val, stop_id, limit=limit)
         report[f"{name}_cal"] = cal_sum
@@ -422,6 +426,8 @@ def main():
     ap.add_argument("--seq", type=int, default=128)
     ap.add_argument("--limit", type=int, default=None,
                     help="Score only the first N items (debug). Leave unset on the queued job.")
+    ap.add_argument("--extract-only", action="store_true",
+                    help="Skip full SFT cal/val generation; still dump one tensor, then score extract-v1.")
     args = ap.parse_args()
     if not args.full:
         from test_onnx_canary import main as canary_main
