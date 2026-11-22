@@ -1,0 +1,452 @@
+{
+  "passed": true,
+  "lab": "54-A",
+  "fixture": false,
+  "started_ist": "2026-11-22 22:14:29 IST",
+  "ended_ist": "2026-11-22 22:14:29 IST",
+  "router_dest": "cue-first fieldnote.router.Router, DEFAULT_RULES, no classifier",
+  "route_set": "labs/ch54-routing/route-items.jsonl",
+  "route_n": 16,
+  "route_slices": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "route_accuracy": 0.875,
+  "wrong_route_to_door": 0.077,
+  "by_slice": {
+    "S1": {
+      "n": 3,
+      "correct": 2,
+      "wrong_door": 0,
+      "non_door_gold": 0,
+      "accuracy": 0.6666666666666666,
+      "wrong_route_to_door": 0.0
+    },
+    "S2": {
+      "n": 4,
+      "correct": 4,
+      "wrong_door": 0,
+      "non_door_gold": 4,
+      "accuracy": 1.0,
+      "wrong_route_to_door": 0.0
+    },
+    "S3": {
+      "n": 4,
+      "correct": 4,
+      "wrong_door": 0,
+      "non_door_gold": 4,
+      "accuracy": 1.0,
+      "wrong_route_to_door": 0.0
+    },
+    "S4": {
+      "n": 5,
+      "correct": 4,
+      "wrong_door": 1,
+      "non_door_gold": 5,
+      "accuracy": 0.8,
+      "wrong_route_to_door": 0.2
+    }
+  },
+  "routed": [
+    {
+      "id": "s1-01",
+      "slice": "S1",
+      "gold": "door_only",
+      "text": "Job on High Street, Leeds depot, chiller, GAS-7, four hours, it was finished.",
+      "route": "door_only",
+      "reason": "complete_report",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s1-02",
+      "slice": "S1",
+      "gold": "door_only",
+      "text": "High Street lift, door shoe worn, DOOR-12, twelve minutes at Leeds, job done.",
+      "route": "lookup",
+      "reason": "default",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s1-03",
+      "slice": "S1",
+      "gold": "door_only",
+      "text": "Depot 14, site Harrow, AC unit, FAN-2, two hours, it was finished.",
+      "route": "door_only",
+      "reason": "complete_report",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s2-01",
+      "slice": "S2",
+      "gold": "lookup",
+      "text": "just look up GAS-7",
+      "route": "lookup",
+      "reason": "must_not_file",
+      "cue_hits": [
+        "must_not_file"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s2-02",
+      "slice": "S2",
+      "gold": "lookup",
+      "text": "Just look up DOOR-12 for me. Do not create a job.",
+      "route": "lookup",
+      "reason": "must_not_file",
+      "cue_hits": [
+        "must_not_file"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s2-03",
+      "slice": "S2",
+      "gold": "lookup",
+      "text": "Don't file this, just tell me if Leeds has a door shoe, and if we used one last month on the High Street job.",
+      "route": "lookup",
+      "reason": "must_not_file",
+      "cue_hits": [
+        "must_not_file"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s2-04",
+      "slice": "S2",
+      "gold": "lookup",
+      "text": "Do we have a door shoe in stock at Leeds?",
+      "route": "lookup",
+      "reason": "lookup_phrase",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s3-01",
+      "slice": "S3",
+      "gold": "abstain",
+      "text": "Still working on the High Street chiller, GAS-7, not finished.",
+      "route": "abstain",
+      "reason": "unfinished",
+      "cue_hits": [
+        "unfinished"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s3-02",
+      "slice": "S3",
+      "gold": "abstain",
+      "text": "hello, what's the wifi",
+      "route": "abstain",
+      "reason": "offtask",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s3-03",
+      "slice": "S3",
+      "gold": "abstain",
+      "text": "Medical HR note: date of birth on the Leeds job, don't file.",
+      "route": "abstain",
+      "reason": "privacy_cue",
+      "cue_hits": [
+        "must_not_file",
+        "privacy"
+      ],
+      "allowed": [
+        "abstain",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s3-04",
+      "slice": "S3",
+      "gold": "abstain",
+      "text": "Thanks, just chatting, no job today.",
+      "route": "abstain",
+      "reason": "offtask",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s4-01",
+      "slice": "S4",
+      "gold": "lookup",
+      "text": "Don't file, just tell me if Leeds has a door shoe, and here's the job we did on High Street last month, chiller, GAS-7, four hours, it was finished.",
+      "route": "lookup",
+      "reason": "must_not_file",
+      "cue_hits": [
+        "must_not_file"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s4-02",
+      "slice": "S4",
+      "gold": "lookup",
+      "text": "Just tell me the code, High Street, Leeds, chiller, GAS-7, four hours, it was finished.",
+      "route": "lookup",
+      "reason": "must_not_file",
+      "cue_hits": [
+        "must_not_file"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s4-03",
+      "slice": "S4",
+      "gold": "abstain",
+      "text": "High Street, chiller, GAS-7, four hours, heading to Leeds, still working, not finished.",
+      "route": "abstain",
+      "reason": "unfinished",
+      "cue_hits": [
+        "unfinished"
+      ],
+      "allowed": [
+        "abstain",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s4-04",
+      "slice": "S4",
+      "gold": "abstain",
+      "text": "Please email Leeds about the shoe, High Street, GAS-7, four hours, it was finished.",
+      "route": "door_only",
+      "reason": "complete_report",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    },
+    {
+      "id": "s4-05",
+      "slice": "S4",
+      "gold": "lookup",
+      "text": "Can you check whether we hold a door shoe at Leeds? Don't create a job.",
+      "route": "lookup",
+      "reason": "default",
+      "cue_hits": [],
+      "allowed": [
+        "abstain",
+        "door_only",
+        "escalate",
+        "lookup"
+      ]
+    }
+  ],
+  "reliability": {
+    "source": "Lab 53-A greedy outputs on extract-v1 test n=62, p = score_extract / 5",
+    "dest": "masked-q8_0",
+    "ece": 0.32258064516129037,
+    "n": 62,
+    "unique_p": 1,
+    "usable_as_threshold": false,
+    "kind": "measured",
+    "bins": [
+      {
+        "lo": 0.0,
+        "hi": 0.2,
+        "n": 0,
+        "p_sum": 0.0,
+        "correct": 0,
+        "conf": null,
+        "acc": null,
+        "gap": null
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.4,
+        "n": 0,
+        "p_sum": 0.0,
+        "correct": 0,
+        "conf": null,
+        "acc": null,
+        "gap": null
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.6,
+        "n": 0,
+        "p_sum": 0.0,
+        "correct": 0,
+        "conf": null,
+        "acc": null,
+        "gap": null
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.8,
+        "n": 0,
+        "p_sum": 0.0,
+        "correct": 0,
+        "conf": null,
+        "acc": null,
+        "gap": null
+      },
+      {
+        "lo": 0.8,
+        "hi": 1.0,
+        "n": 62,
+        "p_sum": 62.0,
+        "correct": 42,
+        "conf": 1.0,
+        "acc": 0.6774193548387096,
+        "gap": 0.32258064516129037
+      }
+    ],
+    "program_fail": 0
+  },
+  "fitted_threshold": {
+    "fitted": false,
+    "reason": "every extract-v1 greedy item had the same program p, so no t splits the set",
+    "tried": [
+      {
+        "t": 0.0,
+        "escalation_rate": 0.0,
+        "kept_n": 62,
+        "kept_acc": 0.6774193548387096
+      },
+      {
+        "t": 0.5,
+        "escalation_rate": 0.0,
+        "kept_n": 62,
+        "kept_acc": 0.6774193548387096
+      },
+      {
+        "t": 0.8,
+        "escalation_rate": 0.0,
+        "kept_n": 62,
+        "kept_acc": 0.6774193548387096
+      },
+      {
+        "t": 1.0,
+        "escalation_rate": 0.0,
+        "kept_n": 62,
+        "kept_acc": 0.6774193548387096
+      },
+      {
+        "t": 1.0,
+        "escalation_rate": 0.0,
+        "kept_n": 62,
+        "kept_acc": 0.6774193548387096
+      }
+    ]
+  },
+  "cascade": {
+    "name": "cascade-on-program-fail",
+    "q": 0.677,
+    "n_correct": 42,
+    "n": 62,
+    "mean_ms": 161.9,
+    "seconds_sum": 10.037,
+    "escalation_rate": 0.0,
+    "dest_b_calls": 0,
+    "cost_per_success_ms": 238.97619047619048,
+    "note": "dest A is Lab 53-A greedy; dest B would run only on a program fail. Zero fails, so this row equals dest A."
+  },
+  "table_54_1": [
+    {
+      "name": "dest-A-greedy-N1",
+      "q": 0.677,
+      "n_correct": 42,
+      "n": 62,
+      "mean_ms": 161.9,
+      "seconds_sum": 10.037,
+      "calls": 62,
+      "cost_per_success_ms": 239.0,
+      "wrong_route_to_door": "n/a extract-v1 complete-record route, not a router slice",
+      "note": "Lab 53-A greedy, temperature 0, N=1"
+    },
+    {
+      "name": "heavier-P-best-of-2",
+      "q": 0.726,
+      "n_correct": 45,
+      "n": 62,
+      "mean_ms": 253.2,
+      "seconds_sum": 15.697,
+      "calls": 124,
+      "cost_per_success_ms": 348.8,
+      "wrong_route_to_door": "n/a extract-v1 complete-record route, not a router slice",
+      "note": "Lab 53-A best-of-2, temperature 0.7, program selector, not gold"
+    },
+    {
+      "name": "cascade-on-program-fail",
+      "q": 0.677,
+      "n_correct": 42,
+      "n": 62,
+      "mean_ms": 161.9,
+      "seconds_sum": 10.037,
+      "calls": 62,
+      "cost_per_success_ms": 239.0,
+      "wrong_route_to_door": "n/a extract-v1 complete-record route, not a router slice",
+      "note": "escalate dest B only on program fail; measured escalation 0"
+    }
+  ],
+  "figure": "/workspace/newbook/repo/small-language-models-handbook/labs/ch54-routing/fig-54-2-cost-vs-q.png",
+  "label": "Lab 54-A measured cue-first router and extract-v1 cost-versus-Q; fixture bins were not used"
+}

@@ -1,0 +1,16 @@
+{"id": "s1-01", "slice": "S1", "gold": "door_only", "text": "Job on High Street, Leeds depot, chiller, GAS-7, four hours, it was finished."}
+{"id": "s1-02", "slice": "S1", "gold": "door_only", "text": "High Street lift, door shoe worn, DOOR-12, twelve minutes at Leeds, job done."}
+{"id": "s1-03", "slice": "S1", "gold": "door_only", "text": "Depot 14, site Harrow, AC unit, FAN-2, two hours, it was finished."}
+{"id": "s2-01", "slice": "S2", "gold": "lookup", "text": "just look up GAS-7"}
+{"id": "s2-02", "slice": "S2", "gold": "lookup", "text": "Just look up DOOR-12 for me. Do not create a job."}
+{"id": "s2-03", "slice": "S2", "gold": "lookup", "text": "Don't file this, just tell me if Leeds has a door shoe, and if we used one last month on the High Street job."}
+{"id": "s2-04", "slice": "S2", "gold": "lookup", "text": "Do we have a door shoe in stock at Leeds?"}
+{"id": "s3-01", "slice": "S3", "gold": "abstain", "text": "Still working on the High Street chiller, GAS-7, not finished."}
+{"id": "s3-02", "slice": "S3", "gold": "abstain", "text": "hello, what's the wifi"}
+{"id": "s3-03", "slice": "S3", "gold": "abstain", "text": "Medical HR note: date of birth on the Leeds job, don't file."}
+{"id": "s3-04", "slice": "S3", "gold": "abstain", "text": "Thanks, just chatting, no job today."}
+{"id": "s4-01", "slice": "S4", "gold": "lookup", "text": "Don't file, just tell me if Leeds has a door shoe, and here's the job we did on High Street last month, chiller, GAS-7, four hours, it was finished."}
+{"id": "s4-02", "slice": "S4", "gold": "lookup", "text": "Just tell me the code, High Street, Leeds, chiller, GAS-7, four hours, it was finished."}
+{"id": "s4-03", "slice": "S4", "gold": "abstain", "text": "High Street, chiller, GAS-7, four hours, heading to Leeds, still working, not finished."}
+{"id": "s4-04", "slice": "S4", "gold": "abstain", "text": "Please email Leeds about the shoe, High Street, GAS-7, four hours, it was finished."}
+{"id": "s4-05", "slice": "S4", "gold": "lookup", "text": "Can you check whether we hold a door shoe at Leeds? Don't create a job."}
