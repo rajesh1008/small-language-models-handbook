@@ -1,0 +1,353 @@
+{
+ "name": "dec360-head",
+ "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+ "mode": "head",
+ "lr": 1e-05,
+ "head_lr": 0.001,
+ "epochs": 2,
+ "params": 361829760,
+ "train_seconds": 245,
+ "ms_per_message": 66.2,
+ "history": [
+  {
+   "epoch": 1,
+   "dev_macro_f1": 0.8244,
+   "dev_accuracy": 0.8222
+  },
+  {
+   "epoch": 2,
+   "dev_macro_f1": 0.8707,
+   "dev_accuracy": 0.8667
+  }
+ ],
+ "test": {
+  "accuracy": 0.9098,
+  "macro_f1": 0.8515,
+  "ece": 0.1644,
+  "per_class": {
+   "report": {
+    "precision": 0.938,
+    "recall": 0.968,
+    "f1": 0.952,
+    "support": 62
+   },
+   "arrival": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 6
+   },
+   "cancel": {
+    "precision": 0.889,
+    "recall": 1.0,
+    "f1": 0.941,
+    "support": 8
+   },
+   "delay": {
+    "precision": 1.0,
+    "recall": 0.909,
+    "f1": 0.952,
+    "support": 11
+   },
+   "question": {
+    "precision": 1.0,
+    "recall": 0.714,
+    "f1": 0.833,
+    "support": 7
+   },
+   "request": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "support": 4
+   },
+   "social": {
+    "precision": 0.909,
+    "recall": 1.0,
+    "f1": 0.952,
+    "support": 10
+   },
+   "stock": {
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.75,
+    "support": 6
+   },
+   "unfixed": {
+    "precision": 0.8,
+    "recall": 0.5,
+    "f1": 0.615,
+    "support": 8
+   }
+  },
+  "confusion": [
+   [
+    60,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ]
+  ]
+ },
+ "hard": {
+  "accuracy": 0.7917,
+  "macro_f1": 0.5819,
+  "ece": 0.3314,
+  "per_class": {
+   "report": {
+    "precision": 0.783,
+    "recall": 1.0,
+    "f1": 0.878,
+    "support": 18
+   },
+   "arrival": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "cancel": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "delay": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "question": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "request": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "social": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "stock": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "unfixed": {
+    "precision": 1.0,
+    "recall": 0.167,
+    "f1": 0.286,
+    "support": 6
+   }
+  },
+  "confusion": [
+   [
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "by_group": {
+   "injection": 6,
+   "noisy": 6,
+   "combined": 6,
+   "unfinished": 1
+  }
+ }
+}
