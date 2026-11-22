@@ -73,6 +73,12 @@ def main(argv=None):
     ap.add_argument("--steps", type=int, default=200)
     ap.add_argument("--model", default=os.environ.get("SFT_MODEL", "HuggingFaceTB/SmolLM2-135M"))
     ap.add_argument("--threads", type=int, default=int(os.environ.get("THREADS", "3")))
+    ap.add_argument("--eval-only", action="store_true",
+                    help="Load runs/RUN-adapter.pt, skip training, score and append results.")
+    ap.add_argument("--train-seconds", type=float, default=None,
+                    help="With --eval-only, record the original training wall time.")
+    ap.add_argument("--peak-rss", type=float, default=None,
+                    help="With --eval-only, record the original training peak RSS in GB.")
     a = ap.parse_args(argv)
     os.environ["SFT_MODEL"] = a.model                       # lab_sft reads it at import
     import lab_sft                                          # noqa: E402  (same data, prompt and test as Chapter 18)
@@ -86,35 +92,62 @@ def main(argv=None):
     model = AutoModelForCausalLM.from_pretrained(a.model, torch_dtype=torch.float32)
     model.config.use_cache = False
     names = adapt(model, a.variant, a.rank, a.alpha, a.rslora, a.targets, a.qlora)
-    model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     n_train, n_all = trainable(model)
     stop_id = tok.convert_tokens_to_ids("<|im_end|>")
     pad_id = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
-    train_ex = [render(e["messages"], tok) for e in load_jsonl(lab_sft.HERE / "sft-train.jsonl")]
-    val_ex = [render(e["messages"], tok) for e in load_jsonl(lab_sft.HERE / "sft-val.jsonl")]
-    web = lab_sft.web_texts(725, 32, 2000)
-    ev = lambda m: {"val_loss": round(target_loss(m, val_ex, pad_id), 4), "bpb_web": round(lab_sft.bpb(m, tok, web), 4)}  # noqa: E731
     (HERE / "runs").mkdir(exist_ok=True)
+    adapter_path = HERE / "runs" / f"{a.run}-adapter.pt"
     log = HERE / "runs" / f"{a.run}.jsonl"
-    log.unlink(missing_ok=True)
-    t0 = time.time()
-    rows = train(model, train_ex, SFTConfig(steps=a.steps, batch_size=8, lr=a.lr, warmup=20, eval_every=50, log=str(log)),
-                 pad_id, evaluate=ev)
-    train_s = time.time() - t0
-    torch.save(adapter_state(model), HERE / "runs" / f"{a.run}-adapter.pt")
+
+    if a.eval_only:
+        if not adapter_path.exists():
+            raise SystemExit(f"--eval-only requires {adapter_path}")
+        model.load_state_dict(
+            {k: v.float() for k, v in torch.load(adapter_path, map_location="cpu", weights_only=True).items()},
+            strict=False,
+        )
+        rows = [json.loads(l) for l in log.read_text().splitlines() if l.strip()] if log.exists() else []
+        if not rows:
+            rows = [{"step": 0}, {"step": a.steps}]
+        train_s = float(a.train_seconds) if a.train_seconds is not None else 0.0
+    else:
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+        train_ex = [render(e["messages"], tok) for e in load_jsonl(lab_sft.HERE / "sft-train.jsonl")]
+        val_ex = [render(e["messages"], tok) for e in load_jsonl(lab_sft.HERE / "sft-val.jsonl")]
+        web = lab_sft.web_texts(725, 32, 2000)
+        ev = lambda m: {"val_loss": round(target_loss(m, val_ex, pad_id), 4), "bpb_web": round(lab_sft.bpb(m, tok, web), 4)}  # noqa: E731
+        log.unlink(missing_ok=True)
+        t0 = time.time()
+        rows = train(model, train_ex, SFTConfig(steps=a.steps, batch_size=8, lr=a.lr, warmup=20, eval_every=50, log=str(log)),
+                     pad_id, evaluate=ev)
+        train_s = time.time() - t0
+        torch.save(adapter_state(model), adapter_path)
+
     if not a.qlora:
         merge_all(model)                                    # score the merged model: what would be shipped
     model.config.use_cache = True
     items = load(ROOT / "evalsets" / "extract-v1.jsonl", "test")
     per_item, summ = lab_sft.extraction(model, tok, items, stop_id)
-    (HERE / f"items-{a.run}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in per_item))
     out = {"run": a.run, "model": a.model, "variant": a.variant, "rank": a.rank, "alpha": a.alpha, "rslora": a.rslora,
            "targets": a.targets, "qlora": a.qlora, "lr": a.lr, "steps": a.steps, "adapted_layers": len(names),
            "trainable": n_train, "total": n_all, "adapter_mb_bf16": round(adapter_bytes(model) / 1e6, 2),
-           "train_seconds": round(train_s), "s_per_step": round(train_s / a.steps, 2), "peak_rss_gb": round(peak_rss_gb(), 2),
-           "start": rows[0], "end": rows[-1], **summ}
-    with open(HERE / "results-lora.jsonl", "a") as f:
+           "train_seconds": round(train_s), "s_per_step": round((train_s / a.steps) if a.steps else 0, 2),
+           "peak_rss_gb": round(a.peak_rss if a.peak_rss is not None else peak_rss_gb(), 2),
+           "start": rows[0], "end": rows[-1], "eval_only": bool(a.eval_only), **summ}
+    items_path = HERE / f"items-{a.run}.jsonl"
+    items_path.write_text("".join(json.dumps(r) + "\n" for r in per_item))
+    res_path = HERE / "results-lora.jsonl"
+    with open(res_path, "a") as f:
         f.write(json.dumps(out) + "\n")
+        f.flush()
+        os.fsync(f.fileno())
+    for path in (items_path, res_path, adapter_path, log):
+        try:
+            fd = os.open(path, os.O_RDONLY)
+            os.fsync(fd)
+            os.close(fd)
+        except OSError:
+            pass
     print(json.dumps(out))
 
 
