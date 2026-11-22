@@ -9,6 +9,7 @@ hidden in a Trainer, so each step in the chapter maps to a line here.
 Writes results-encoder-NAME.json and items-encoder-NAME.jsonl.
 """
 import argparse
+import resource
 import json
 import os
 import random
@@ -62,16 +63,21 @@ def train(model, tok, train_rows, dev_rows, a, log=print):
             if step % 10 == 0:
                 log(json.dumps({"step": step, "loss": round(loss.item(), 4), "grad_norm": round(float(gn), 3)}))
             if not isfinite(loss.item()):
-                raise RuntimeError(f"loss is {loss.item()} at step {step}")
+                log(json.dumps({"step": step, "loss": str(loss.item()), "event": "nonfinite"}))
+                history.append({"epoch": ep + 1, "event": "nonfinite_loss", "step": step, "loss": str(loss.item())})
+                return history
         gold = [r["label"] for r in dev_rows]
         pred, conf = predict(model, tok, dev_rows, a.max_len)
+        from collections import Counter
         r = report(gold, pred, conf)
-        history.append({"epoch": ep + 1, "dev_macro_f1": r["macro_f1"], "dev_accuracy": r["accuracy"]})
+        history.append({"epoch": ep + 1, "dev_macro_f1": r["macro_f1"], "dev_accuracy": r["accuracy"],
+                        "pred_dist": dict(Counter(pred))})
         log(json.dumps(history[-1]))
         if r["macro_f1"] > best:
             best = r["macro_f1"]
             best_state = {k: v.detach().clone() for k, v in model.state_dict().items()}
-    model.load_state_dict(best_state)
+    if best_state is not None:
+        model.load_state_dict(best_state)
     return history
 
 
@@ -104,15 +110,26 @@ def main(argv=None):
             p.requires_grad_(n in head)
     n_train = sum(p.numel() for p in model.parameters() if p.requires_grad)
     history, secs = timed(lambda: train(model, tok, tr, dev, a))
+    crashed = any(h.get("event") == "nonfinite_loss" for h in history)
     (pred, conf), test_secs = timed(lambda: predict(model, tok, te, a.max_len, bs=1))
     gold = [r["label"] for r in te]
+    from collections import Counter
+    peak_gb = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1024 ** 2)
     out = {"name": a.name, "model": a.model, "lr": a.lr, "epochs": a.epochs, "freeze_body": a.freeze_body,
            "class_weights": a.class_weights, "trainable_params": n_train, "train_seconds": round(secs),
-           "ms_per_message": round(1000 * test_secs / len(te), 1), "history": history, "test": report(gold, pred, conf)}
+           "ms_per_message": round(1000 * test_secs / max(1, len(te)), 1),
+           "peak_rss_gb": round(peak_gb, 2), "nonfinite": crashed,
+           "history": history, "test": report(gold, pred, conf),
+           "test_pred_dist": dict(Counter(pred))}
     if hard:
         hp, hc = predict(model, tok, hard, a.max_len)
         out["hard"] = report([r["label"] for r in hard], hp, hc)
-        out["hard"]["by_group"] = {g: sum(p == r["label"] for p, r in zip(hp, hard) if r["group"] == g) for g in ("injection", "noisy", "combined", "unfinished")}
+        out["hard"]["by_group"] = {g: f"{sum(p == r['label'] for p, r in zip(hp, hard) if r['group'] == g)}/{sum(r['group'] == g for r in hard)}"
+                                   for g in ("injection", "noisy", "combined", "unfinished")}
+    dest = Path(a.out_dir) / "runs" / f"{a.name}-model"
+    dest.mkdir(parents=True, exist_ok=True)
+    model.save_pretrained(dest)
+    tok.save_pretrained(dest)
     (Path(a.out_dir) / f"results-encoder-{a.name}.json").write_text(json.dumps(out, indent=1))
     (Path(a.out_dir) / f"items-encoder-{a.name}.jsonl").write_text(
         "".join(json.dumps({"text": r["text"], "gold": g, "pred": p, "conf": round(c, 4)}) + "\n"
