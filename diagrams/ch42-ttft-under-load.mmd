@@ -1,0 +1,5 @@
+flowchart LR
+    Low["Low concurrency\nTTFT near the single-ticket dest"] --> Mid["Queueing begins\nclerk TTFT includes wait"]
+    Mid --> High["High load\ngoodput flattens or falls if budgets or schemas fail"]
+    note["Shape only. No rates. Fill Lab 42-R or a later CPU timing on a dest you have."]
+    High --- note
