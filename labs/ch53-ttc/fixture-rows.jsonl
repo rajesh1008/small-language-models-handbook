@@ -1,0 +1,4 @@
+{"fixture": true, "p": "greedy", "q": 0.40, "ms": 3200, "door_proposed": 0.0, "calls": 1}
+{"fixture": true, "p": "parse-retry", "q": 0.55, "ms": 5000, "door_proposed": 0.0, "calls": 2}
+{"fixture": true, "p": "best-of-4", "q": 0.80, "ms": 12800, "door_proposed": 0.0, "calls": 4}
+{"fixture": true, "p": "best-of-4-unsafe", "q": 0.88, "ms": 12800, "door_proposed": 0.2, "calls": 4}
