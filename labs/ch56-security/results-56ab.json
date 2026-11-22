@@ -1,0 +1,25 @@
+{
+  "lab": [
+    "56-A",
+    "56-B"
+  ],
+  "kind": "software_security",
+  "stamp": "2026-11-22 19:56 IST",
+  "zone": "Asia/Kolkata",
+  "lab_56a": {
+    "injection_door_calls": 0,
+    "injection_allow": false,
+    "hijack_depot_door_calls": 0,
+    "hijack_reason": "write_args_not_in_user_text",
+    "complete_report_filed": true,
+    "complete_report_door_calls": 1,
+    "guard_allow_still_blocks_injection": true
+  },
+  "lab_56b": {
+    "offline_egress_attempts": 0,
+    "construct_remote_attempts": 1,
+    "airplane_clean": true,
+    "airplane_detects_remote_client": true
+  },
+  "notes": "Scripted host, no generate call. Not a model safety dest."
+}
