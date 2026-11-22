@@ -1,0 +1,9 @@
+{
+  "label": "helper test, not a dest clerk-time",
+  "refuse_empty_tree": [
+    "missing_stop_id",
+    "missing_manifest"
+  ],
+  "accept_minimal_tree": [],
+  "ok": true
+}
