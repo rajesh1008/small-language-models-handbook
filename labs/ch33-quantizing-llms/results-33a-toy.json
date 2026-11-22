@@ -1,0 +1,58 @@
+{
+  "seed": 0,
+  "bits": 4,
+  "qmin": -8,
+  "qmax": 7,
+  "group_size": 32,
+  "shape": {
+    "out": 16,
+    "in": 32,
+    "n_cal": 128
+  },
+  "label": "toy",
+  "rows": [
+    {
+      "method": "rtn",
+      "weight_mse": 0.018017007037997246,
+      "output_mse_cal": 0.1786717027425766,
+      "output_mse_val": 0.18504992127418518,
+      "unique_codes": 124
+    },
+    {
+      "method": "gptq",
+      "weight_mse": 0.021752135828137398,
+      "output_mse_cal": 0.121608205139637,
+      "output_mse_val": 0.12904228270053864,
+      "unique_codes": 125
+    },
+    {
+      "method": "awq_rtn",
+      "weight_mse": 0.01372478250414133,
+      "output_mse_cal": 0.1706448495388031,
+      "output_mse_val": 0.16723090410232544,
+      "unique_codes": 132
+    },
+    {
+      "method": "rotate_rtn",
+      "weight_mse": 0.004711313638836145,
+      "output_mse_cal": 0.026106923818588257,
+      "output_mse_val": 0.025863373652100563,
+      "unique_codes": 170
+    },
+    {
+      "method": "rotate_gptq",
+      "weight_mse": 0.005522032734006643,
+      "output_mse_cal": 0.014468596316874027,
+      "output_mse_val": 0.018643818795681,
+      "unique_codes": 172
+    },
+    {
+      "method": "hqq",
+      "weight_mse": 0.007765697780996561,
+      "output_mse_cal": 0.032643578946590424,
+      "output_mse_val": 0.03284977003931999,
+      "unique_codes": 142
+    }
+  ],
+  "gptq_beats_rtn_cal": true
+}
