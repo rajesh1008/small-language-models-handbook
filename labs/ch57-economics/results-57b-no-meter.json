@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "lab": "57-B",
+  "fixture": false,
+  "kind": "not_measured_on_this_box",
+  "started_ist": "2026-11-22 22:27:37 IST",
+  "ended_ist": "2026-11-22 22:27:37 IST",
+  "powercap_sysfs": {
+    "path": "/sys/class/powercap",
+    "exists": false,
+    "entries": []
+  },
+  "msr": {
+    "n_devices": 8,
+    "sample": [
+      {
+        "path": "/dev/cpu/0/msr",
+        "exists": true,
+        "readable": false,
+        "error": "PermissionError"
+      },
+      {
+        "path": "/dev/cpu/1/msr",
+        "exists": true,
+        "readable": false,
+        "error": "PermissionError"
+      }
+    ],
+    "note": "devices exist but are root-only on this box"
+  },
+  "calibrated_wall_meter": false,
+  "joules_per_token": null,
+  "notes": "No readable RAPL or calibrated wall meter. Do not invent a joule-per-token. Procedure remains Figure 57.2 for a machine with a meter. This is a capability check, not an energy dest."
+}

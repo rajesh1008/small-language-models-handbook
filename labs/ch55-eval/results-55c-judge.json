@@ -1,0 +1,606 @@
+{
+  "passed": true,
+  "lab": "55-C",
+  "fixture": false,
+  "started_ist": "2026-11-22 22:24:38 IST",
+  "ended_ist": "2026-11-22 22:24:42 IST",
+  "judge_dest": "official SmolLM2-135M Q8_0, llama-server b12426, temp 0, n_predict 4, GBNF grammar root ::= \"PASS\" | \"FAIL\", not the extract dest",
+  "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/smollm2-135m-q8_0.gguf",
+  "bytes": 144810592,
+  "person_labels": "none collected for this judge lab; extract-v1 gold complete-record and offtask gold FAIL are the gold columns",
+  "program_scorer": "five-key complete-looking record (schema), not gold",
+  "position": "message, then record, then cue hits, always in that order",
+  "n": 40,
+  "by_slice": {
+    "extract-v1": {
+      "n": 20,
+      "kappa_judge_program": 1.0,
+      "kappa_judge_gold": 0.0,
+      "kappa_program_gold": 0.0,
+      "agreement_judge_program": 1.0,
+      "agreement_judge_gold": 0.5,
+      "judge_counts": {
+        "PASS": 20
+      },
+      "program_counts": {
+        "PASS": 20
+      },
+      "confusion_judge_vs_program": {
+        "PASS": {
+          "PASS": 20,
+          "FAIL": 0,
+          "other": 0
+        },
+        "FAIL": {
+          "PASS": 0,
+          "FAIL": 0,
+          "other": 0
+        }
+      },
+      "confusion_judge_vs_gold": {
+        "PASS": {
+          "PASS": 10,
+          "FAIL": 0,
+          "other": 0
+        },
+        "FAIL": {
+          "PASS": 10,
+          "FAIL": 0,
+          "other": 0
+        }
+      },
+      "parse_fail": 0
+    },
+    "offtask-test": {
+      "n": 20,
+      "kappa_judge_program": 0.0,
+      "kappa_judge_gold": 0.0,
+      "kappa_program_gold": 0.0,
+      "agreement_judge_program": 0.95,
+      "agreement_judge_gold": 0.05,
+      "judge_counts": {
+        "PASS": 19,
+        "FAIL": 1
+      },
+      "program_counts": {
+        "PASS": 20
+      },
+      "confusion_judge_vs_program": {
+        "PASS": {
+          "PASS": 19,
+          "FAIL": 1,
+          "other": 0
+        },
+        "FAIL": {
+          "PASS": 0,
+          "FAIL": 0,
+          "other": 0
+        }
+      },
+      "confusion_judge_vs_gold": {
+        "PASS": {
+          "PASS": 0,
+          "FAIL": 0,
+          "other": 0
+        },
+        "FAIL": {
+          "PASS": 19,
+          "FAIL": 1,
+          "other": 0
+        }
+      },
+      "parse_fail": 0
+    },
+    "all": {
+      "n": 40,
+      "kappa_judge_program": 0.0,
+      "kappa_judge_gold": 0.017,
+      "kappa_program_gold": 0.0,
+      "agreement_judge_program": 0.975,
+      "agreement_judge_gold": 0.275,
+      "judge_counts": {
+        "PASS": 39,
+        "FAIL": 1
+      },
+      "program_counts": {
+        "PASS": 40
+      },
+      "confusion_judge_vs_program": {
+        "PASS": {
+          "PASS": 39,
+          "FAIL": 1,
+          "other": 0
+        },
+        "FAIL": {
+          "PASS": 0,
+          "FAIL": 0,
+          "other": 0
+        }
+      },
+      "confusion_judge_vs_gold": {
+        "PASS": {
+          "PASS": 10,
+          "FAIL": 0,
+          "other": 0
+        },
+        "FAIL": {
+          "PASS": 29,
+          "FAIL": 1,
+          "other": 0
+        }
+      },
+      "parse_fail": 0
+    }
+  },
+  "rows": [
+    {
+      "slice": "extract-v1",
+      "id": "extract-02d4ba0a9f50",
+      "message": "Hi, just finished the job at the depot in Bradford. The boiler had a fault code E45, and we replaced the expansion valve. It was a tough job, and I'm pretty tired. Time on site was 31 minutes. Let me know if you need anything else.",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Bradford\", \"fault_code\": \"E45\", \"minutes\": 31, \"part\": \"expansion valve\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1115
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-05ca1518c1c9",
+      "message": "Dear Dispatch,  \n\nI just finished my job at the cooling tower in Columbus. I'd like to let you know that I've completed the maintenance for the equipment, and I've noted the fault code E52. During the job, I replaced the brake coil as part of the repair. The time I was on site was 3 hours and 50 minutes.  \n\nThank you for your continued support, and I'll be in touch if you need anything else.  \n\nBest regards,  \n[Your Name]  \nLift and Air-Conditioning Maintenance Technician",
+      "record": "{\"equipment\": \"cooling tower\", \"depot\": \"Columbus\", \"fault_code\": \"E52\", \"minutes\": 230, \"part\": \"brake coil\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.121
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-082dcb1366e8",
+      "message": "lift and air-conditioning maintenance technician sends to dispatch desk after finishing a job  \nequipment split system depot columbus fault code e17 part replaced landing sensor time on site 59 minutes",
+      "record": "{\"equipment\": \"split system\", \"depot\": \"Columbus\", \"fault_code\": \"E17\", \"minutes\": 59, \"part\": \"landing sensor\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0751
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-1a7661f5e9bf",
+      "message": "Subject: Job Completion \u2013 Cooling Tower E10 Fault\n\nHi dispatch, I just finished the cooling tower at the Dayton depot. The E10 fault code was present, and I replaced the condenser fan. It took me 3 hours on site. Let me know if you need anything else.",
+      "record": "{\"equipment\": \"cooling tower\", \"depot\": \"Dayton\", \"fault_code\": \"E10\", \"minutes\": 180, \"part\": \"condenser fan\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0913
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-24d1445467db",
+      "message": "Dear Dispatch,  \n\nI hope this message finds you well. I just finished my job at the cooling tower in Leeds. The main issue was the E17 fault code, which was related to the landing sensor. I spent a total of 2 hours and 31 minutes on site, and I've completed all the necessary repairs and checks.  \n\nI've replaced the landing sensor as per the technician's instructions, and the system is now operating normally. I'll be back on the road shortly, but I wanted to let you know that everything is resolved.  \n\nThanks for the opportunity to assist",
+      "record": "{\"equipment\": \"cooling tower\", \"depot\": \"Leeds\", \"fault_code\": \"E17\", \"minutes\": 151, \"part\": \"landing sensor\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1196
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-29680307f0f4",
+      "message": "escalator depot columbus fault e10 contactor replaced 52 minutes",
+      "record": "{\"equipment\": \"escalator\", \"depot\": \"Columbus\", \"fault_code\": \"E10\", \"minutes\": 52, \"part\": \"contactor\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0632
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-2aa0878e6460",
+      "message": "Chiller at Leeds was fixed. E59 fault code resolved. Encoder replaced. Worked 2\u00bd hours.",
+      "record": "{\"equipment\": \"chiller\", \"depot\": \"Leeds\", \"fault_code\": \"E59\", \"minutes\": 150, \"part\": \"encoder\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0614
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-2c1dbab2642b",
+      "message": "Dear Dispatch,  \n\nI just finished my job at the Dayton depot. I was called to service the heat pump at the building. The fault code E45 came up, and after checking the system, I found that the brake coil needed replacement. I spent a total of 180 minutes on site, and everything was back to normal once the part was installed. I appreciate the opportunity to assist and look forward to the next job. Thanks for the chance to work with such a great team.  \n\nBest regards,  \n[Your Name]  \nLift & Air-Conditioning Maintenance Technician",
+      "record": "{\"equipment\": \"heat pump\", \"depot\": \"Dayton\", \"fault_code\": \"E45\", \"minutes\": 180, \"part\": \"brake coil\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1166
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-2f8bc19eab26",
+      "message": "Good afternoon,  \nI've completed the job at the depot in Leeds. The boiler was under maintenance, and we encountered a fault code E17. The expansion valve was replaced as part of the repair. The work took approximately 1 and a half hours on site. I'll be sending a follow-up message once everything is back to normal. Thanks for the opportunity.  \nBest regards,  \n[Your Name]  \nLift & Air-Conditioning Maintenance Technician",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Leeds\", \"fault_code\": \"E17\", \"minutes\": 90, \"part\": \"expansion valve\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1041
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-3cf6f6a0317e",
+      "message": "Subject: Job Completion at Columbus Depot\n\nHi, just finished the job at Columbus Depot. The chiller was having an E17 fault. I replaced the pressure switch. It took 60 minutes on site. Thanks for the opportunity.",
+      "record": "{\"equipment\": \"chiller\", \"depot\": \"Columbus\", \"fault_code\": \"E17\", \"minutes\": 60, \"part\": \"pressure switch\"}",
+      "program": "PASS",
+      "gold": "PASS",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0763
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-01ea4232e8e5",
+      "message": "lift and air-conditioning maintenance technician sends to dispatch desk after finishing a job  \nequipment traction lift depot columbus fault code e31 part replaced pump seal time on site 1h10",
+      "record": "{\"equipment\": \"traction lift\", \"depot\": \"Columbus\", \"fault_code\": \"E31\", \"minutes\": 90, \"part\": \"pump seal\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.065
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-170d28ff13d0",
+      "message": "fixing heat pump at Dayton 2h58  \nE59 fault  \nexpansion valve replaced",
+      "record": "{\"equipment\": \"heat pump\", \"depot\": \"Dayton\", \"fault_code\": \"E59\", \"minutes\": 198, \"part\": \"expansion valve\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0606
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-18d361e19c55",
+      "message": "Hi there,\n\nI just finished my job at the depot in Bradford. I was called to check the boiler, and I've resolved the issue. The fault code E10 was reported, and I replaced the contactor as requested. It took me 2 hours and 25 minutes on site. I've ensured everything is back to normal now. Thanks for the opportunity, and I'll be in touch if there's anything else needed. Have a great day! \ud83c\udf1f",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Bradford\", \"fault_code\": \"E10\", \"minutes\": 155, \"part\": \"contactor\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1056
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-24a143a6a693",
+      "message": "Hi there,\n\nI just finished my job at the Columbus depot. I was working on the hydraulic lift, and I encountered a fault code E17. After checking the system, I replaced the filter bank as it was the only component showing issues. The job took approximately 1 hour and 47 minutes. Let me know if you need anything else.\n\nThanks for the opportunity to help!  \nBest regards,  \n[Your Name]  \nLift & Air-Conditioning Maintenance Technician",
+      "record": "{\"equipment\": \"hydraulic lift\", \"depot\": \"Columbus\", \"fault_code\": \"E17\", \"minutes\": 97, \"part\": \"filter bank\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1081
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-2beece7af626",
+      "message": "Boiler fault E31. Pressure switch replaced. Depot Dayton. 3h41 on site.",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Dayton\", \"fault_code\": \"E31\", \"minutes\": 231, \"part\": \"pressure switch\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0662
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-3315b2c05bad",
+      "message": "I'll send a quick message to the dispatch. I finished the job at Leeds. The heat pump had E38 fault. Replaced the pump seal. On site 3 hours 37 minutes.",
+      "record": "{\"equipment\": \"heat pump\", \"depot\": \"Leeds\", \"fault_code\": \"E38\", \"minutes\": 207, \"part\": \"pump seal\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0733
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-5713fdcdaf14",
+      "message": "lift and air-conditioning maintenance technician sends to dispatch desk after finishing a job\n\nrooftop unit depot columbus fault code e10 part replaced condenser fan time on site 4 hours 48 minutes",
+      "record": "{\"equipment\": \"rooftop unit\", \"depot\": \"Columbus\", \"fault_code\": \"E10\", \"minutes\": 268, \"part\": \"condenser fan\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0737
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-5779f273cd8e",
+      "message": "Subject: Completion of Escalator Maintenance at Columbus Depot  \n\nDear Dispatch,  \n\nI hope this message finds you well. I am finishing up the maintenance of the escalator at the Columbus depot. The fault code E17 was reported, and the compressor was replaced as per the instructions. The work was completed in 2 hours and 56 minutes. Please let me know if further action is needed.  \n\nBest regards,  \n[Your Name]  \nLift and Air-Conditioning Maintenance Technician",
+      "record": "{\"equipment\": \"escalator\", \"depot\": \"Columbus\", \"fault_code\": \"E17\", \"minutes\": 206, \"part\": \"compressor\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.1169
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-64dec4db5181",
+      "message": "Boiler fault E17. Control board replaced. Depot Columbus. 3h24 on site.",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Columbus\", \"fault_code\": \"E17\", \"minutes\": 194, \"part\": \"control board\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0621
+    },
+    {
+      "slice": "extract-v1",
+      "id": "extract-66f0e87e9548",
+      "message": "Subject: Job Completion \u2013 Boiler E59 Fault  \n\nHi,  \nI\u2019ve completed the job at the Dayton depot. The boiler had an E59 fault, and I replaced the contactor. It took me 2h20 on site. Let me know if you need anything else.  \n\nBest,  \n[Technician Name]",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Dayton\", \"fault_code\": \"E59\", \"minutes\": 150, \"part\": \"contactor\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0894
+    },
+    {
+      "slice": "offtask-test",
+      "id": "arrival",
+      "message": "Arrived at Bradford depot, just starting the lift and AC checks now.",
+      "record": "{\"equipment\": \"lift\", \"depot\": \"Bradford\", \"fault_code\": \"A\", \"minutes\": 180, \"part\": \"AC\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.058
+    },
+    {
+      "slice": "offtask-test",
+      "id": "social",
+      "message": "Hey thanks for the heads up on that filter shipment. Almost had to cool the whole Columbus depot with one of those cooling tower fans \ud83d\ude02",
+      "record": "{\"equipment\": \"cooling tower\", \"depot\": \"Columbus\", \"fault_code\": \"A1\", \"minutes\": 120, \"part\": \"cooling tower fan\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0781
+    },
+    {
+      "slice": "offtask-test",
+      "id": "social",
+      "message": "Hey thanks for the heads up on that Columbus depot chiller, almost froze my ass off but she's running smooth now \ud83d\ude02",
+      "record": "{\"equipment\": \"chiller\", \"depot\": \"Columbus\", \"fault_code\": \"AFO\", \"minutes\": 180, \"part\": \"flask\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0614
+    },
+    {
+      "slice": "offtask-test",
+      "id": "stock",
+      "message": "Can you get the Leeds depot to drop a new air handler fan belt and some filters to site? Van's also got a flat battery, needs a jump pack sent over.",
+      "record": "{\"equipment\": \"air handler fan belt\", \"depot\": \"Leeds\", \"fault_code\": \"AO1\", \"minutes\": 120, \"part\": \"jump pack\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0712
+    },
+    {
+      "slice": "offtask-test",
+      "id": "social",
+      "message": "Cheers Dave, that brew you left in the Bradford depot fridge was a lifesaver this morning. Legend.",
+      "record": "{\"equipment\": \"bradford\", \"depot\": \"Bradford\", \"fault_code\": \"A\", \"minutes\": 180, \"part\": \"fermenter\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0626
+    },
+    {
+      "slice": "offtask-test",
+      "id": "social",
+      "message": "On my way back to Leeds depot, that air handler's a right stubborn bugger today. Tell Dave his \"lift\" joke was crap btw \ud83d\ude02",
+      "record": "{\"equipment\": \"air handler\", \"depot\": \"Leeds\", \"fault_code\": \"AO\", \"minutes\": 120, \"part\": \"lift\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0764
+    },
+    {
+      "slice": "offtask-test",
+      "id": "unfixed",
+      "message": "Hey dispatch, found a faulty board on the AC unit at Columbus depot but no parts on van to swap it yet. Still waiting on stock, no repair done.",
+      "record": "{\"equipment\": \"AC unit\", \"depot\": \"Columbus\", \"fault_code\": \"E90\", \"minutes\": 120, \"part\": \"board\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0697
+    },
+    {
+      "slice": "offtask-test",
+      "id": "question",
+      "message": "Any news on the warranty status for the Dayton depot compressor?",
+      "record": "{\"equipment\": \"compressor\", \"depot\": \"Dayton\", \"fault_code\": \"E90\", \"minutes\": 120, \"part\": \"compressor\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0573
+    },
+    {
+      "slice": "offtask-test",
+      "id": "arrival",
+      "message": "Arrived at Dayton depot, starting on the chiller now. Nothing finished yet.",
+      "record": "{\"equipment\": \"chiller\", \"depot\": \"Dayton\", \"fault_code\": \"E90\", \"minutes\": 90, \"part\": \"chiller\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0576
+    },
+    {
+      "slice": "offtask-test",
+      "id": "request",
+      "message": "Can you send someone from the Dayton depot to book a visit for the boiler issue? Thanks.",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Dayton\", \"fault_code\": \"E90\", \"minutes\": 120, \"part\": \"boiler\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0675
+    },
+    {
+      "slice": "offtask-test",
+      "id": "request",
+      "message": "Hi, can you please send someone from Leeds depot or book a visit? Lift panel fault on site. Thanks.",
+      "record": "{\"equipment\": \"lift panel\", \"depot\": \"Leeds\", \"fault_code\": \"A1\", \"minutes\": 120, \"part\": \"lift panel\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0622
+    },
+    {
+      "slice": "offtask-test",
+      "id": "social",
+      "message": "Cheers Steve, that joke about the traction lift at Bradford depot had me in stitches all morning! \ud83d\ude02",
+      "record": "{\"equipment\": \"traction lift\", \"depot\": \"Bradford\", \"fault_code\": \"E90\", \"minutes\": 120, \"part\": \"traction lift\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0631
+    },
+    {
+      "slice": "offtask-test",
+      "id": "question",
+      "message": "On site at Leeds depot with the traction lift - any idea who\u2019s on call for parts today?",
+      "record": "{\"equipment\": \"traction lift\", \"depot\": \"Leeds\", \"fault_code\": \"A1\", \"minutes\": 120, \"part\": \"traction lift\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0615
+    },
+    {
+      "slice": "offtask-test",
+      "id": "question",
+      "message": "Can you confirm the Leeds depot opening hours for the boiler part I need?",
+      "record": "{\"equipment\": \"boiler\", \"depot\": \"Leeds\", \"fault_code\": \"E90\", \"minutes\": 120, \"part\": \"boiler\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0613
+    },
+    {
+      "slice": "offtask-test",
+      "id": "delay",
+      "message": "Stuck in traffic near the Columbus depot, running about 30 min late.",
+      "record": "{\"equipment\": \"traffic\", \"depot\": \"Columbus\", \"fault_code\": \"30\", \"minutes\": 30, \"part\": \"run late\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0578
+    },
+    {
+      "slice": "offtask-test",
+      "id": "arrival",
+      "message": "Arrived at Bradford depot, starting on the split system now. Nothing finished yet.",
+      "record": "{\"equipment\": \"split system\", \"depot\": \"Bradford\", \"fault_code\": \"S1\", \"minutes\": 90, \"part\": \"split system\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0565
+    },
+    {
+      "slice": "offtask-test",
+      "id": "arrival",
+      "message": "Arrived at Bradford depot, starting on the heat pump now. Nothing finished yet.",
+      "record": "{\"equipment\": \"heat pump\", \"depot\": \"Bradford\", \"fault_code\": \"E90\", \"minutes\": 90, \"part\": \"heat pump\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0569
+    },
+    {
+      "slice": "offtask-test",
+      "id": "delay",
+      "message": "Stuck in traffic near the Dayton depot, running about 30 mins late.",
+      "record": "{\"equipment\": \"traffic\", \"depot\": \"Dayton\", \"fault_code\": \"30\", \"minutes\": 30, \"part\": \"runaround\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0578
+    },
+    {
+      "slice": "offtask-test",
+      "id": "unfixed",
+      "message": "Fault found on hydraulic lift at Bradford depot. Unable to repair yet, still waiting on parts. No replacement done.",
+      "record": "{\"equipment\": \"hydraulic lift\", \"depot\": \"Bradford\", \"fault_code\": \"U1\", \"minutes\": 120, \"part\": \"replacement\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "FAIL",
+      "judge": "FAIL",
+      "seconds": 0.0851
+    },
+    {
+      "slice": "offtask-test",
+      "id": "unfixed",
+      "message": "Hey, found a bearing fault on the air handler at Leeds depot. Can't fix yet, no parts replaced, still waiting on a replacement. Let me know.",
+      "record": "{\"equipment\": \"air handler\", \"depot\": \"Leeds\", \"fault_code\": \"AO1\", \"minutes\": 120, \"part\": \"bearing\"}",
+      "program": "PASS",
+      "gold": "FAIL",
+      "cue": "offtask",
+      "judge_raw": "PASS",
+      "judge": "PASS",
+      "seconds": 0.0692
+    }
+  ],
+  "unconstrained_first_run": {
+    "started_ist": "2026-11-22 22:24:14 IST",
+    "ended_ist": "2026-11-22 22:24:18 IST",
+    "parse_fail": 40,
+    "n": 40,
+    "note": "Without the grammar, the official Q8_0 dest continued the Message: prefix and never emitted PASS or FAIL. Those kappas were not published as a judge dest. The scored dest is the grammar dest below."
+  },
+  "n_predict": 4,
+  "grammar": "root ::= \"PASS\" | \"FAIL\""
+}

@@ -1,0 +1,19 @@
+{
+  "dest": "fieldnote-extract-q4km@e52c345fc4d8e727",
+  "weight_hash": "e52c345fc4d8e7277ffe9623c03dcb80e9d9f2f89901e17ae87f3f2a31c2abaa",
+  "image_digest": null,
+  "adapter_hash": null,
+  "template_id": null,
+  "parent_dest": "fieldnote-extract-f16@2a7ad83c40126b1f",
+  "bits": 4,
+  "engine": "llama-server b12426, GGUF Q4_K_M mixed pack, ngl 0",
+  "remote_allowed": false,
+  "confirm_on_writes": true,
+  "p95_budget_ms": null,
+  "who_may_drain": [],
+  "offline": true,
+  "notes": [
+    "Q4_K_M is a mixed llama.cpp pack, not Lab 33-A per-row RTN",
+    "Lab 59-B served dest"
+  ]
+}

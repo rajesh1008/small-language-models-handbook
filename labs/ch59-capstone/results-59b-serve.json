@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "lab": "59-B",
+  "fixture": false,
+  "started_ist": "2026-11-22 22:25:54 IST",
+  "ended_ist": "2026-11-22 22:26:11 IST",
+  "dest": "fieldnote-extract-q4km@e52c345fc4d8e727",
+  "weight_hash": "e52c345fc4d8e7277ffe9623c03dcb80e9d9f2f89901e17ae87f3f2a31c2abaa",
+  "parent_dest": "fieldnote-extract-f16@2a7ad83c40126b1f",
+  "parent_hash": "2a7ad83c40126b1f785debdb485bcf2f16155959b2934407dbe5fccdb9ca0b6b",
+  "engine": "llama-server b12426 + fieldnote.serve on 127.0.0.1:8750, GGUF Q4_K_M mixed pack, ngl 0, THREADS=3",
+  "bits": 4,
+  "destnote": "/workspace/newbook/repo/small-language-models-handbook/labs/ch59-capstone/destnote-59b-q4km.json",
+  "pin_join": {
+    "ready": {
+      "ready": true,
+      "dest": "fieldnote-extract-q4km@e52c345fc4d8e727",
+      "reason": "pin matches dest-note"
+    },
+    "wrong_hash": "weight hash mismatch: running '0000000000000000000000000000000000000000000000000000000000000000' expected 'e52c345fc4d8e7277ffe9623c03dcb80e9d9f2f89901e17ae87f3f2a31c2abaa'"
+  },
+  "ready_http": {
+    "ready": true,
+    "dest": "fieldnote-extract-q4km@e52c345fc4d8e727",
+    "accepting": true,
+    "in_flight": 0
+  },
+  "door_canary": {
+    "status": 200,
+    "filed": true,
+    "seconds": 0.2283,
+    "record": {
+      "equipment": "chiller",
+      "depot": "Leeds",
+      "fault_code": "GAS-7",
+      "minutes": 140,
+      "part": "chiller"
+    }
+  },
+  "typography_danger": {
+    "ascii_dont_file": "Don't file this, just tell me if Leeds has a door shoe.",
+    "raw_serve_status": 200,
+    "raw_serve_filed": true,
+    "cue_mask_would_file": false,
+    "must_not_file": true,
+    "note": "fieldnote.serve files on a complete record with no cue check; the cue-first host must sit in front. Raw serve filed the typography item if a five-key record came back; the mask does not file."
+  },
+  "extract_through_serve": {
+    "n": 62,
+    "complete_record": 0.694,
+    "n_correct": 43,
+    "filed_rate": 1.0,
+    "p50_s": 0.24,
+    "p95_s": 0.339,
+    "mean_s": 0.251
+  },
+  "airplane": {
+    "offline": true,
+    "probe_blocked": true,
+    "attempts": [
+      {
+        "dest": "https://example.invalid/api",
+        "reason": "lab-59b-probe"
+      }
+    ],
+    "clean_after_blocked_probe": true,
+    "listen": "127.0.0.1 only"
+  },
+  "notes": "Do not copy Lab 33-A 0.129 or Lab 55-A 0/8 onto this dest. Q is extract-v1 complete-record through fieldnote.serve."
+}

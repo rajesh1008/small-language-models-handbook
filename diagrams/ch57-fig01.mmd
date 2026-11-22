@@ -1,0 +1,16 @@
+flowchart LR
+  subgraph inputs [Named inputs]
+    C[Capex and years]
+    U[Utilisation]
+    E[Electricity rate]
+    V[Volume and tokens]
+    A[API price if allowed]
+    P[People minutes]
+  end
+  subgraph calc [fieldnote.finops]
+    L[Local year]
+    R[Remote year]
+    B[Break-even volume]
+  end
+  inputs --> calc
+  B --> note[Dest-note: same Q, same danger, same privacy]

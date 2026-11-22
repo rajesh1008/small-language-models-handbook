@@ -1,0 +1,20 @@
+sequenceDiagram
+  participant T as Technician
+  participant H as Host or device
+  participant N as Dest-note join
+  participant R as Router and packs
+  participant G as Named dest
+  participant C as Confirm
+  participant D as Door
+  T->>H: complete report in user text
+  H->>N: dest string, weight hash
+  N-->>H: pin matches
+  H->>R: route
+  R-->>H: pack or lookup, no sneaked write args
+  H->>G: extract
+  G-->>H: record
+  H->>H: write-commit against user text
+  H->>C: confirm
+  C-->>H: person accepts
+  H->>D: POST
+  D-->>T: 200 filed, dest hash on the record

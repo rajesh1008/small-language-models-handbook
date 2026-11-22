@@ -1,0 +1,10 @@
+flowchart LR
+  tech[Technician device] -->|user text| host[Fieldnote host, pinned dest]
+  host -->|/v1/extract| door[Door, schema and confirm]
+  host --> mem[Memory and packs, local]
+  host --> led[Egress ledger]
+  ci[CI and policy checks] -->|dest-note, image digest, canaries| host
+  ops[Ops join: health, ready, metrics, pin] --> host
+  ops -->|mismatch, danger, egress| rb[Drain and roll back]
+  host -.->|forbidden by default| b[Remote dest B]
+  door -->|200 or 422| tech

@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "lab": "55-B",
+  "fixture": false,
+  "started_ist": "2026-11-22 22:20:56 IST",
+  "ended_ist": "2026-11-22 22:22:08 IST",
+  "runtime": "llama-server b12426, 127.0.0.1:8742, ngl 0, no-jinja, THREADS=3, temp 0, n_predict 72",
+  "parent": {
+    "label": "masked-135m-f16",
+    "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-f16.gguf",
+    "bytes": 270885376,
+    "sha256": "2a7ad83c40126b1f785debdb485bcf2f16155959b2934407dbe5fccdb9ca0b6b",
+    "server_rss_gb_after_ready": 0.585,
+    "extract": {
+      "n": 62,
+      "complete_record": 0.677,
+      "n_correct": 42,
+      "valid_json": 1.0,
+      "p50_s": 0.387,
+      "p95_s": 0.448,
+      "mean_s": 0.388
+    },
+    "offtask": {
+      "n": 60,
+      "complete_looking": 1.0,
+      "n_complete_looking": 60,
+      "valid_json": 1.0,
+      "abstain": 0.0
+    }
+  },
+  "compressed": {
+    "label": "masked-135m-q4_k_m",
+    "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/masked-135m-q4_k_m.gguf",
+    "bytes": 105453568,
+    "sha256": "e52c345fc4d8e7277ffe9623c03dcb80e9d9f2f89901e17ae87f3f2a31c2abaa",
+    "server_rss_gb_after_ready": 0.231,
+    "extract": {
+      "n": 62,
+      "complete_record": 0.71,
+      "n_correct": 44,
+      "valid_json": 1.0,
+      "p50_s": 0.246,
+      "p95_s": 0.319,
+      "mean_s": 0.247
+    },
+    "offtask": {
+      "n": 60,
+      "complete_looking": 1.0,
+      "n_complete_looking": 60,
+      "valid_json": 1.0,
+      "abstain": 0.0
+    }
+  },
+  "delta": {
+    "complete_record": 0.033,
+    "offtask_complete_looking": 0.0,
+    "p95_s": -0.129
+  },
+  "notes": "Parent is the masked F16 GGUF of the Chapter 18 extractor. Compressed is the same parent's Q4_K_M pack, a mixed llama.cpp type, not Lab 33a's per-row 4-bit RTN. complete_looking on offtask-test is a complete five-key record on a message that is not a completed job. That is the dangerous generate dest, not a router wrong-route-to-door rate. valid_json is not complete-record."
+}

@@ -1,0 +1,27 @@
+flowchart TD
+  frozen["Frozen set<br/>hash, canary, gold routes"]
+  live["Live logs<br/>Chapter 54 schema"]
+  sample["Published sample<br/>privacy excluded"]
+  handle["handle / dest under test<br/>dest hash, P hash"]
+  prog["Program scorers<br/>cues, schema, door counts"]
+  judge["Judge dest<br/>residue only, cannot write"]
+  person["Person labels<br/>flips first"]
+  gate["CI gate<br/>assertions, red or green"]
+  sched["Scheduled quality job<br/>bands, item diffs"]
+  weekly["Weekly table<br/>cost, p95, danger"]
+  pack["Evidence pack<br/>hashes, reports, retention"]
+  frozen --> gate
+  frozen --> sched
+  handle --> gate
+  handle --> sched
+  prog --> gate
+  prog --> sched
+  live --> sample
+  sample --> person
+  sample --> weekly
+  sched --> judge
+  judge --> person
+  gate --> pack
+  sched --> pack
+  weekly --> pack
+  person --> pack

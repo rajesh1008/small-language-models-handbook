@@ -1,0 +1,22 @@
+flowchart TB
+  subgraph now [This book, already dest-noted]
+    f[First principles and Sparrow]
+    m[Measure, choose, and specialise]
+    c[Compress, serve, and operate]
+    s[Scorecard with kinds, some cells pending]
+    f --> m --> c --> s
+  end
+  subgraph next [Next dests, earned]
+    p[Fill a pending lab, or leave it pending]
+    n[A new open-weight family, new dest-note]
+    t[One architecture trial: drafter, teaching 1-bit, or hybrid file]
+    p --> n --> t
+  end
+  subgraph later [Later, still dests]
+    r[Research dests: diffusion as the main model, official 1-bit, recursive extractors]
+    o[Ops dests: fleets, engines this box did not have, a legal review you do not invent]
+    r --> o
+  end
+  s --> p
+  t --> r
+  s -.->|does not inherit a slogan| r

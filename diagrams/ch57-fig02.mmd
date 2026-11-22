@@ -1,0 +1,12 @@
+sequenceDiagram
+  participant H as Host
+  participant M as Meter or RAPL
+  participant D as Dest
+  H->>M: start, dest hash, P, batch
+  H->>D: prefill
+  D-->>H: first token
+  H->>M: mark prefill end
+  H->>D: decode loop
+  D-->>H: tokens
+  H->>M: stop
+  M-->>H: joules, seconds, tokens, idle baseline

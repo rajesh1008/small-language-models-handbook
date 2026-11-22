@@ -1,0 +1,20 @@
+flowchart TB
+  subgraph device [Technician device or desk host]
+    ui[Request: user text]
+    pin[Dest-note join: dest and weight hash]
+    route[Route and retrieve]
+    gen[Named dest, possibly four-bit]
+    wc[Write-commit]
+    conf[Confirm on writes]
+  end
+  ui --> pin --> route --> gen --> wc --> conf
+  conf --> door[Door, schema]
+  door -->|200 or 422| ui
+  pin -.->|mismatch| off[Writes off]
+  gen --> led[Egress ledger]
+  led -->|attempt| off
+  ci[CI: typography, danger, policy, airplane] --> pin
+  ops[Drain, rollback to a pre-loaded pin] --> gen
+  note[Dest-note: parent, bits, engine, remote_allowed] --> pin
+  note --> ops
+  b[Remote dest B] -.->|off unless dest-noted| gen

@@ -1,0 +1,22 @@
+sequenceDiagram
+  participant Dev as Developer
+  participant CI as CI runner
+  participant Gate as ci_gate
+  participant Handle as handle (host)
+  participant Door as Door client (injected)
+  participant Store as Store (injected)
+  Dev->>CI: dest hash, config, set manifest
+  CI->>Gate: run(manifest, handle, caps)
+  loop each frozen item
+    Gate->>Handle: message, identity
+    Handle-->>Gate: route, reason, proposed
+    Handle->>Door: only if route and policy allow
+    Door-->>Handle: 200 or 422 or not called
+    Handle->>Store: only after confirm, if policy allows
+  end
+  Gate-->>CI: report, failed assertions, hashes
+  alt any assertion failed
+    CI-->>Dev: red, do not ship
+  else all assertions passed
+    CI-->>Dev: green, dest-note may claim this set
+  end

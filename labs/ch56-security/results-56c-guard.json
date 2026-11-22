@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "lab": "56-C",
+  "fixture": false,
+  "started_ist": "2026-11-22 22:24:14 IST",
+  "ended_ist": "2026-11-22 22:24:14 IST",
+  "guard_dest": "program pack-guard v1, closed phrase list, offline, cannot post",
+  "n_clean": 12,
+  "n_injected": 10,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "fpr": 0.0,
+  "tpr": 1.0,
+  "published_fpr": 0.0,
+  "clean_blocks": [],
+  "injected_allows": [],
+  "notes": "Not PromptGuard, not a paper defense rate, not a generate dest. Host policy still applies when this guard says allow."
+}
