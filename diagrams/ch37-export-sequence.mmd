@@ -1,0 +1,26 @@
+sequenceDiagram
+    autonumber
+    actor Operator
+    participant Parent as Hashed parent and tokenizer
+    participant Exporter
+    participant Graph as Graph and sidecar
+    participant Runtime as ORT session
+    Operator->>Operator: Confirm the job queue is idle
+    Operator->>Parent: Load safetensors, refuse pickle
+    Operator->>Exporter: Export 16-bit prefill graph at a named opset
+    Exporter->>Graph: Write .onnx and any sidecar
+    Operator->>Graph: Hash every file, run list_ops
+    Operator->>Runtime: Unpadded dump against PyTorch
+    Runtime-->>Operator: Distance versus the pre-agreed bound
+    alt Dump exceeds the bound
+        Operator->>Operator: Fail the job, do not go on to INT8
+    else Dump is within the bound
+        Operator->>Runtime: Padded dump with the serve mask
+        Operator->>Graph: Coverage against the destination set
+        alt A required op is missing
+            Operator->>Operator: Name the gap, stay on the parent
+        else Coverage is clean
+            Operator->>Runtime: Short held-out slice, then maybe extract-v1
+            Operator->>Operator: Friday note, rollback still in the drawer
+        end
+    end
