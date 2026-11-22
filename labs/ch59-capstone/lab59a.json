@@ -1,0 +1,98 @@
+{
+  "lab": "59-A",
+  "stamp": "2026-11-22 20:35 IST (India time)",
+  "kind": "software capstone canaries; no generate dest, no four-bit serve",
+  "destnote": {
+    "dest": "extract-v1-q4@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "weight_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "image_digest": null,
+    "adapter_hash": null,
+    "template_id": null,
+    "parent_dest": "extract-v1@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "bits": 4,
+    "engine": "named-engine-in-dest-note",
+    "remote_allowed": false,
+    "confirm_on_writes": true,
+    "p95_budget_ms": null,
+    "who_may_drain": [
+      "ops"
+    ],
+    "offline": true,
+    "notes": [
+      "64-letter hashes are fixtures, not pulled files."
+    ]
+  },
+  "pin_match": {
+    "ok": true,
+    "reason": "pin matches dest-note"
+  },
+  "pin_mismatch_refused": {
+    "refused": true,
+    "reason": "weight hash mismatch: running 'WRONG' expected 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'"
+  },
+  "parent_string_reused_for_q4_refused": {
+    "refused": true,
+    "reason": "a four-bit dest must not reuse the parent dest string; it is a new dest"
+  },
+  "comparable_fp16_vs_gptq_same_Q": [],
+  "mixed_brochure_refusals": [
+    "mixed Q dests: ['extract-v1', 'mmlu']",
+    "mixed danger caps: [0.0, 0.05]",
+    "confirm policy is not the same on every card",
+    "p95 on one card includes confirm age and on another does not"
+  ],
+  "device_drift": {
+    "ok": false,
+    "message": "pin drift: writes taken off until the dest-note pin is restored",
+    "writes_enabled": false
+  },
+  "ethics_fixture_ready": true,
+  "ethics_empty_gaps": [
+    "privacy_classes_named",
+    "remote_allowed_explicit",
+    "confirm_on_writes",
+    "danger_cap_zero_for_dont_file",
+    "technician_sentence_in_runbook",
+    "customer_sentence_in_runbook",
+    "scorecard_has_no_invented_rows",
+    "airplane_tested"
+  ],
+  "scorecard": {
+    "title": "Fieldnote capstone, Lab 59-A fixture",
+    "cells": [
+      {
+        "dest": "Lab 55-A wrong-route-to-door on 8 fixtures",
+        "value": "0/8",
+        "kind": "measured",
+        "stamp": "2026-11-22 19:44 IST (India time)",
+        "note": "scripted router, no generate"
+      },
+      {
+        "dest": "Lab 57-B energy per token",
+        "value": "RESULT-PENDING",
+        "kind": "pending",
+        "stamp": null,
+        "note": "no calibrated meter row"
+      },
+      {
+        "dest": "Lab 58-B compose/cluster apply",
+        "value": "reader-run",
+        "kind": "reader_run",
+        "stamp": null,
+        "note": "this box had no Docker daemon"
+      },
+      {
+        "dest": "Lab 33-A gptq complete-record",
+        "value": "0.129",
+        "kind": "measured",
+        "stamp": "2026-11-22 20:29 IST (India time)",
+        "note": "four-bit GPTQ on the masked 135M dest; not the parent dest"
+      }
+    ],
+    "pending_count": 1
+  },
+  "notes": [
+    "Lab 33-A figures are cited as that lab's measured complete-record on this box, not as a Fieldnote production rate.",
+    "Lab 59-B (serve a named four-bit dest) is not this lab."
+  ]
+}
