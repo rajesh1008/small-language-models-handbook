@@ -1,0 +1,227 @@
+{
+  "source": "synthetic_seed_0",
+  "cal_absmax": 0.20507466793060303,
+  "prod_absmax": 2.5,
+  "fitted_on_cal": {
+    "absmax": {
+      "rule": "absmax_cal",
+      "cal": {
+        "mse": 2.1762481594578276e-07,
+        "max_abs": 0.0016021430492401123,
+        "mean_abs": 0.0004050816933158785,
+        "clip_frac": 0.00048828125,
+        "unique_codes": 179,
+        "lo": -0.20507466793060303,
+        "hi": 0.20507466793060303,
+        "rule": "absmax_symmetric",
+        "scale": 0.0016021458432078362,
+        "zero": 0
+      },
+      "prod": {
+        "mse": 0.020587552338838577,
+        "max_abs": 2.29652738571167,
+        "mean_abs": 0.00936136208474636,
+        "clip_frac": 0.00390625,
+        "unique_codes": 169,
+        "lo": -0.20507466793060303,
+        "hi": 0.20507466793060303,
+        "rule": "absmax_symmetric",
+        "scale": 0.0016021458432078362,
+        "zero": 0
+      }
+    },
+    "p99": {
+      "rule": "p99_cal",
+      "cal": {
+        "mse": 9.992270861403085e-06,
+        "max_abs": 0.07411473989486694,
+        "mean_abs": 0.0004907962866127491,
+        "clip_frac": 0.01025390625,
+        "unique_codes": 238,
+        "lo": -0.13199110329151154,
+        "hi": 0.13199110329151154,
+        "rule": "percentile_99.0_symmetric",
+        "scale": 0.0010311804944649339,
+        "zero": 0
+      },
+      "prod": {
+        "mse": 0.021918203681707382,
+        "max_abs": 2.369040012359619,
+        "mean_abs": 0.009641192853450775,
+        "clip_frac": 0.0126953125,
+        "unique_codes": 227,
+        "lo": -0.13199110329151154,
+        "hi": 0.13199110329151154,
+        "rule": "percentile_99.0_symmetric",
+        "scale": 0.0010311804944649339,
+        "zero": 0
+      }
+    },
+    "p999": {
+      "rule": "p999_cal",
+      "cal": {
+        "mse": 4.6238909590101684e-07,
+        "max_abs": 0.021007880568504333,
+        "mean_abs": 0.00037032447289675474,
+        "clip_frac": 0.00146484375,
+        "unique_codes": 189,
+        "lo": -0.1855161339044571,
+        "hi": 0.1855161339044571,
+        "rule": "percentile_99.9_symmetric",
+        "scale": 0.001449344796128571,
+        "zero": 0
+      },
+      "prod": {
+        "mse": 0.02093859575688839,
+        "max_abs": 2.3159332275390625,
+        "mean_abs": 0.009409220889210701,
+        "clip_frac": 0.00439453125,
+        "unique_codes": 181,
+        "lo": -0.1855161339044571,
+        "hi": 0.1855161339044571,
+        "rule": "percentile_99.9_symmetric",
+        "scale": 0.001449344796128571,
+        "zero": 0
+      }
+    },
+    "mse_search": {
+      "rule": "percentile_99.99_symmetric",
+      "cal": {
+        "mse": 2.1749045231445052e-07,
+        "max_abs": 0.003343924880027771,
+        "mean_abs": 0.0004014180158264935,
+        "clip_frac": 0.00048828125,
+        "unique_codes": 178,
+        "lo": -0.20331917703151703,
+        "hi": 0.20331917703151703,
+        "rule": "percentile_99.99_symmetric",
+        "scale": 0.0015884310705587268,
+        "zero": 0
+      },
+      "prod": {
+        "mse": 0.020618928596377373,
+        "max_abs": 2.298269271850586,
+        "mean_abs": 0.00936842430382967,
+        "clip_frac": 0.00439453125,
+        "unique_codes": 168,
+        "lo": -0.20331917703151703,
+        "hi": 0.20331917703151703,
+        "rule": "percentile_99.99_symmetric",
+        "scale": 0.0015884310705587268,
+        "zero": 0
+      }
+    }
+  },
+  "mse_search_rows_on_cal": [
+    {
+      "p": 99.0,
+      "rule": "percentile_99.0_symmetric",
+      "lo": -0.13199110329151154,
+      "hi": 0.13199110329151154,
+      "mse": 9.992270861403085e-06,
+      "max_abs": 0.07411473989486694,
+      "mean_abs": 0.0004907962866127491,
+      "clip_frac": 0.01025390625,
+      "unique_codes": 238
+    },
+    {
+      "p": 99.5,
+      "rule": "percentile_99.5_symmetric",
+      "lo": -0.14779946208000183,
+      "hi": 0.14779946208000183,
+      "mse": 4.684130090026883e-06,
+      "max_abs": 0.05842988193035126,
+      "mean_abs": 0.000409480941016227,
+      "clip_frac": 0.00537109375,
+      "unique_codes": 226
+    },
+    {
+      "p": 99.9,
+      "rule": "percentile_99.9_symmetric",
+      "lo": -0.1855161339044571,
+      "hi": 0.1855161339044571,
+      "mse": 4.6238909590101684e-07,
+      "max_abs": 0.021007880568504333,
+      "mean_abs": 0.00037032447289675474,
+      "clip_frac": 0.00146484375,
+      "unique_codes": 189
+    },
+    {
+      "p": 99.99,
+      "rule": "percentile_99.99_symmetric",
+      "lo": -0.20331917703151703,
+      "hi": 0.20331917703151703,
+      "mse": 2.1749045231445052e-07,
+      "max_abs": 0.003343924880027771,
+      "mean_abs": 0.0004014180158264935,
+      "clip_frac": 0.00048828125,
+      "unique_codes": 178
+    },
+    {
+      "p": 100.0,
+      "rule": "absmax_symmetric",
+      "lo": -0.20507466793060303,
+      "hi": 0.20507466793060303,
+      "mse": 2.1762481594578276e-07,
+      "max_abs": 0.0016021430492401123,
+      "mean_abs": 0.0004050816933158785,
+      "clip_frac": 0.00048828125,
+      "unique_codes": 179
+    }
+  ],
+  "oracle_absmax_on_prod": {
+    "rule": "absmax_prod_oracle",
+    "cal": {
+      "mse": 3.139004547847435e-05,
+      "max_abs": 0.009765570051968098,
+      "mean_abs": 0.004842807538807392,
+      "clip_frac": 0.0,
+      "unique_codes": 19,
+      "lo": -2.5,
+      "hi": 2.5,
+      "rule": "absmax_symmetric",
+      "scale": 0.01953125,
+      "zero": 0
+    },
+    "prod": {
+      "mse": 3.298753290437162e-05,
+      "max_abs": 0.01953125,
+      "mean_abs": 0.004931732080876827,
+      "clip_frac": 0.001953125,
+      "unique_codes": 21,
+      "lo": -2.5,
+      "hi": 2.5,
+      "rule": "absmax_symmetric",
+      "scale": 0.01953125,
+      "zero": 0
+    }
+  },
+  "absmax_cal_plus_eight_wild": {
+    "rule": "absmax_mixed",
+    "cal": {
+      "mse": 3.139004547847435e-05,
+      "max_abs": 0.009765570051968098,
+      "mean_abs": 0.004842807538807392,
+      "clip_frac": 0.0,
+      "unique_codes": 19,
+      "lo": -2.5,
+      "hi": 2.5,
+      "rule": "absmax_symmetric",
+      "scale": 0.01953125,
+      "zero": 0
+    },
+    "prod": {
+      "mse": 3.298753290437162e-05,
+      "max_abs": 0.01953125,
+      "mean_abs": 0.004931732080876827,
+      "clip_frac": 0.001953125,
+      "unique_codes": 21,
+      "lo": -2.5,
+      "hi": 2.5,
+      "rule": "absmax_symmetric",
+      "scale": 0.01953125,
+      "zero": 0
+    }
+  },
+  "note": "toy unless --activations is a real file; not a Fieldnote quality row"
+}
