@@ -13,4 +13,4 @@ sequenceDiagram
     end
     Decode->>Schema: Complete text
     Schema-->>Clerk: File only if valid
-    Note over Clerk,Schema: Streaming may show tokens earlier; filing waits for the schema
+    Note over Clerk,Schema: Streaming may show tokens earlier. Filing waits for the schema

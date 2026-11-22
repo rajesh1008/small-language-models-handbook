@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    actor Clerk
+    participant Tok as Tokenizer
+    participant Prefill
+    participant Decode
+    participant Schema
+    Clerk->>Tok: Prompt (ticket text)
+    Tok->>Prefill: Prompt tokens
+    Prefill-->>Clerk: First token (TTFT)
+    loop Until stop or cap
+        Decode-->>Clerk: Next token (TPOT)
+    end
+    Decode->>Schema: Complete text
+    Schema-->>Clerk: File only if valid
+    Note over Clerk,Schema: Streaming may show tokens earlier. Filing waits for the schema
