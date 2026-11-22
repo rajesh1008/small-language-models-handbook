@@ -1,0 +1,13 @@
+sequenceDiagram
+    autonumber
+    actor Clerk
+    participant Global as Global search
+    participant Comms as Community summaries
+    participant Pack as Window pack
+    participant Gen as Generate dest
+    Clerk->>Global: Spare location, and may an unfinished leak test be filed?
+    Global->>Comms: Score each community summary
+    Comms-->>Global: doors, then chillers
+    Global->>Pack: Both summaries, budget 80
+    Pack-->>Gen: Leeds in doors, unfinished rule in chillers
+    Note over Clerk,Gen: This path does not POST /v1/extract

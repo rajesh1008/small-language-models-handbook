@@ -1,0 +1,24 @@
+classDiagram
+    class Graph {
+        add_node()
+        add_edge()
+        neighbours()
+        out()
+        inn()
+    }
+    class Node {
+        id
+        kind
+        name
+        text
+        source_ids
+    }
+    class Edge {
+        src
+        rel
+        dst
+    }
+    Graph "1" --> "*" Node : holds
+    Graph "1" --> "*" Edge : holds
+    Edge --> Node : src
+    Edge --> Node : dst

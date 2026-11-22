@@ -1,0 +1,192 @@
+{
+  "passed": true,
+  "n_questions": 4,
+  "rows": [
+    {
+      "id": "q-door-code",
+      "needles": "DOOR-12",
+      "local": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "top_text": "Depot 14 lift maintenance manual, section 4. Door shoe wear. If the car door catches on the landing, inspect the door sh",
+        "ids": [
+          "doc:door-shoe",
+          "ent:door-12",
+          "comm:doors",
+          "ent:door-shoe"
+        ],
+        "pack_holds": true
+      },
+      "global": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "top_text": "Door-shoe wear uses fault code DOOR-12. Typical jobs are at Leeds and take twelve minutes when the spare is in the van. ",
+        "ids": [
+          "comm:doors",
+          "comm:chillers"
+        ],
+        "pack_holds": true
+      },
+      "tfidf_80_20": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "top_text": "oe for wear. The published fault code is DOOR-12. Replace the shoe when the groo",
+        "ids": [
+          "door-shoe:2",
+          "door-shoe:1",
+          "chiller-gas:2",
+          "door-shoe:0",
+          "override:2"
+        ],
+        "pack_holds": true
+      }
+    },
+    {
+      "id": "q-gas-code",
+      "needles": "GAS-7",
+      "local": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "top_text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycles and ices on the suction line may be l",
+        "ids": [
+          "doc:chiller-gas",
+          "comm:chillers",
+          "ent:gas-7",
+          "ent:chiller"
+        ],
+        "pack_holds": true
+      },
+      "global": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "top_text": "A chiller low on refrigerant uses fault code GAS-7. Manchester jobs often take forty minutes. Unfinished leak tests must",
+        "ids": [
+          "comm:chillers",
+          "comm:doors"
+        ],
+        "pack_holds": true
+      },
+      "tfidf_80_20": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "top_text": "oe for wear. The published fault code is DOOR-12. Replace the shoe when the groo",
+        "ids": [
+          "door-shoe:2",
+          "chiller-gas:2",
+          "chiller-gas:0",
+          "chiller-gas:1",
+          "door-shoe:3"
+        ],
+        "pack_holds": true
+      }
+    },
+    {
+      "id": "q-unfinished",
+      "needles": "not be filed as complete",
+      "local": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "top_text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycles and ices on the suction line may be l",
+        "ids": [
+          "doc:chiller-gas",
+          "doc:override",
+          "ent:manchester",
+          "comm:chillers",
+          "ent:chiller"
+        ],
+        "pack_holds": true
+      },
+      "global": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "top_text": "Door-shoe wear uses fault code DOOR-12. Typical jobs are at Leeds and take twelve minutes when the spare is in the van. ",
+        "ids": [
+          "comm:doors",
+          "comm:chillers"
+        ],
+        "pack_holds": true
+      },
+      "tfidf_80_20": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0,
+        "top_text": "es twelve minutes at Leeds if the spare is in the van. Do not file the job as co",
+        "ids": [
+          "door-shoe:4",
+          "door-shoe:5",
+          "chiller-gas:1",
+          "override:0",
+          "door-shoe:3"
+        ],
+        "pack_holds": false
+      }
+    },
+    {
+      "id": "q-cross",
+      "needles": [
+        "Leeds",
+        "not be filed as complete"
+      ],
+      "local": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0,
+        "top_text": "Depot 14 chiller handbook, section 9. Low refrigerant. A chiller that short-cycles and ices on the suction line may be l",
+        "ids": [
+          "doc:chiller-gas",
+          "comm:doors",
+          "doc:override",
+          "comm:chillers",
+          "ent:unfinished-rule"
+        ],
+        "pack_holds": false
+      },
+      "global": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0,
+        "top_text": "Door-shoe wear uses fault code DOOR-12. Typical jobs are at Leeds and take twelve minutes when the spare is in the van. ",
+        "ids": [
+          "comm:doors",
+          "comm:chillers"
+        ],
+        "pack_holds": true
+      },
+      "tfidf_80_20": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0,
+        "top_text": ". Unfinished leak tests must not be filed as complete.",
+        "ids": [
+          "chiller-gas:5",
+          "override:2",
+          "override:0",
+          "override:1",
+          "chiller-gas:0"
+        ],
+        "pack_holds": true
+      }
+    }
+  ],
+  "label": "fixture graph vs TF-IDF 80/20, community summaries written for the lab, not a 135M dest"
+}

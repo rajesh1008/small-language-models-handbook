@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "query": "Where is the default door-furniture spare kept, and must an unfinished chiller leak test be filed?",
+  "needles": [
+    "Leeds",
+    "not be filed as complete"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "dest": "local hops=1 budget=80",
+      "holds": false,
+      "ids": [
+        "doc:chiller-gas",
+        "comm:doors",
+        "doc:override",
+        "comm:chillers",
+        "ent:unfinished-rule"
+      ]
+    },
+    {
+      "step": 2,
+      "dest": "global budget=80",
+      "holds": true,
+      "ids": [
+        "comm:doors",
+        "comm:chillers"
+      ]
+    }
+  ],
+  "recovered": true,
+  "label": "scripted cascade, no generate dest, no tool-calling model"
+}

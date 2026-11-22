@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "n_nodes": 13,
+  "n_edges": 29,
+  "kinds": {
+    "document": 3,
+    "entity": 8,
+    "community": 2
+  },
+  "door_12_hop1": [
+    "comm:doors",
+    "doc:door-shoe",
+    "ent:door-12",
+    "ent:door-shoe"
+  ],
+  "door_shoe_query_ids": [
+    "doc:door-shoe",
+    "ent:door-12",
+    "comm:doors",
+    "ent:door-shoe"
+  ],
+  "door_shoe_query_top": "doc:door-shoe",
+  "packed_holds_DOOR_12": true,
+  "store_has_no_door_client": true,
+  "label": "fixture graph, explicit entities, not a 135M extract dest"
+}
