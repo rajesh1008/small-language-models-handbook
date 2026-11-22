@@ -1,0 +1,26 @@
+{
+  "cold_load_plus_one_forward_s": 1.882,
+  "warm_forward_mean_s": 0.0502,
+  "warm_forward_min_s": 0.0431,
+  "n_warm": 8,
+  "prompt_tokens": 10,
+  "simulator": {
+    "gpu_resident_bytes": 0,
+    "cpu_resident_bytes": 99090432,
+    "disk_resident_bytes": 113246208,
+    "seconds_disk_to_cpu_per_layer": 0.0032958984375,
+    "seconds_cpu_to_gpu_per_layer": 0.0004119873046875,
+    "seconds_to_stage_one_disk_layer": 0.0037078857421875,
+    "seconds_to_stage_one_cpu_layer": 0.0004119873046875,
+    "note": "Assumed bandwidths, not a measured Fieldnote decode rate.",
+    "n_tokens": 32,
+    "compute_seconds_per_layer": 0.0016747147541536834,
+    "overlap": true,
+    "seconds_per_token": 0.08277217843315157,
+    "seconds_total": 2.6487097098608503,
+    "tokens_per_second": 12.081354132869894,
+    "label": "teaching-simulator"
+  },
+  "simulator_note": "Compute dial set from this machine's warm forward / 30 layers. Still a labelled simulator, not a disk-offload decode rate.",
+  "note": "This machine has no separate GPU/NVMe staging path in the lab; the measurement is CPU load vs warm forward."
+}

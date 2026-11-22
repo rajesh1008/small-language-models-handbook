@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "threads": 3,
+  "tokenizer": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "official_context": 8192,
+  "dtype": "float32",
+  "device": "cpu",
+  "peak_rss_gb": 1.159,
+  "control": {
+    "n_input_tokens": 51,
+    "elapsed_ms": 204.6,
+    "contains_manchester": true,
+    "contains_leeds": false,
+    "raw": "The default depot is Manchester."
+  },
+  "rows": [
+    {
+      "target_length": 256,
+      "position": "start",
+      "n_input_tokens": 293,
+      "elapsed_ms": 436.3,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 256,
+      "position": "middle",
+      "n_input_tokens": 294,
+      "elapsed_ms": 449.7,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 256,
+      "position": "end",
+      "n_input_tokens": 293,
+      "elapsed_ms": 446.4,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 512,
+      "position": "start",
+      "n_input_tokens": 549,
+      "elapsed_ms": 752.4,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 512,
+      "position": "middle",
+      "n_input_tokens": 550,
+      "elapsed_ms": 711.0,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 512,
+      "position": "end",
+      "n_input_tokens": 549,
+      "elapsed_ms": 738.3,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 1024,
+      "position": "start",
+      "n_input_tokens": 1061,
+      "elapsed_ms": 1258.5,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 1024,
+      "position": "middle",
+      "n_input_tokens": 1062,
+      "elapsed_ms": 1175.1,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 1024,
+      "position": "end",
+      "n_input_tokens": 1061,
+      "elapsed_ms": 1129.3,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 2048,
+      "position": "start",
+      "n_input_tokens": 2085,
+      "elapsed_ms": 2313.1,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 2048,
+      "position": "middle",
+      "n_input_tokens": 2086,
+      "elapsed_ms": 2188.4,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    },
+    {
+      "target_length": 2048,
+      "position": "end",
+      "n_input_tokens": 2085,
+      "elapsed_ms": 2144.5,
+      "contains_manchester": true,
+      "contains_leeds": false,
+      "raw": "The default depot is Manchester."
+    }
+  ],
+  "label": "SmolLM2-135M-Instruct position curve on this Intel CPU, not a 128k paper"
+}

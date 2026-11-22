@@ -1,0 +1,32 @@
+{
+  "rows": {
+    "canary": {
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "runs": 80,
+      "unbound_s": 0.000365436000720365,
+      "bound_s": 0.00016247600069618784,
+      "ratio_unbound_over_bound": 2.249169102849164,
+      "label": "teaching-profile",
+      "graph": "canary-linear",
+      "note": "Toy Linear on CPU. Copies are tiny; a ratio near 1 is expected."
+    },
+    "135m": {
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "runs": 4,
+      "unbound_s": 0.1301355239993427,
+      "bound_s": 0.13345329300136655,
+      "ratio_unbound_over_bound": 0.9751390997748562,
+      "label": "teaching-profile",
+      "graph": "135m-fp32",
+      "shape": [
+        1,
+        16
+      ]
+    }
+  },
+  "note": "CPU I/O binding. A Linear ratio is not a 135M decode speedup."
+}

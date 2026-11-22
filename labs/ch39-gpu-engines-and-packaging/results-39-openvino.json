@@ -1,0 +1,5 @@
+{
+  "status": "waiting",
+  "reason": "openvino_import_failed",
+  "error_type": "ModuleNotFoundError"
+}

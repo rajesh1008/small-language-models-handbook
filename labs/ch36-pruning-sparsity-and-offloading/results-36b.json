@@ -1,0 +1,38 @@
+{
+  "train_unique_tokens": 554,
+  "rows": {
+    "8192": {
+      "vocab_kept": 8192,
+      "vocab_full": 49152,
+      "tied": true,
+      "params_before": 28311552,
+      "params_after": 4718592,
+      "bytes_before": 56623104,
+      "bytes_after": 9437184,
+      "params_saved": 23592960,
+      "bytes_saved": 47185920,
+      "note": "Block weights are unchanged. A tokenizer change retires a published look (Chapter 35).",
+      "n_kept_ids_built": 571,
+      "n_specials": 17,
+      "extract_v1_test_token_oov_rate": 0.118,
+      "n_test_tokens": 3975
+    },
+    "16384": {
+      "vocab_kept": 16384,
+      "vocab_full": 49152,
+      "tied": true,
+      "params_before": 28311552,
+      "params_after": 9437184,
+      "bytes_before": 56623104,
+      "bytes_after": 18874368,
+      "params_saved": 18874368,
+      "bytes_saved": 37748736,
+      "note": "Block weights are unchanged. A tokenizer change retires a published look (Chapter 35).",
+      "n_kept_ids_built": 571,
+      "n_specials": 17,
+      "extract_v1_test_token_oov_rate": 0.118,
+      "n_test_tokens": 3975
+    }
+  },
+  "note": "Coverage and exact byte arithmetic only. No trimmed-tokenizer complete-record rate is claimed."
+}

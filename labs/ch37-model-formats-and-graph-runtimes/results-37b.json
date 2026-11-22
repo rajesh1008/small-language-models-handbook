@@ -1,0 +1,18 @@
+{
+  "path": "/workspace/newbook/repo/small-language-models-handbook/labs/ch32-ptq-and-calibration/runs/lab32c/masked-135m-fp32.onnx",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "runs": 4,
+  "warmup": 1,
+  "seconds_total": 0.12334505000035278,
+  "seconds_per_run": 0.030836262500088196,
+  "peak_rss_gb": 0.6755,
+  "label": "teaching-profile",
+  "note": "Stopwatch on a named graph, not a 135M Fieldnote decode rate.",
+  "graph": "135m-fp32",
+  "shape": [
+    1,
+    16
+  ]
+}
