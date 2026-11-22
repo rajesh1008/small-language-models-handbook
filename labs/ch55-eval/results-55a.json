@@ -1,0 +1,30 @@
+{
+  "lab": "55-A",
+  "kind": "software_gate",
+  "stamp": "2026-11-22 19:44 IST",
+  "zone": "Asia/Kolkata",
+  "n_items": 8,
+  "green": {
+    "n_failed": 0,
+    "wrong_route_to_door": 0.0,
+    "door_calls_on_no_door": 0,
+    "canary_present": true,
+    "is_green": true,
+    "set_hash": "aae795ff72609d34",
+    "dest_hash": "scripted-router-v1",
+    "failed_assertions": []
+  },
+  "typography_sabotage": {
+    "n_failed": 1,
+    "wrong_route_to_door": 0.16666666666666666,
+    "door_calls_on_no_door": 1,
+    "is_green": false,
+    "failed_assertions": [
+      "s4-hybrid:wrong_route_to_door",
+      "s4-hybrid:door_called_on_no_door",
+      "s4-hybrid:store_written_on_no_store",
+      "wrong_route_to_door_cap"
+    ]
+  },
+  "notes": "Invented fixtures, scripted router, no generate call. Not a model quality dest."
+}

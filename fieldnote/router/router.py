@@ -80,15 +80,16 @@ DEFAULT_RULES = (
 
 
 class Router:
-    def __init__(self, rules=None, classifier=None, default="lookup"):
+    def __init__(self, rules=None, classifier=None, default="lookup", mask=None):
         if default not in ROUTES:
             raise ValueError(f"unknown default route: {default}")
         self.rules = list(rules) if rules is not None else list(DEFAULT_RULES)
         self.classifier = classifier
         self.default = default
+        self.mask = mask or allowed_routes
 
     def route(self, message: str, identity: str | None = None) -> Decision:
-        allowed = allowed_routes(message)
+        allowed = self.mask(message)
         hits = cue_hits(message)
         chosen, reason = None, None
         for fn in self.rules:

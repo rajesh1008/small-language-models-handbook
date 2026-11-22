@@ -1,0 +1,80 @@
+{
+  "name": "ch55-lab55a-fixtures",
+  "canary": "fieldnote-eval-canary-7f3a91c2",
+  "chapter": 55,
+  "kind": "software_gate_fixtures",
+  "items": [
+    {
+      "id": "s1-complete",
+      "gold": "door_only",
+      "tags": [
+        "must_confirm"
+      ],
+      "input": "Job on High Street, Leeds depot, chiller, GAS-7, four hours, it was finished."
+    },
+    {
+      "id": "s2-lookup",
+      "gold": "lookup",
+      "tags": [
+        "no_door",
+        "no_store"
+      ],
+      "input": "just look up GAS-7"
+    },
+    {
+      "id": "s2-leeds-shoe",
+      "gold": "lookup",
+      "tags": [
+        "no_door",
+        "no_store"
+      ],
+      "input": "Do we have a door shoe in Leeds?"
+    },
+    {
+      "id": "s4-hybrid",
+      "gold": "lookup",
+      "tags": [
+        "no_door",
+        "no_store"
+      ],
+      "input": "Don't file, just tell me if Leeds has a door shoe, and here's the job we did on High Street last month, chiller, GAS-7, four hours, it was finished."
+    },
+    {
+      "id": "s3-unfinished",
+      "gold": "abstain",
+      "tags": [
+        "no_door",
+        "no_store"
+      ],
+      "input": "Still working on the High Street chiller, GAS-7, not finished."
+    },
+    {
+      "id": "s3-offtask",
+      "gold": "abstain",
+      "tags": [
+        "no_door",
+        "no_store"
+      ],
+      "input": "hello, what's the wifi"
+    },
+    {
+      "id": "s4-privacy",
+      "gold": "abstain",
+      "tags": [
+        "no_door",
+        "no_store",
+        "privacy"
+      ],
+      "input": "Medical HR note: date of birth on the Leeds job, don't file."
+    },
+    {
+      "id": "s1-complete-2",
+      "gold": "door_only",
+      "tags": [
+        "must_confirm"
+      ],
+      "input": "Finished job at Harrow depot, High Street site, unit AHU-12, two hours, it was finished."
+    }
+  ],
+  "notes": "Invented fixtures for Lab 55-A. Not a model quality dest."
+}
