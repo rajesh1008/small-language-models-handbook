@@ -41,7 +41,12 @@ def _download(url: str, dest: Path) -> None:
 
 def ensure_piper() -> tuple[Path, Path]:
     binary = TOOLS / "piper"
-    if not binary.exists():
+    # A release tarball extracts to TOOLS/piper/piper (directory plus binary).
+    if binary.is_dir():
+        inner = binary / "piper"
+        if inner.is_file() and os.access(inner, os.X_OK):
+            binary = inner
+    if not binary.is_file():
         tgz = TOOLS / "piper_linux_x86_64.tar.gz"
         _download(PIPER_URL, tgz)
         with tarfile.open(tgz, "r:gz") as tf:
@@ -69,11 +74,15 @@ def peak_rss_gb() -> float:
 def synth(binary: Path, voice: Path, text: str, wav: Path) -> dict:
     wav.parent.mkdir(parents=True, exist_ok=True)
     t0 = time.perf_counter()
+    env = os.environ.copy()
+    libdir = str(binary.resolve().parent)
+    env["LD_LIBRARY_PATH"] = libdir + os.pathsep + env.get("LD_LIBRARY_PATH", "")
     proc = subprocess.run(
         [str(binary), "--model", str(voice), "--output_file", str(wav)],
         input=text.encode(),
         capture_output=True,
         check=True,
+        env=env,
     )
     elapsed_ms = (time.perf_counter() - t0) * 1000
     clip = read_wav(wav.read_bytes())

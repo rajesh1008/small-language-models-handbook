@@ -23,10 +23,15 @@ from fieldnote.rag.index import DenseIndex
 
 
 def ensure_st():
+    try:
+        import sentence_transformers, numpy  # noqa: F401
+        return
+    except ImportError:
+        pass
     py = VENV / "bin" / "python"
     if not py.exists():
         subprocess.run([sys.executable, "-m", "venv", str(VENV)], check=True)
-    if Path(sys.executable).resolve() != py.resolve():
+    if Path(sys.prefix) != VENV:
         try:
             subprocess.run([str(py), "-c", "import sentence_transformers, numpy"], check=True, capture_output=True)
         except (subprocess.CalledProcessError, FileNotFoundError):

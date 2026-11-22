@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cpu",
+  "threads": 3,
+  "n_chunks": 15,
+  "dim": 384,
+  "load_ms": 9118.4,
+  "encode_corpus_ms": 45.1,
+  "mean_query_ms": 5.5,
+  "peak_rss_gb": 0.895,
+  "n": 5,
+  "recall@1": 0.8,
+  "recall@3": 1.0,
+  "recall@5": 1.0,
+  "mrr": 0.9,
+  "rows": [
+    {
+      "id": "q-door-code",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "door-shoe:2",
+          "score": 0.8134
+        },
+        {
+          "id": "door-shoe:0",
+          "score": 0.5602
+        },
+        {
+          "id": "door-shoe:1",
+          "score": 0.4356
+        }
+      ]
+    },
+    {
+      "id": "q-gas-code",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.5,
+      "top": [
+        {
+          "id": "chiller-gas:0",
+          "score": 0.6678
+        },
+        {
+          "id": "chiller-gas:2",
+          "score": 0.4287
+        },
+        {
+          "id": "chiller-gas:1",
+          "score": 0.3271
+        }
+      ]
+    },
+    {
+      "id": "q-minutes-leeds",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "door-shoe:3",
+          "score": 0.6376
+        },
+        {
+          "id": "door-shoe:4",
+          "score": 0.4638
+        },
+        {
+          "id": "chiller-gas:3",
+          "score": 0.4295
+        }
+      ]
+    },
+    {
+      "id": "q-unfinished",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "chiller-gas:5",
+          "score": 0.5059
+        },
+        {
+          "id": "door-shoe:5",
+          "score": 0.4902
+        },
+        {
+          "id": "override:0",
+          "score": 0.3674
+        }
+      ]
+    },
+    {
+      "id": "q-spare",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "top": [
+        {
+          "id": "override:2",
+          "score": 0.6694
+        },
+        {
+          "id": "door-shoe:0",
+          "score": 0.3228
+        },
+        {
+          "id": "override:1",
+          "score": 0.3163
+        }
+      ]
+    }
+  ],
+  "label": "all-MiniLM-L6-v2 on this Intel CPU, same questions as Lab 50-B, not a GPU dest"
+}

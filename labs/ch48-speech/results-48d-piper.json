@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "runtime": "piper",
+  "voice": "en_US-lessac-low",
+  "binary": "/home/box/tools/piper/piper/piper",
+  "peak_rss_gb": 0.022,
+  "lines": {
+    "leeds_job": {
+      "text": "Leeds lift, door shoe worn, waited twelve minutes.",
+      "wav": "/workspace/newbook/repo/small-language-models-handbook/labs/ch48-speech/clips/leeds_job.wav",
+      "elapsed_ms": 499.1,
+      "duration_s": 3.688,
+      "rate": 16000,
+      "n_samples": 59008,
+      "pcm_bytes": 118016,
+      "stderr_tail": "0:55.689] [piper] [info] Loaded voice in 0.30854887 second(s)\n[2026-11-22 22:00:55.690] [piper] [info] Initialized piper\n[2026-11-22 22:00:55.829] [piper] [info] Real-time factor: 0.030061924311926603 (infer=0.104855992 sec, audio=3.488 sec)\n[2026-11-22 22:00:55.829] [piper] [info] Terminated piper\n"
+    },
+    "fluent_chat": {
+      "text": "Hello there, just chatting, no job to file.",
+      "wav": "/workspace/newbook/repo/small-language-models-handbook/labs/ch48-speech/clips/fluent_chat.wav",
+      "elapsed_ms": 300.5,
+      "duration_s": 3.096,
+      "rate": 16000,
+      "n_samples": 49536,
+      "pcm_bytes": 99072,
+      "stderr_tail": ":56.046] [piper] [info] Loaded voice in 0.186534916 second(s)\n[2026-11-22 22:00:56.046] [piper] [info] Initialized piper\n[2026-11-22 22:00:56.130] [piper] [info] Real-time factor: 0.027906882596685088 (infer=0.080818332 sec, audio=2.896 sec)\n[2026-11-22 22:00:56.130] [piper] [info] Terminated piper\n"
+    },
+    "filed_line": {
+      "text": "Filed for Leeds.",
+      "wav": "/workspace/newbook/repo/small-language-models-handbook/labs/ch48-speech/clips/filed_line.wav",
+      "elapsed_ms": 253.2,
+      "duration_s": 1.352,
+      "rate": 16000,
+      "n_samples": 21632,
+      "pcm_bytes": 43264,
+      "stderr_tail": "0:56.351] [piper] [info] Loaded voice in 0.191479518 second(s)\n[2026-11-22 22:00:56.352] [piper] [info] Initialized piper\n[2026-11-22 22:00:56.385] [piper] [info] Real-time factor: 0.026521970486111112 (infer=0.03055331 sec, audio=1.152 sec)\n[2026-11-22 22:00:56.385] [piper] [info] Terminated piper\n"
+    },
+    "not_filed_line": {
+      "text": "I could not file that, please add the missing details.",
+      "wav": "/workspace/newbook/repo/small-language-models-handbook/labs/ch48-speech/clips/not_filed_line.wav",
+      "elapsed_ms": 279.8,
+      "duration_s": 3.352,
+      "rate": 16000,
+      "n_samples": 53632,
+      "pcm_bytes": 107264,
+      "stderr_tail": "0:56.592] [piper] [info] Loaded voice in 0.17824195 second(s)\n[2026-11-22 22:00:56.592] [piper] [info] Initialized piper\n[2026-11-22 22:00:56.665] [piper] [info] Real-time factor: 0.022122993337563453 (infer=0.069731675 sec, audio=3.152 sec)\n[2026-11-22 22:00:56.665] [piper] [info] Terminated piper\n"
+    }
+  },
+  "label": "Piper on this CPU, not a cloud TTS dest"
+}

@@ -16,17 +16,21 @@ THREADS = int(os.environ.get("THREADS", "3"))
 
 
 def ensure_fw():
+    try:
+        import faster_whisper  # noqa: F401
+        return
+    except ImportError:
+        pass
     py = VENV / "bin" / "python"
-    if not (VENV / "bin" / "faster-whisper").exists() and not py.exists():
+    if not py.exists():
         subprocess.run([sys.executable, "-m", "venv", str(VENV)], check=True)
         py = VENV / "bin" / "python"
-    # re-exec inside the venv the first time we lack the package
-    if Path(sys.executable).resolve() != py.resolve():
+    if Path(sys.prefix) != VENV:
         try:
             subprocess.run([str(py), "-c", "import faster_whisper"], check=True, capture_output=True)
         except (subprocess.CalledProcessError, FileNotFoundError):
             subprocess.run([str(py), "-m", "pip", "install", "--upgrade", "pip"], check=True)
-            subprocess.run([str(py), "-m", "pip", "install", "faster-whisper"], check=True)
+            subprocess.run([str(py), "-m", "pip", "install", "faster-whisper", "av>=11,<16"], check=True)
         os.execv(str(py), [str(py), str(Path(__file__).resolve()), *sys.argv[1:]])
 
 

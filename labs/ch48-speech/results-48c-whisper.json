@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "runtime": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "threads": 3,
+  "peak_rss_gb": 0.474,
+  "models": {
+    "tiny": {
+      "model": "tiny",
+      "compute_type": "int8",
+      "device": "cpu",
+      "clips": {
+        "leeds_job": {
+          "text": "Leeds lift, door shoe worn, weighted 12 minutes.",
+          "elapsed_ms": 304.3,
+          "language": "en",
+          "duration": 3.688,
+          "wer": 0.25,
+          "fields": {
+            "mentions_leeds": true,
+            "mentions_twelve": true,
+            "mentions_door": true
+          },
+          "hallucinated": null
+        },
+        "fluent_chat": {
+          "text": "Hello there, just chatting. No job to file.",
+          "elapsed_ms": 284.2,
+          "language": "en",
+          "duration": 3.096,
+          "wer": 0.125,
+          "fields": {
+            "mentions_leeds": false,
+            "mentions_twelve": false,
+            "mentions_door": false
+          },
+          "hallucinated": null
+        },
+        "sine_440": {
+          "text": "",
+          "elapsed_ms": 270.4,
+          "language": "en",
+          "duration": 2.0,
+          "wer": null,
+          "fields": {
+            "mentions_leeds": false,
+            "mentions_twelve": false,
+            "mentions_door": false
+          },
+          "hallucinated": false
+        }
+      },
+      "peak_rss_gb_after_model": 0.264
+    },
+    "base": {
+      "model": "base",
+      "compute_type": "int8",
+      "device": "cpu",
+      "clips": {
+        "leeds_job": {
+          "text": "Leads lift, door shoe worn, waited 12 minutes.",
+          "elapsed_ms": 462.4,
+          "language": "en",
+          "duration": 3.688,
+          "wer": 0.25,
+          "fields": {
+            "mentions_leeds": false,
+            "mentions_twelve": true,
+            "mentions_door": true
+          },
+          "hallucinated": null
+        },
+        "fluent_chat": {
+          "text": "Hello there, just chatting, no job to file.",
+          "elapsed_ms": 441.2,
+          "language": "en",
+          "duration": 3.096,
+          "wer": 0.0,
+          "fields": {
+            "mentions_leeds": false,
+            "mentions_twelve": false,
+            "mentions_door": false
+          },
+          "hallucinated": null
+        },
+        "sine_440": {
+          "text": "",
+          "elapsed_ms": 431.6,
+          "language": "en",
+          "duration": 2.0,
+          "wer": null,
+          "fields": {
+            "mentions_leeds": false,
+            "mentions_twelve": false,
+            "mentions_door": false
+          },
+          "hallucinated": false
+        }
+      },
+      "peak_rss_gb_after_model": 0.474
+    }
+  },
+  "label": "faster-whisper on this Intel CPU, not MLX, not a paper WER table"
+}
