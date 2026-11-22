@@ -1,0 +1,14 @@
+sequenceDiagram
+    autonumber
+    actor Clerk
+    participant App as Streamlit script
+    participant S as Session state
+    participant Door as Fieldnote door
+    Clerk->>App: Submit job text
+    App->>App: Rerun from the top
+    App->>S: Load Session
+    App->>Door: POST /v1/extract
+    Door-->>App: 200 filed or 422 or 503
+    App->>S: Append Ticket
+    App->>Clerk: Redraw history
+    Note over Clerk,Door: The app does not file. 200 means the door filed

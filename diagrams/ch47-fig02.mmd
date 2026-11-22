@@ -1,0 +1,7 @@
+flowchart LR
+    Clerk[Clerk] --> UI[Streamlit, Open WebUI, or LibreChat]
+    UI --> Door[Fieldnote door]
+    Door --> Eng[Generate backend]
+    Door -->|200 filed| Job[Job system]
+    Door -->|422 not filed| Log[Log]
+    UI -.->|GET /health /ready| Door
