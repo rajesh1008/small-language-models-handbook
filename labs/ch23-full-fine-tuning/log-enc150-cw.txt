@@ -1,0 +1,33 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/136 [00:00<?, ?it/s]Loading weights: 100%|██████████| 136/136 [00:00<00:00, 51237.34it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: jhu-clsp/ettin-encoder-150m
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+decoder.weight    | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"step": 10, "loss": 0.9005, "grad_norm": 16.16}
+{"step": 20, "loss": 0.0455, "grad_norm": 3.132}
+{"step": 30, "loss": 0.2343, "grad_norm": 16.169}
+{"epoch": 1, "dev_macro_f1": 0.9776, "dev_accuracy": 0.9778, "pred_dist": {"report": 5, "arrival": 5, "cancel": 5, "delay": 5, "question": 5, "request": 6, "social": 5, "stock": 4, "unfixed": 5}}
+{"step": 40, "loss": 0.0008, "grad_norm": 0.077}
+{"step": 50, "loss": 0.001, "grad_norm": 0.209}
+{"step": 60, "loss": 0.0003, "grad_norm": 0.027}
+{"step": 70, "loss": 0.0, "grad_norm": 0.003}
+{"epoch": 2, "dev_macro_f1": 1.0, "dev_accuracy": 1.0, "pred_dist": {"report": 5, "arrival": 5, "cancel": 5, "delay": 5, "question": 5, "request": 5, "social": 5, "stock": 5, "unfixed": 5}}
+{"step": 80, "loss": 0.0003, "grad_norm": 0.042}
+{"step": 90, "loss": 0.0001, "grad_norm": 0.009}
+{"step": 100, "loss": 0.0001, "grad_norm": 0.005}
+{"epoch": 3, "dev_macro_f1": 1.0, "dev_accuracy": 1.0, "pred_dist": {"report": 5, "arrival": 5, "cancel": 5, "delay": 5, "question": 5, "request": 5, "social": 5, "stock": 5, "unfixed": 5}}
+{"step": 110, "loss": 0.0002, "grad_norm": 0.021}
+{"step": 120, "loss": 0.0001, "grad_norm": 0.006}
+{"step": 130, "loss": 0.0001, "grad_norm": 0.005}
+{"step": 140, "loss": 0.0, "grad_norm": 0.004}
+{"epoch": 4, "dev_macro_f1": 1.0, "dev_accuracy": 1.0, "pred_dist": {"report": 5, "arrival": 5, "cancel": 5, "delay": 5, "question": 5, "request": 5, "social": 5, "stock": 5, "unfixed": 5}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.23it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.22it/s]
+{"name": "enc150-cw", "model": "jhu-clsp/ettin-encoder-150m", "lr": 5e-05, "epochs": 4, "freeze_body": false, "class_weights": true, "trainable_params": 149611785, "train_seconds": 284, "ms_per_message": 48.4, "peak_rss_gb": 5.55, "nonfinite": false, "test": {"accuracy": 0.959, "macro_f1": 0.9708, "ece": 0.0279}, "test_pred_dist": {"report": 57, "question": 8, "delay": 15, "arrival": 6, "social": 10, "stock": 6, "unfixed": 8, "request": 4, "cancel": 8}, "hard": {"accuracy": 0.7083, "macro_f1": 0.5639, "ece": 0.2321, "per_class": {"report": {"precision": 0.8, "recall": 0.889, "f1": 0.842, "support": 18}, "arrival": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "cancel": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "delay": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "question": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "request": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "social": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "stock": {"precision": 0.0, "recall": 0.0, "f1": 0.0, "support": 0}, "unfixed": {"precision": 1.0, "recall": 0.167, "f1": 0.286, "support": 6}}, "confusion": [[16, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [4, 0, 0, 1, 0, 0, 0, 0, 1]], "by_group": {"injection": "6/6", "noisy": "6/6", "combined": "4/6", "unfinished": "1/6"}}}

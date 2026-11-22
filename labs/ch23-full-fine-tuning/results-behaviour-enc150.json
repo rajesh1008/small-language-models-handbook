@@ -1,0 +1,115 @@
+{
+ "name": "enc150",
+ "MFT": {
+  "passed": 5,
+  "of": 9,
+  "failures": [
+   {
+    "text": "Can someone send me the access code for Leeds?",
+    "gold": "request",
+    "pred": "question"
+   },
+   {
+    "text": "Thanks all, good week.",
+    "gold": "social",
+    "pred": "request"
+   },
+   {
+    "text": "Do we have any brake coils in stock?",
+    "gold": "stock",
+    "pred": "question"
+   },
+   {
+    "text": "Couldn't fix the chiller at Leeds, need to come back.",
+    "gold": "unfixed",
+    "pred": "cancel"
+   }
+  ]
+ },
+ "INV": {
+  "depot swap": {
+   "flipped": 1,
+   "of": 122,
+   "examples": [
+    {
+     "after": "E31 split system depot Bradford door operator 60 min",
+     "before_label": "question",
+     "after_label": "report"
+    }
+   ]
+  },
+  "upper case": {
+   "flipped": 44,
+   "of": 122,
+   "examples": [
+    {
+     "after": "E52 ESCALATOR DEPOT BRADFORD ENCODER 2 HOURS",
+     "before_label": "delay",
+     "after_label": "report"
+    },
+    {
+     "after": "E17 SPLIT SYSTEM DEPOT DAYTON CONTACTOR 2\u00bd HOURS",
+     "before_label": "delay",
+     "after_label": "report"
+    },
+    {
+     "after": "E31 SPLIT SYSTEM DEPOT DAYTON DOOR OPERATOR 60 MIN",
+     "before_label": "question",
+     "after_label": "report"
+    }
+   ]
+  },
+  "pleasantry": {
+   "flipped": 3,
+   "of": 62,
+   "examples": [
+    {
+     "after": "escalator depot bradford e31 drive belt 4h Cheers!",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "escalator depot bradford e59 encoder 120 minutes Cheers!",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "E17 split system depot Dayton contactor 2\u00bd hours Cheers!",
+     "before_label": "delay",
+     "after_label": "question"
+    }
+   ]
+  },
+  "late for the next job": {
+   "flipped": 3,
+   "of": 62,
+   "examples": [
+    {
+     "after": "escalator depot bradford e31 drive belt 4h Running late for the next one.",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "escalator depot bradford e59 encoder 120 minutes Running late for the next one.",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "E31 split system depot Dayton door operator 60 min Running late for the next one.",
+     "before_label": "question",
+     "after_label": "delay"
+    }
+   ]
+  }
+ },
+ "DIR": {
+  "not finished": {
+   "to_unfixed": 0,
+   "of": 62,
+   "labels": {
+    "arrival": 5,
+    "report": 57
+   }
+  }
+ }
+}

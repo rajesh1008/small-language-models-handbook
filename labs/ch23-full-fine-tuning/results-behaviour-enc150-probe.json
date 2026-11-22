@@ -1,0 +1,83 @@
+{
+ "name": "enc150-probe",
+ "MFT": {
+  "passed": 8,
+  "of": 9,
+  "failures": [
+   {
+    "text": "Do we have any brake coils in stock?",
+    "gold": "stock",
+    "pred": "question"
+   }
+  ]
+ },
+ "INV": {
+  "depot swap": {
+   "flipped": 0,
+   "of": 122,
+   "examples": []
+  },
+  "upper case": {
+   "flipped": 57,
+   "of": 122,
+   "examples": [
+    {
+     "after": "ARRIVED AT BRADFORD DEPOT, JUST STARTING THE LIFT AND AC CHECKS NOW.",
+     "before_label": "arrival",
+     "after_label": "report"
+    },
+    {
+     "after": "HEY THANKS FOR THE HEADS UP ON THAT FILTER SHIPMENT. ALMOST HAD TO COOL THE WHOLE COLUMBUS DEPOT WITH ONE OF THOSE COOLI",
+     "before_label": "social",
+     "after_label": "report"
+    },
+    {
+     "after": "CAN YOU GET THE LEEDS DEPOT TO DROP A NEW AIR HANDLER FAN BELT AND SOME FILTERS TO SITE? VAN'S ALSO GOT A FLAT BATTERY, ",
+     "before_label": "stock",
+     "after_label": "report"
+    }
+   ]
+  },
+  "pleasantry": {
+   "flipped": 1,
+   "of": 62,
+   "examples": [
+    {
+     "after": "E31 split system depot Dayton door operator 60 min Cheers!",
+     "before_label": "report",
+     "after_label": "question"
+    }
+   ]
+  },
+  "late for the next job": {
+   "flipped": 5,
+   "of": 62,
+   "examples": [
+    {
+     "after": "E52 air handler replaced control board at Dayton 2h30 Running late for the next one.",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "E52 escalator depot Bradford encoder 2 hours Running late for the next one.",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "escalator depot bradford e59 encoder 120 minutes Running late for the next one.",
+     "before_label": "report",
+     "after_label": "delay"
+    }
+   ]
+  }
+ },
+ "DIR": {
+  "not finished": {
+   "to_unfixed": 0,
+   "of": 62,
+   "labels": {
+    "report": 62
+   }
+  }
+ }
+}

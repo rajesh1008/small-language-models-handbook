@@ -1,0 +1,10 @@
+2026-11-22 12:07:13 IST laneC start
+2026-11-22 12:07:13 IST START enc150 
+2026-11-22 12:12:46 IST END enc150 exit=0
+2026-11-22 12:12:46 IST START enc150-lr1e3 --lr 1e-3
+2026-11-22 12:17:40 IST END enc150-lr1e3 exit=0
+2026-11-22 12:17:40 IST START enc150-probe --freeze-body --lr 1e-3
+2026-11-22 12:19:04 IST END enc150-probe exit=0
+2026-11-22 12:19:04 IST START enc150-cw --class-weights
+2026-11-22 12:23:59 IST END enc150-cw exit=0
+2026-11-22 12:23:59 IST laneC encoder done

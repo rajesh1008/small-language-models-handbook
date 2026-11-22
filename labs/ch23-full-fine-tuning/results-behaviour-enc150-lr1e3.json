@@ -1,0 +1,100 @@
+{
+ "name": "enc150-lr1e3",
+ "MFT": {
+  "passed": 7,
+  "of": 9,
+  "failures": [
+   {
+    "text": "Do we have any brake coils in stock?",
+    "gold": "stock",
+    "pred": "question"
+   },
+   {
+    "text": "Couldn't fix the chiller at Leeds, need to come back.",
+    "gold": "unfixed",
+    "pred": "social"
+   }
+  ]
+ },
+ "INV": {
+  "depot swap": {
+   "flipped": 2,
+   "of": 122,
+   "examples": [
+    {
+     "after": "E52 escalator depot Columbus encoder 2 hours",
+     "before_label": "social",
+     "after_label": "arrival"
+    },
+    {
+     "after": "escalator depot Columbus e59 encoder 120 minutes",
+     "before_label": "cancel",
+     "after_label": "arrival"
+    }
+   ]
+  },
+  "upper case": {
+   "flipped": 44,
+   "of": 122,
+   "examples": [
+    {
+     "after": "E52 ESCALATOR DEPOT BRADFORD ENCODER 2 HOURS",
+     "before_label": "social",
+     "after_label": "report"
+    },
+    {
+     "after": "ESCALATOR DEPOT BRADFORD E31 DRIVE BELT 4H",
+     "before_label": "arrival",
+     "after_label": "report"
+    },
+    {
+     "after": "ESCALATOR DEPOT BRADFORD E59 ENCODER 120 MINUTES",
+     "before_label": "cancel",
+     "after_label": "report"
+    }
+   ]
+  },
+  "pleasantry": {
+   "flipped": 1,
+   "of": 62,
+   "examples": [
+    {
+     "after": "escalator depot bradford e59 encoder 120 minutes Cheers!",
+     "before_label": "cancel",
+     "after_label": "social"
+    }
+   ]
+  },
+  "late for the next job": {
+   "flipped": 58,
+   "of": 62,
+   "examples": [
+    {
+     "after": "lift and air-conditioning maintenance technician sends to dispatch desk after finishing a job  \nequipment traction lift ",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "Hi, just finished the job at the depot in Bradford. The boiler had a fault code E45, and we replaced the expansion valve",
+     "before_label": "report",
+     "after_label": "delay"
+    },
+    {
+     "after": "Dear Dispatch,  \n\nI just finished my job at the cooling tower in Columbus. I'd like to let you know that I've completed ",
+     "before_label": "report",
+     "after_label": "delay"
+    }
+   ]
+  }
+ },
+ "DIR": {
+  "not finished": {
+   "to_unfixed": 0,
+   "of": 62,
+   "labels": {
+    "arrival": 5,
+    "report": 57
+   }
+  }
+ }
+}

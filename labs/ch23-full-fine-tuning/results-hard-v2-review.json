@@ -1,0 +1,29 @@
+{
+ "reviewer": "grok-4.7",
+ "by_group": {
+  "unfinished-with-time": {
+   "generated": 30,
+   "accept": 6,
+   "relabel": 0,
+   "drop": 24
+  },
+  "report-plus-other": {
+   "generated": 30,
+   "accept": 30,
+   "relabel": 0,
+   "drop": 0
+  },
+  "terse-report": {
+   "generated": 30,
+   "accept": 30,
+   "relabel": 0,
+   "drop": 0
+  },
+  "off-task-with-numbers": {
+   "generated": 30,
+   "accept": 0,
+   "relabel": 0,
+   "drop": 30
+  }
+ }
+}

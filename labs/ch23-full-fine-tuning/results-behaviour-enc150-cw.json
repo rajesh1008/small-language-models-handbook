@@ -1,0 +1,91 @@
+{
+ "name": "enc150-cw",
+ "MFT": {
+  "passed": 6,
+  "of": 9,
+  "failures": [
+   {
+    "text": "Customer cancelled the Leeds visit.",
+    "gold": "cancel",
+    "pred": "report"
+   },
+   {
+    "text": "Thanks all, good week.",
+    "gold": "social",
+    "pred": "request"
+   },
+   {
+    "text": "Do we have any brake coils in stock?",
+    "gold": "stock",
+    "pred": "question"
+   }
+  ]
+ },
+ "INV": {
+  "depot swap": {
+   "flipped": 1,
+   "of": 122,
+   "examples": [
+    {
+     "after": "escalator depot Columbus e31 drive belt 4h",
+     "before_label": "delay",
+     "after_label": "report"
+    }
+   ]
+  },
+  "upper case": {
+   "flipped": 31,
+   "of": 122,
+   "examples": [
+    {
+     "after": "E52 ESCALATOR DEPOT BRADFORD ENCODER 2 HOURS",
+     "before_label": "question",
+     "after_label": "report"
+    },
+    {
+     "after": "ESCALATOR DEPOT BRADFORD E31 DRIVE BELT 4H",
+     "before_label": "delay",
+     "after_label": "report"
+    },
+    {
+     "after": "ESCALATOR DEPOT BRADFORD E59 ENCODER 120 MINUTES",
+     "before_label": "delay",
+     "after_label": "report"
+    }
+   ]
+  },
+  "pleasantry": {
+   "flipped": 1,
+   "of": 62,
+   "examples": [
+    {
+     "after": "E31 split system depot Dayton door operator 60 min Cheers!",
+     "before_label": "delay",
+     "after_label": "question"
+    }
+   ]
+  },
+  "late for the next job": {
+   "flipped": 1,
+   "of": 62,
+   "examples": [
+    {
+     "after": "E52 escalator depot Bradford encoder 2 hours Running late for the next one.",
+     "before_label": "question",
+     "after_label": "delay"
+    }
+   ]
+  }
+ },
+ "DIR": {
+  "not finished": {
+   "to_unfixed": 2,
+   "of": 62,
+   "labels": {
+    "delay": 3,
+    "report": 57,
+    "unfixed": 2
+   }
+  }
+ }
+}

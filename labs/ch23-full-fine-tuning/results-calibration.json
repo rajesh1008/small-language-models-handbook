@@ -1,0 +1,82 @@
+[
+ {
+  "name": "enc150",
+  "T": 0.25,
+  "test": {
+   "ece": 0.0196,
+   "ece_scaled": 0.0149,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 3,
+   "errors_conf_gt_0.9": 0,
+   "errors_conf_gt_0.9_scaled": 1
+  },
+  "hard": {
+   "ece": 0.2057,
+   "ece_scaled": 0.2489,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 6,
+   "errors_conf_gt_0.9": 3,
+   "errors_conf_gt_0.9_scaled": 6
+  }
+ },
+ {
+  "name": "enc150-lr1e3",
+  "T": 0.25,
+  "test": {
+   "ece": 0.0203,
+   "ece_scaled": 0.0298,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 4,
+   "errors_conf_gt_0.9": 0,
+   "errors_conf_gt_0.9_scaled": 3
+  },
+  "hard": {
+   "ece": 0.3281,
+   "ece_scaled": 0.4061,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 10,
+   "errors_conf_gt_0.9": 7,
+   "errors_conf_gt_0.9_scaled": 9
+  }
+ },
+ {
+  "name": "enc150-probe",
+  "T": 0.25,
+  "test": {
+   "ece": 0.0254,
+   "ece_scaled": 0.0,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 0,
+   "errors_conf_gt_0.9": 0,
+   "errors_conf_gt_0.9_scaled": 0
+  },
+  "hard": {
+   "ece": 0.1421,
+   "ece_scaled": 0.2464,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 6,
+   "errors_conf_gt_0.9": 1,
+   "errors_conf_gt_0.9_scaled": 6
+  }
+ },
+ {
+  "name": "enc150-cw",
+  "T": 0.25,
+  "test": {
+   "ece": 0.0279,
+   "ece_scaled": 0.0368,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 5,
+   "errors_conf_gt_0.9": 0,
+   "errors_conf_gt_0.9_scaled": 3
+  },
+  "hard": {
+   "ece": 0.2321,
+   "ece_scaled": 0.2666,
+   "hard_errors_conf_gt_0.9": null,
+   "errors": 7,
+   "errors_conf_gt_0.9": 3,
+   "errors_conf_gt_0.9_scaled": 5
+  }
+ }
+]
