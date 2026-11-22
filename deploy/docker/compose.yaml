@@ -1,0 +1,29 @@
+# Template. Fill image digest and dest hash before this is a dest you can sign.
+# Fixture digest below is 64 a's and will fail a real pull; replace from the dest-note.
+services:
+  fieldnote:
+    image: fieldnote-serve@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+    read_only: true
+    user: "10001:10001"
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      FIELDNOTE_DEST: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      FIELDNOTE_OFFLINE: "true"
+    tmpfs:
+      - /tmp
+    volumes:
+      - type: bind
+        source: ./models
+        target: /models
+        read_only: true
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health')"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+    # No egress. Do not add a default outbound route for "just in case".

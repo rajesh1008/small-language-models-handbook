@@ -1,0 +1,87 @@
+# Template. Replace the 64-a fixture digest and the dest annotation with dest-noted values.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fieldnote
+  labels:
+    app: fieldnote
+  annotations:
+    fieldnote.io/dest: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fieldnote
+  template:
+    metadata:
+      labels:
+        app: fieldnote
+      annotations:
+        fieldnote.io/dest: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+      hostNetwork: false
+      containers:
+        - name: serve
+          image: fieldnote-serve@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          securityContext:
+            allowPrivilegeEscalation: false
+            privileged: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true
+            runAsUser: 10001
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "2Gi"
+            limits:
+              cpu: "2"
+              memory: "4Gi"
+          env:
+            - name: FIELDNOTE_DEST
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.annotations['fieldnote.io/dest']
+            - name: FIELDNOTE_OFFLINE
+              value: "true"
+          volumeMounts:
+            - name: models
+              mountPath: /models
+              readOnly: true
+            - name: tmp
+              mountPath: /tmp
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 10
+            periodSeconds: 20
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 10
+      volumes:
+        - name: models
+          persistentVolumeClaim:
+            claimName: fieldnote-models
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: fieldnote
+spec:
+  selector:
+    app: fieldnote
+  ports:
+    - port: 8080
+      targetPort: 8080

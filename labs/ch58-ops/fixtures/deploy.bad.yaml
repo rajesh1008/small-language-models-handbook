@@ -1,0 +1,13 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fieldnote
+spec:
+  template:
+    spec:
+      hostNetwork: true
+      containers:
+        - name: serve
+          image: fieldnote-serve:latest
+          securityContext:
+            privileged: true

@@ -1,0 +1,9 @@
+**/.git
+**/__pycache__
+**/.venv
+**/*.gguf
+**/*.bin
+**/*.pt
+**/*.pkl
+**/.secrets
+**/logs
