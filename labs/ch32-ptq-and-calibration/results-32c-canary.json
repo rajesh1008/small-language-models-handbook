@@ -1,0 +1,29 @@
+{
+  "label": "toy",
+  "seed": 0,
+  "qd": {
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "onnx_y_mse_vs_affine": 0.0,
+    "onnx_y_max_abs_vs_affine": 0.0,
+    "signedness_shift_bytes_suspect": false,
+    "affine_mse": 0.0007751582306809723,
+    "scale": 0.09375,
+    "zero": 0,
+    "qmin": -128,
+    "qmax": 127,
+    "n": 128
+  },
+  "dynamic_linear": {
+    "fp32_onnx_vs_pytorch_max_abs": 0.0,
+    "int8_dynamic_vs_fp32_onnx_mse": 8.436292773694731e-06,
+    "int8_dynamic_vs_fp32_onnx_max_abs": 0.005628466606140137,
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "weight_type": "QInt8",
+    "mode": "dynamic"
+  },
+  "note": "Canary only. Not Lab 32c's 135M complete-record row."
+}

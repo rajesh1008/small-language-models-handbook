@@ -1,0 +1,105 @@
+{
+  "label": "toy",
+  "seed": 0,
+  "shape": [
+    16,
+    32
+  ],
+  "rows": [
+    {
+      "method": "magnitude-unstructured",
+      "density": 0.5,
+      "mse": 0.06799400597810745,
+      "sparse_bytes": 576,
+      "dense_bytes": 1024,
+      "metadata_bytes": 64,
+      "payload_bytes": 512,
+      "ratio": 0.5625,
+      "bits_per_value": 16,
+      "metadata_bits": 512,
+      "kept": 256
+    },
+    {
+      "method": "structured-rows",
+      "density": 0.5,
+      "mse": 0.37117063999176025,
+      "sparse_bytes": 514,
+      "dense_bytes": 1024,
+      "metadata_bytes": 2,
+      "payload_bytes": 512,
+      "ratio": 0.501953125,
+      "bits_per_value": 16,
+      "metadata_bits": 16,
+      "kept": 256
+    },
+    {
+      "method": "2:4",
+      "density": 0.5,
+      "mse": 0.19701175391674042,
+      "sparse_bytes": 576,
+      "dense_bytes": 1024,
+      "metadata_bytes": 64,
+      "payload_bytes": 512,
+      "ratio": 0.5625,
+      "bits_per_value": 16,
+      "metadata_bits": 512,
+      "kept": 256
+    }
+  ],
+  "arithmetic_135m": {
+    "params_full": 134515008,
+    "params_drop10_low": 99114048,
+    "params_saved_drop10": 35400960,
+    "fraction_saved_drop10": 0.26317479756608275,
+    "would_be_if_linear_in_layers": 0.3333333333333333,
+    "embedding_params_tied": 28311552,
+    "vocab_trim_8192": {
+      "vocab_kept": 8192,
+      "vocab_full": 49152,
+      "tied": true,
+      "params_before": 28311552,
+      "params_after": 4718592,
+      "bytes_before": 56623104,
+      "bytes_after": 9437184,
+      "params_saved": 23592960,
+      "bytes_saved": 47185920,
+      "note": "Block weights are unchanged. A tokenizer change retires a published look (Chapter 35)."
+    },
+    "vocab_trim_16384": {
+      "vocab_kept": 16384,
+      "vocab_full": 49152,
+      "tied": true,
+      "params_before": 28311552,
+      "params_after": 9437184,
+      "bytes_before": 56623104,
+      "bytes_after": 18874368,
+      "params_saved": 18874368,
+      "bytes_saved": 37748736,
+      "note": "Block weights are unchanged. A tokenizer change retires a published look (Chapter 35)."
+    },
+    "bytes_per_decoder_layer_16bit_approx": 7077888
+  },
+  "offload_simulator": {
+    "gpu_resident_bytes": 28311552,
+    "cpu_resident_bytes": 70778880,
+    "disk_resident_bytes": 113246208,
+    "seconds_disk_to_cpu_per_layer": 0.0032958984375,
+    "seconds_cpu_to_gpu_per_layer": 0.0004119873046875,
+    "seconds_to_stage_one_disk_layer": 0.0037078857421875,
+    "seconds_to_stage_one_cpu_layer": 0.0004119873046875,
+    "note": "Assumed bandwidths, not a measured Fieldnote decode rate.",
+    "n_tokens": 128,
+    "compute_seconds_per_layer": 0.002,
+    "overlap": true,
+    "seconds_per_token": 0.087326171875,
+    "seconds_total": 11.17775,
+    "tokens_per_second": 11.451320704077297,
+    "label": "teaching-simulator"
+  },
+  "offload_assumed_bandwidths_Bps": {
+    "gpu": 107374182400,
+    "cpu": 17179869184,
+    "disk": 2147483648
+  },
+  "note": "Toy MSE and a labelled simulator. Not a 135M complete-record rate or a measured decode speed."
+}
