@@ -1,0 +1,13 @@
+sequenceDiagram
+    autonumber
+    actor App
+    participant RT as Runtime (LiteRT-LM, ExecuTorch, or other)
+    participant Req as Requested backend (CPU, GPU, NPU)
+    participant Prof as Profiler or delegate log
+    App->>RT: Load hashed dest package
+    App->>Req: Request CPU, GPU, or NPU
+    Req->>RT: Place ops or fall back
+    RT-->>App: Prefill and decode
+    App->>Prof: Ask which backend actually ran
+    Prof-->>App: Backend mix, including fallback
+    Note over App,Prof: The requested backend is not the evidence
