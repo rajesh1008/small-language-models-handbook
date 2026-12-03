@@ -1,0 +1,51 @@
+{
+  "voice_latency": {
+    "n_turns": 500,
+    "cascaded_asr_slm_tts": {
+      "ttfa": {
+        "p50_ms": 868.7,
+        "p95_ms": 1019.1,
+        "p99_ms": 1089.7,
+        "pct_under_500ms": 0.0,
+        "pct_under_1000ms": 92.8
+      },
+      "barge_in": {
+        "p50_ms": 166.0,
+        "p95_ms": 209.5,
+        "p99_ms": 237.0,
+        "pct_under_500ms": 100.0,
+        "pct_under_1000ms": 100.0
+      }
+    },
+    "native_speech_to_speech": {
+      "ttfa": {
+        "p50_ms": 350.0,
+        "p95_ms": 423.7,
+        "p99_ms": 456.5,
+        "pct_under_500ms": 100.0,
+        "pct_under_1000ms": 100.0
+      },
+      "barge_in": {
+        "p50_ms": 74.5,
+        "p95_ms": 99.2,
+        "p99_ms": 106.6,
+        "pct_under_500ms": 100.0,
+        "pct_under_1000ms": 100.0
+      }
+    }
+  },
+  "multimodal_fieldnote": {
+    "n_cases": 4,
+    "field_exact_match": 1.0,
+    "abstention_accuracy": 1.0,
+    "escalation_accuracy": 1.0,
+    "note": "Synthetic multimodal industrial contract fixture; does not generalise to uncalibrated real-world noisy depot photography or acoustics without field validation."
+  },
+  "assertions": {
+    "native_s2s_lower_p50_ttfa_than_cascaded": true,
+    "native_s2s_faster_barge_in": true,
+    "multimodal_field_extraction_exact": true,
+    "multimodal_missing_info_abstention": true
+  },
+  "n_assertions_passed": 4
+}

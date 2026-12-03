@@ -1,0 +1,12 @@
+{
+  "tests": {
+    "tampered_manifest_rejected": true,
+    "insufficient_ram_rejected": true,
+    "corrupted_checksum_rejected": true,
+    "interrupted_download_resumed_and_activated": true,
+    "failed_health_rolled_back": true,
+    "retired_digest_blocked": true
+  },
+  "passed": 6,
+  "total": 6
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Fieldnote Local Browser SLM Workbench (WebGPU / WebLLM / Offline-First)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 840px; margin: 24px auto; padding: 0 16px; color: #1C1916; background: #F7F9FC; }
+  h1 { color: #022E8D; border-bottom: 3px solid #FCAA05; padding-bottom: 8px; }
+  .panel { background: #FFFFFF; border: 1px solid #D6D3CD; border-radius: 6px; padding: 14px; margin: 12px 0; }
+  .badge { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; margin-right: 6px; }
+  .ok { background: #EEF6EE; color: #1F5A24; } .warn { background: #FFF8E6; color: #6B3D00; } .err { background: #FBECEA; color: #8A1C14; }
+  textarea, select, button { font: inherit; padding: 8px; border-radius: 4px; border: 1px solid #9AA8B3; }
+  textarea { width: 100%; box-sizing: border-box; min-height: 90px; }
+  button { background: #022E8D; color: #FFFFFF; border: none; cursor: pointer; font-weight: 600; }
+  pre { background: #0B1D3A; color: #E2ECFF; padding: 12px; border-radius: 5px; overflow-x: auto; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Fieldnote Offline-First Browser SLM Workbench</h1>
+<div class="panel" id="statusBar">
+  <span class="badge warn" id="gpuBadge">Checking WebGPU...</span>
+  <span class="badge ok" id="netBadge">Checking Network...</span>
+  <span class="badge warn" id="cacheBadge">IndexedDB / Cache API: Ready</span>
+</div>
+<div class="panel">
+  <label for="modelSelect"><strong>Versioned Model Bundle:</strong></label>
+  <select id="modelSelect">
+    <option value="SmolLM2-360M-Instruct-q4f16_1-MLC">SmolLM2-360M-Instruct (WebGPU Q4F16, ~240 MB)</option>
+    <option value="Qwen2.5-0.5B-Instruct-q4f16_1-MLC">Qwen2.5-0.5B-Instruct (WebGPU Q4F16, ~380 MB)</option>
+    <option value="deterministic-fallback">Deterministic Offline Parser Fallback (WASM/CPU, 0 MB)</option>
+  </select>
+  <button id="loadBtn">Load / Verify Local Model</button>
+</div>
+<div class="panel">
+  <label for="noteInput"><strong>Field Inspection Note / Voice Transcript:</strong></label>
+  <textarea id="noteInput">Turbine FN-TURB-410 bearing temperature reads 104 degrees Celsius with audible knock.</textarea>
+  <div style="margin-top:8px;">
+    <button id="runBtn">Extract Structured Work Order (Local Worker)</button>
+  </div>
+</div>
+<div class="panel">
+  <strong>Structured JSON Output &amp; Resource Telemetry:</strong>
+  <pre id="outputPre">{ "status": "idle" }</pre>
+</div>
+<script>
+const worker = new Worker("worker.js");
+const gpuBadge = document.getElementById("gpuBadge");
+const netBadge = document.getElementById("netBadge");
+const outputPre = document.getElementById("outputPre");
+
+async function probeCapabilities() {
+  netBadge.textContent = navigator.onLine ? "Online (Cache Warmable)" : "Offline Mode Active";
+  if ("gpu" in navigator) {
+    const adapter = await navigator.gpu.requestAdapter();
+    if (adapter) {
+      gpuBadge.textContent = "WebGPU Available";
+      gpuBadge.className = "badge ok";
+      return;
+    }
+  }
+  gpuBadge.textContent = "WebGPU Unavailable -> WASM/Fallback";
+  gpuBadge.className = "badge err";
+}
+probeCapabilities();
+window.addEventListener("online", probeCapabilities);
+window.addEventListener("offline", probeCapabilities);
+
+worker.onmessage = (e) => {
+  outputPre.textContent = JSON.stringify(e.data, null, 2);
+};
+document.getElementById("loadBtn").onclick = () => {
+  worker.postMessage({ type: "load", modelId: document.getElementById("modelSelect").value });
+};
+document.getElementById("runBtn").onclick = () => {
+  worker.postMessage({
+    type: "extract",
+    modelId: document.getElementById("modelSelect").value,
+    text: document.getElementById("noteInput").value
+  });
+};
+</script>
+</body>
+</html>
