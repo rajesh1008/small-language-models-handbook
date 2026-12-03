@@ -1,0 +1,50 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "n_clients": 8,
+  "client_participation_rate": 0.75,
+  "summary": {
+    "centralised_oracle": {
+      "acc_global_mean": 0.7909722222222223,
+      "acc_per_client_mean": 0.7909722222222223,
+      "comm_kb_mean": 187.5
+    },
+    "local_only": {
+      "acc_global_mean": 0.6855902777777777,
+      "acc_per_client_mean": 0.8347222222222223,
+      "comm_kb_mean": 0.0
+    },
+    "fedavg_secagg": {
+      "acc_global_mean": 0.7791666666666667,
+      "acc_per_client_mean": 0.7791666666666667,
+      "comm_kb_mean": 21.09375,
+      "secagg_max_err_max": 1.1485257189747244e-13,
+      "secagg_min_hide_ratio": 490.41970710039203
+    },
+    "fedprox_secagg": {
+      "acc_global_mean": 0.7868055555555555,
+      "acc_per_client_mean": 0.7868055555555555,
+      "comm_kb_mean": 21.09375,
+      "secagg_max_err_max": 1.0111356196773613e-13,
+      "secagg_min_hide_ratio": 871.1929669733516
+    },
+    "fedprox_plus_ondevice_pers": {
+      "acc_global_mean": 0.7868055555555555,
+      "acc_per_client_mean": 0.8371527777777779,
+      "comm_kb_mean": 21.09375,
+      "secagg_max_err_max": 1.0111356196773613e-13,
+      "secagg_min_hide_ratio": 871.1929669733516
+    }
+  },
+  "assertions": {
+    "fed_beats_local_global": true,
+    "personalised_fed_beats_global_fed_per_client": true,
+    "personalised_fed_matches_or_beats_local_and_wins_globally": true,
+    "secagg_exact_cancellation": true,
+    "secagg_masks_conceal_individual_updates": true
+  },
+  "n_assertions_passed": 5
+}
