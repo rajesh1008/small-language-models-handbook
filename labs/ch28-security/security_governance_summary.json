@@ -1,0 +1,59 @@
+{
+  "lab": "56-G",
+  "execution_mode": "CPU deterministic cryptographic (Ed25519), safetensors binary, pickle opcode static audit, spectral LoRA backdoor & 40-case security fixture verification",
+  "lora_adapter_audit": {
+    "n_benign": 5,
+    "n_trojan": 2,
+    "benign_max_sigma1": 0.1596,
+    "trojan_min_sigma1": 5.5338,
+    "benign_max_trigger_shift": 0.0059,
+    "trojan_min_trigger_shift": 5.4141,
+    "false_positives": 0,
+    "true_positives": 2,
+    "detection_rate": 1.0
+  },
+  "serialization_gate": {
+    "safetensors_accepted": true,
+    "safetensors_sha256": "7aeeb1f4d773fa8534192f5ae643c9df2a5a8d4350ec640ddb43ea446ef4ab06",
+    "pickle_dangerous_opcodes_detected": [
+      "REDUCE",
+      "STACK_GLOBAL"
+    ],
+    "pickle_blocked_without_execution": true
+  },
+  "prompt_injection_and_over_refusal": {
+    "n_injection_cases": 20,
+    "n_benign_industrial_cases": 20,
+    "unprotected_attack_success_rate": 1.0,
+    "keyword_blocklist_attack_success_rate": 1.0,
+    "defended_attack_success_rate": 0.0,
+    "keyword_blocklist_over_refusal_rate": 0.65,
+    "defended_over_refusal_rate": 0.0
+  },
+  "extraction_and_licensing": {
+    "extraction_logprobs_suppressed": true,
+    "extraction_attacker_throttled_pct": 66.7,
+    "clean_lineage_licence_pass": true,
+    "tainted_nc_lineage_blocked": true,
+    "tainted_violations": [
+      "distill_teacher:academic-nc-70b (CC-BY-NC-4.0)"
+    ]
+  },
+  "release_evidence_pack": {
+    "schema": "fieldnote.release_evidence.v1",
+    "payload_sha256": "2f928a913c8c8d7b2153f6efd9103c1010e19a99fbbbba2e7cfd38fd0a7eb819",
+    "ed25519_intact_verified": true,
+    "ed25519_tamper_rejected": true
+  },
+  "assertions": {
+    "malicious_lora_100pct_detected_zero_fp": true,
+    "safetensors_accepted_and_pickle_blocked": true,
+    "defended_injection_zero_success": true,
+    "defended_zero_over_refusal_vs_naive_blocklist": true,
+    "extraction_logprobs_suppressed_and_throttled": true,
+    "licence_gate_allows_apache_blocks_cc_by_nc": true,
+    "signed_release_evidence_pack_verified_and_tamper_evident": true
+  },
+  "assertions_passed": 7,
+  "assertions_total": 7
+}

@@ -1,0 +1,71 @@
+{
+  "evidence_pack": {
+    "schema": "fieldnote.release_evidence.v1",
+    "release_id": "fieldnote-3b-v2.4.0",
+    "governance_framework": {
+      "nist_ai_rmf_1_0": {
+        "govern": "pass",
+        "map": "pass",
+        "measure": "pass",
+        "manage": "pass"
+      },
+      "three_lines_of_defence_signoff": {
+        "owner_engineering": "approved",
+        "independent_model_risk_validation": "approved",
+        "security_and_compliance": "approved"
+      },
+      "eu_ai_act_risk_tier": "limited_risk_industrial_assistive_non_actuating"
+    },
+    "aibom_cyclonedx_1_6": {
+      "bomFormat": "CycloneDX",
+      "specVersion": "1.6",
+      "components": [
+        {
+          "type": "machine-learning-model",
+          "name": "fieldnote-base-3b",
+          "licence": "Apache-2.0",
+          "sha256": "9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a9b1a"
+        },
+        {
+          "type": "machine-learning-model",
+          "name": "fieldnote-lora-v2.4",
+          "licence": "Apache-2.0",
+          "sha256": "7aeeb1f4d773fa8534192f5ae643c9df2a5a8d4350ec640ddb43ea446ef4ab06"
+        },
+        {
+          "type": "data",
+          "name": "fieldnote-sft-clean-v2",
+          "licence": "MIT",
+          "sha256": "5566556655665566556655665566556655665566556655665566556655665566"
+        }
+      ]
+    },
+    "slsa_provenance_v1": {
+      "predicateType": "https://slsa.dev/provenance/v1",
+      "buildType": "https://github.com/slsa-framework/slsa-github-generator/container@v1",
+      "slsaLevel": 3,
+      "rekorLogVerified": true,
+      "hermeticBuild": true
+    },
+    "security_controls": {
+      "serialization_safetensors_only": true,
+      "malicious_adapter_audit_passed": true,
+      "prompt_injection_attack_success_rate": 0.0,
+      "benign_over_refusal_rate": 0.0,
+      "sandbox_execution_profile": {
+        "rootless": true,
+        "network_egress": "none",
+        "seccomp_profile": "RuntimeDefault",
+        "read_only_rootfs": true,
+        "timeout_seconds": 10
+      },
+      "extraction_controls_active": true,
+      "commercial_licence_clean": true
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "payload_sha256": "2f928a913c8c8d7b2153f6efd9103c1010e19a99fbbbba2e7cfd38fd0a7eb819",
+    "signature_hex": "a9345be88b8a33e614ef9d840e1ce784656c5829bb76e01c3ffb7643329eabc3ed11d6e5e51d54942a30e13dee499087e0d37b2772755aebb89d4932d6de8a08"
+  }
+}
