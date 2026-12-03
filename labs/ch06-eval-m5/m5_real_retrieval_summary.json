@@ -1,0 +1,44 @@
+{
+  "lab": "50-B",
+  "device": "mps",
+  "bi_encoder": "BAAI/bge-small-en-v1.5",
+  "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "n_docs": 36,
+  "n_queries": 36,
+  "bm25": {
+    "recall_at_1": 0.9167,
+    "recall_at_3": 0.9722,
+    "mrr_at_10": 0.9398,
+    "ndcg_at_5": 0.9481,
+    "mean_query_ms": 0.15
+  },
+  "dense_bge_small": {
+    "recall_at_1": 0.8889,
+    "recall_at_3": 0.9167,
+    "mrr_at_10": 0.9147,
+    "ndcg_at_5": 0.9064,
+    "mean_query_ms": 14.47
+  },
+  "hybrid_rrf": {
+    "recall_at_1": 0.9167,
+    "recall_at_3": 0.9722,
+    "mrr_at_10": 0.9484,
+    "ndcg_at_5": 0.9517,
+    "mean_query_ms": 14.62
+  },
+  "hybrid_plus_rerank": {
+    "recall_at_1": 0.9444,
+    "recall_at_3": 0.9722,
+    "mrr_at_10": 0.9653,
+    "ndcg_at_5": 0.9739,
+    "mean_query_ms": 23.09
+  },
+  "assertions": {
+    "real_bi_encoder_and_cross_encoder_executed": true,
+    "hybrid_rrf_ge_bm25_mrr": true,
+    "hybrid_plus_rerank_best_or_tied_mrr": true,
+    "hybrid_plus_rerank_recall3_ge_095": true
+  },
+  "assertions_passed": 4,
+  "assertions_total": 4
+}

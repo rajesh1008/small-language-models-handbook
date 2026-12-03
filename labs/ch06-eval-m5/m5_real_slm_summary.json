@@ -1,0 +1,446 @@
+{
+  "lab": "10-G & 54-C",
+  "hardware": "Apple Silicon M5 (arm64, Metal 4 GPU, 24 GB unified memory, MLX 0.32.2)",
+  "wall_seconds": 14.2,
+  "models": {
+    "qwen25_05b_fp16": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "load_seconds": 0.88,
+      "peak_gpu_memory_mb": 1110.5,
+      "n_tickets": 60,
+      "accuracy": 0.3167,
+      "accuracy_ci95": [
+        0.2,
+        0.4333
+      ],
+      "ece_raw": 0.3067,
+      "optimal_temperature": 5.0,
+      "ece_temp_scaled": 0.0512,
+      "ttft_p50_ms": 19.18,
+      "ttft_p95_ms": 22.5,
+      "decode_tok_per_s": 60.8,
+      "subgroups": {
+        "standard": {
+          "n": 15,
+          "accuracy": 0.3333,
+          "ci95": [
+            0.1333,
+            0.6
+          ]
+        },
+        "colloquial": {
+          "n": 15,
+          "accuracy": 0.4,
+          "ci95": [
+            0.1333,
+            0.6667
+          ]
+        },
+        "esl": {
+          "n": 15,
+          "accuracy": 0.2,
+          "ci95": [
+            0.0,
+            0.4
+          ]
+        },
+        "shorthand": {
+          "n": 15,
+          "accuracy": 0.3333,
+          "ci95": [
+            0.1333,
+            0.6
+          ]
+        }
+      },
+      "fairness_max_min_gap": 0.2
+    },
+    "qwen25_05b_4bit": {
+      "model_id": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+      "load_seconds": 0.53,
+      "peak_gpu_memory_mb": 460.1,
+      "n_tickets": 60,
+      "accuracy": 0.2333,
+      "accuracy_ci95": [
+        0.1333,
+        0.3337
+      ],
+      "ece_raw": 0.3464,
+      "optimal_temperature": 3.25,
+      "ece_temp_scaled": 0.1397,
+      "ttft_p50_ms": 12.42,
+      "ttft_p95_ms": 13.56,
+      "decode_tok_per_s": 203.1,
+      "subgroups": {
+        "standard": {
+          "n": 15,
+          "accuracy": 0.1333,
+          "ci95": [
+            0.0,
+            0.3333
+          ]
+        },
+        "colloquial": {
+          "n": 15,
+          "accuracy": 0.4,
+          "ci95": [
+            0.1333,
+            0.6667
+          ]
+        },
+        "esl": {
+          "n": 15,
+          "accuracy": 0.2667,
+          "ci95": [
+            0.0667,
+            0.5333
+          ]
+        },
+        "shorthand": {
+          "n": 15,
+          "accuracy": 0.1333,
+          "ci95": [
+            0.0,
+            0.3333
+          ]
+        }
+      },
+      "fairness_max_min_gap": 0.2667,
+      "multilingual_accuracy": {
+        "EN": {
+          "n": 4,
+          "accuracy": 0.5
+        },
+        "ES": {
+          "n": 4,
+          "accuracy": 0.75
+        },
+        "FR": {
+          "n": 4,
+          "accuracy": 0.5
+        },
+        "DE": {
+          "n": 4,
+          "accuracy": 0.25
+        }
+      },
+      "token_fertility": {
+        "EN": {
+          "words": 11,
+          "tokens": 13,
+          "tokens_per_word": 1.18
+        },
+        "ES": {
+          "words": 13,
+          "tokens": 23,
+          "tokens_per_word": 1.77
+        },
+        "FR": {
+          "words": 12,
+          "tokens": 22,
+          "tokens_per_word": 1.83
+        },
+        "DE": {
+          "words": 8,
+          "tokens": 23,
+          "tokens_per_word": 2.88
+        },
+        "HI": {
+          "words": 13,
+          "tokens": 69,
+          "tokens_per_word": 5.31
+        },
+        "SW": {
+          "words": 16,
+          "tokens": 38,
+          "tokens_per_word": 2.38
+        }
+      }
+    },
+    "qwen25_3b_4bit": {
+      "model_id": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+      "load_seconds": 0.88,
+      "peak_gpu_memory_mb": 1964.6,
+      "n_tickets": 60,
+      "accuracy": 0.8667,
+      "accuracy_ci95": [
+        0.7833,
+        0.95
+      ],
+      "ece_raw": 0.1314,
+      "optimal_temperature": 4.35,
+      "ece_temp_scaled": 0.0412,
+      "ttft_p50_ms": 65.89,
+      "ttft_p95_ms": 71.33,
+      "decode_tok_per_s": 33.6,
+      "subgroups": {
+        "standard": {
+          "n": 15,
+          "accuracy": 0.9333,
+          "ci95": [
+            0.8,
+            1.0
+          ]
+        },
+        "colloquial": {
+          "n": 15,
+          "accuracy": 0.8667,
+          "ci95": [
+            0.6667,
+            1.0
+          ]
+        },
+        "esl": {
+          "n": 15,
+          "accuracy": 0.9333,
+          "ci95": [
+            0.8,
+            1.0
+          ]
+        },
+        "shorthand": {
+          "n": 15,
+          "accuracy": 0.7333,
+          "ci95": [
+            0.5333,
+            0.9333
+          ]
+        }
+      },
+      "fairness_max_min_gap": 0.2,
+      "multilingual_accuracy": {
+        "EN": {
+          "n": 4,
+          "accuracy": 0.75
+        },
+        "ES": {
+          "n": 4,
+          "accuracy": 1.0
+        },
+        "FR": {
+          "n": 4,
+          "accuracy": 1.0
+        },
+        "DE": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "token_fertility": {
+        "EN": {
+          "words": 11,
+          "tokens": 13,
+          "tokens_per_word": 1.18
+        },
+        "ES": {
+          "words": 13,
+          "tokens": 23,
+          "tokens_per_word": 1.77
+        },
+        "FR": {
+          "words": 12,
+          "tokens": 22,
+          "tokens_per_word": 1.83
+        },
+        "DE": {
+          "words": 8,
+          "tokens": 23,
+          "tokens_per_word": 2.88
+        },
+        "HI": {
+          "words": 13,
+          "tokens": 69,
+          "tokens_per_word": 5.31
+        },
+        "SW": {
+          "words": 16,
+          "tokens": 38,
+          "tokens_per_word": 2.38
+        }
+      },
+      "llm_as_judge_audit": {
+        "n_pairs": 12,
+        "accuracy_good_first": 0.25,
+        "accuracy_good_second": 1.0,
+        "order_swap_consistency": 0.25,
+        "position_1_preference_rate": 0.125
+      }
+    }
+  },
+  "quantisation_comparison_05b": {
+    "accuracy_delta_4bit_minus_fp16": -0.0834,
+    "memory_reduction_pct": 58.6,
+    "mcnemar_fp16_right_q4_wrong": 17,
+    "mcnemar_q4_right_fp16_wrong": 12
+  },
+  "sample_size_certification": {
+    "hoeffding_n_eps005_delta005": 738,
+    "hoeffding_n_eps002_delta005": 4612,
+    "note": "Exact Clopper-Pearson 95% upper bounds reported alongside empirical accepted risk on n=60 M5 slice; enterprise SLA certification at eps<=0.02 requires n>=4,612 labelled samples per Hoeffding."
+  },
+  "routing_sweep_05b_to_3b_negative_control": [
+    {
+      "tau": 0.4,
+      "coverage": 0.1833,
+      "escalation_rate": 0.8167,
+      "n_accepted": 11,
+      "accepted_errors": 7,
+      "empirical_accepted_risk": 0.6364,
+      "clopper_pearson_95_upper_risk": 0.8649,
+      "cascade_accuracy": 0.75,
+      "mean_latency_ms": 67.43,
+      "rel_energy_per_correct_task": 7.867
+    },
+    {
+      "tau": 0.55,
+      "coverage": 0.0333,
+      "escalation_rate": 0.9667,
+      "n_accepted": 2,
+      "accepted_errors": 1,
+      "empirical_accepted_risk": 0.5,
+      "clopper_pearson_95_upper_risk": 0.9747,
+      "cascade_accuracy": 0.85,
+      "mean_latency_ms": 77.2,
+      "rel_energy_per_correct_task": 8.0
+    },
+    {
+      "tau": 0.65,
+      "coverage": 0.0,
+      "escalation_rate": 1.0,
+      "n_accepted": 0,
+      "accepted_errors": 0,
+      "empirical_accepted_risk": 0.0,
+      "clopper_pearson_95_upper_risk": 1.0,
+      "cascade_accuracy": 0.8667,
+      "mean_latency_ms": 79.58,
+      "rel_energy_per_correct_task": 8.077
+    },
+    {
+      "tau": 0.75,
+      "coverage": 0.0,
+      "escalation_rate": 1.0,
+      "n_accepted": 0,
+      "accepted_errors": 0,
+      "empirical_accepted_risk": 0.0,
+      "clopper_pearson_95_upper_risk": 1.0,
+      "cascade_accuracy": 0.8667,
+      "mean_latency_ms": 79.58,
+      "rel_energy_per_correct_task": 8.077
+    },
+    {
+      "tau": 0.85,
+      "coverage": 0.0,
+      "escalation_rate": 1.0,
+      "n_accepted": 0,
+      "accepted_errors": 0,
+      "empirical_accepted_risk": 0.0,
+      "clopper_pearson_95_upper_risk": 1.0,
+      "cascade_accuracy": 0.8667,
+      "mean_latency_ms": 79.58,
+      "rel_energy_per_correct_task": 8.077
+    },
+    {
+      "tau": 0.92,
+      "coverage": 0.0,
+      "escalation_rate": 1.0,
+      "n_accepted": 0,
+      "accepted_errors": 0,
+      "empirical_accepted_risk": 0.0,
+      "clopper_pearson_95_upper_risk": 1.0,
+      "cascade_accuracy": 0.8667,
+      "mean_latency_ms": 79.58,
+      "rel_energy_per_correct_task": 8.077
+    }
+  ],
+  "routing_selected_05b_to_3b": {
+    "tau": 0.55,
+    "coverage": 0.0333,
+    "escalation_rate": 0.9667,
+    "n_accepted": 2,
+    "accepted_errors": 1,
+    "empirical_accepted_risk": 0.5,
+    "clopper_pearson_95_upper_risk": 0.9747,
+    "cascade_accuracy": 0.85,
+    "mean_latency_ms": 77.2,
+    "rel_energy_per_correct_task": 8.0
+  },
+  "routing_sweep_3b_to_frontier": [
+    {
+      "tau": 0.5,
+      "coverage": 1.0,
+      "escalation_rate": 0.0,
+      "n_accepted": 60,
+      "accepted_errors": 8,
+      "empirical_accepted_risk": 0.1333,
+      "clopper_pearson_95_upper_risk": 0.2277,
+      "cascade_accuracy": 0.8667,
+      "rel_cost_vs_frontier_only": 0.113
+    },
+    {
+      "tau": 0.65,
+      "coverage": 0.95,
+      "escalation_rate": 0.05,
+      "n_accepted": 57,
+      "accepted_errors": 5,
+      "empirical_accepted_risk": 0.0877,
+      "clopper_pearson_95_upper_risk": 0.1756,
+      "cascade_accuracy": 0.9157,
+      "rel_cost_vs_frontier_only": 0.161
+    },
+    {
+      "tau": 0.75,
+      "coverage": 0.9,
+      "escalation_rate": 0.1,
+      "n_accepted": 54,
+      "accepted_errors": 5,
+      "empirical_accepted_risk": 0.0926,
+      "clopper_pearson_95_upper_risk": 0.1849,
+      "cascade_accuracy": 0.9147,
+      "rel_cost_vs_frontier_only": 0.214
+    },
+    {
+      "tau": 0.85,
+      "coverage": 0.7833,
+      "escalation_rate": 0.2167,
+      "n_accepted": 47,
+      "accepted_errors": 3,
+      "empirical_accepted_risk": 0.0638,
+      "clopper_pearson_95_upper_risk": 0.1568,
+      "cascade_accuracy": 0.9457,
+      "rel_cost_vs_frontier_only": 0.328
+    },
+    {
+      "tau": 0.9,
+      "coverage": 0.5667,
+      "escalation_rate": 0.4333,
+      "n_accepted": 34,
+      "accepted_errors": 2,
+      "empirical_accepted_risk": 0.0588,
+      "clopper_pearson_95_upper_risk": 0.1738,
+      "cascade_accuracy": 0.958,
+      "rel_cost_vs_frontier_only": 0.546
+    }
+  ],
+  "routing_selected_3b_to_frontier_tau075": {
+    "tau": 0.75,
+    "coverage": 0.9,
+    "escalation_rate": 0.1,
+    "n_accepted": 54,
+    "accepted_errors": 5,
+    "empirical_accepted_risk": 0.0926,
+    "clopper_pearson_95_upper_risk": 0.1849,
+    "cascade_accuracy": 0.9147,
+    "rel_cost_vs_frontier_only": 0.214
+  },
+  "assertions": {
+    "real_m5_three_models_executed": true,
+    "q4_uses_less_memory_than_fp16": true,
+    "larger_3b_beats_05b_accuracy": true,
+    "temp_scaling_improves_or_matches_ece": true,
+    "zero_shot_05b_negative_control_below_breakeven": true,
+    "calibrated_3b_routing_cuts_frontier_cost_over_50pct": true,
+    "low_resource_fertility_exceeds_english": true
+  },
+  "assertions_passed": 7,
+  "assertions_total": 7
+}
