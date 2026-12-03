@@ -1,0 +1,175 @@
+{
+  "hardware": {
+    "machine": "arm64",
+    "macos": "26.6.2",
+    "torch": "2.15.0",
+    "mlx": "0.32.5"
+  },
+  "roofline_gemm": [
+    {
+      "M": 1,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 1.0,
+      "mps_ms": 0.0692,
+      "mps_tflops": 0.121,
+      "mps_bw_gbs": 121.3,
+      "mlx_ms": 0.2601,
+      "mlx_tflops": 0.032,
+      "mlx_bw_gbs": 32.3
+    },
+    {
+      "M": 4,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 3.98,
+      "mps_ms": 0.1239,
+      "mps_tflops": 0.271,
+      "mps_bw_gbs": 68.0,
+      "mlx_ms": 0.2983,
+      "mlx_tflops": 0.112,
+      "mlx_bw_gbs": 28.2
+    },
+    {
+      "M": 16,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 15.75,
+      "mps_ms": 0.1078,
+      "mps_tflops": 1.245,
+      "mps_bw_gbs": 79.0,
+      "mlx_ms": 0.2955,
+      "mlx_tflops": 0.454,
+      "mlx_bw_gbs": 28.8
+    },
+    {
+      "M": 64,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 60.24,
+      "mps_ms": 0.1146,
+      "mps_tflops": 4.684,
+      "mps_bw_gbs": 77.8,
+      "mlx_ms": 0.2859,
+      "mlx_tflops": 1.878,
+      "mlx_bw_gbs": 31.2
+    },
+    {
+      "M": 256,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 204.8,
+      "mps_ms": 0.1783,
+      "mps_tflops": 12.044,
+      "mps_bw_gbs": 58.8,
+      "mlx_ms": 0.377,
+      "mlx_tflops": 5.696,
+      "mlx_bw_gbs": 27.8
+    },
+    {
+      "M": 512,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 341.33,
+      "mps_ms": 0.3657,
+      "mps_tflops": 11.744,
+      "mps_bw_gbs": 34.4,
+      "mlx_ms": 0.4906,
+      "mlx_tflops": 8.754,
+      "mlx_bw_gbs": 25.6
+    },
+    {
+      "M": 1024,
+      "K": 2048,
+      "N": 2048,
+      "arithmetic_intensity_flops_per_byte": 512.0,
+      "mps_ms": 0.7159,
+      "mps_tflops": 12.0,
+      "mps_bw_gbs": 23.4,
+      "mlx_ms": 1.0898,
+      "mlx_tflops": 7.882,
+      "mlx_bw_gbs": 15.4
+    }
+  ],
+  "fusion_and_attention": {
+    "rmsnorm": {
+      "shape": [
+        8,
+        512,
+        1024
+      ],
+      "unfused_mps_ms": 1.7382,
+      "fused_mlx_ms": 0.3509,
+      "speedup_x": 4.95,
+      "max_abs_err_mps": 0.00484,
+      "max_abs_err_mlx": 0.00362
+    },
+    "attention": [
+      {
+        "seq_len": 256,
+        "naive_ms": 0.261,
+        "sdpa_ms": 0.037,
+        "speedup_x": 7.02,
+        "max_abs_diff_fp16": 0.00195
+      },
+      {
+        "seq_len": 512,
+        "naive_ms": 1.659,
+        "sdpa_ms": 0.1,
+        "speedup_x": 16.67,
+        "max_abs_diff_fp16": 0.00195
+      },
+      {
+        "seq_len": 1024,
+        "naive_ms": 7.145,
+        "sdpa_ms": 0.36,
+        "speedup_x": 19.86,
+        "max_abs_diff_fp16": 0.00195
+      }
+    ]
+  },
+  "real_slm_prefill_decode": {
+    "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "prompt_tokens": 176,
+    "gen_tokens": 32,
+    "runs": {
+      "cpu_kv_on": {
+        "dtype": "float32",
+        "ttft_cold_ms": 133.8,
+        "ttft_ms": 82.0,
+        "itl_p50_ms": 16.98,
+        "itl_p95_ms": 19.03,
+        "itl_p99_ms": 19.19,
+        "decode_tok_per_s": 58.4
+      },
+      "mps_kv_on": {
+        "dtype": "float16",
+        "ttft_cold_ms": 39.98,
+        "ttft_ms": 28.06,
+        "itl_p50_ms": 14.99,
+        "itl_p95_ms": 22.75,
+        "itl_p99_ms": 24.01,
+        "decode_tok_per_s": 65.5
+      },
+      "mps_kv_off": {
+        "dtype": "float16",
+        "ttft_cold_ms": 21.32,
+        "ttft_ms": 18.87,
+        "itl_p50_ms": 19.88,
+        "itl_p95_ms": 21.71,
+        "itl_p99_ms": 22.32,
+        "decode_tok_per_s": 50.5
+      }
+    }
+  },
+  "assertions": {
+    "prefill_higher_tflops_than_decode_gemv": true,
+    "fused_rmsnorm_numerically_accurate": true,
+    "fused_rmsnorm_faster_than_unfused": true,
+    "sdpa_faster_than_naive_at_1024": true,
+    "sdpa_matches_naive_numerically": true,
+    "kv_cache_speeds_up_decode": true,
+    "mps_faster_than_cpu_prefill": true
+  },
+  "n_assertions_passed": 7
+}
