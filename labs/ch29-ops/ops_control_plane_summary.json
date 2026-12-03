@@ -1,0 +1,204 @@
+{
+  "lab": "58-B",
+  "execution_mode": "CPU deterministic control-plane verification + static KServe/Ray/OTel/Prometheus manifest validation; live cluster apply is reader-run",
+  "registry": {
+    "incomplete_bundle_result": "model_card incomplete: missing ['evaluation_slices', 'known_limitations', 'licence', 'out_of_scope_uses', 'owner_team', 'quantisation_format', 'system_boundaries']",
+    "complete_bundle_result": "promoted v2.4.0 staging->canary",
+    "complete_bundle_digest": "ccb5c73132f9ac9693100f3e814e3b1372dcb83014fdfc09789dcde3ee342937"
+  },
+  "manifests": {
+    "kserve_checks": {
+      "image_digest_pinned": true,
+      "non_root_readonly_fs": true,
+      "probes_configured": true,
+      "mig_gpu_requested": true,
+      "resource_quota_present": true,
+      "vram_fits_mig_budget": true
+    },
+    "ray_checks": {
+      "autoscaling_bounds_valid": true,
+      "scale_down_hysteresis": true,
+      "graceful_drain_configured": true,
+      "fractional_gpu_declared": true
+    },
+    "observability_checks": {
+      "otel_deletes_prompt_and_completion": true,
+      "otel_scrubs_pii": true,
+      "otel_pii_scrub_in_both_pipelines": true,
+      "prometheus_burn_rate_and_kv_alerts": true
+    },
+    "estimated_mig_vram_gib": 6.74,
+    "mig_budget_gib": 8.5,
+    "all_passed": true
+  },
+  "otel_audit": {
+    "n_spans_audited": 200,
+    "pii_leaks_detected": 0,
+    "ttft_p50_ms": 147.0,
+    "ttft_p95_ms": 217.3,
+    "kv_cache_p95_util": 0.787
+  },
+  "canary_healthy": {
+    "scenario": "healthy_canary",
+    "slo_error_target": 0.005,
+    "fast_burn_threshold": 14.4,
+    "final_active_version": "v2.4.0-canary",
+    "rolled_back": false,
+    "rollback_window_idx": null,
+    "max_canary_traffic_before_halt_pct": 100,
+    "peak_burn_rate": 0.55,
+    "burn_trace": [
+      0.43,
+      0.55,
+      0.39,
+      0.31,
+      0.33,
+      0.31,
+      0.26,
+      0.27,
+      0.36,
+      0.34,
+      0.37,
+      0.38
+    ],
+    "ttft_p95_trace": [
+      198.8,
+      231.6,
+      219.9,
+      200.0,
+      221.2,
+      233.7,
+      198.7,
+      224.6,
+      211.2,
+      218.7,
+      199.4,
+      203.7
+    ],
+    "traffic_trace": [
+      5,
+      5,
+      10,
+      10,
+      25,
+      25,
+      50,
+      50,
+      100,
+      100,
+      100,
+      100
+    ]
+  },
+  "canary_regressed": {
+    "scenario": "regressed_canary",
+    "slo_error_target": 0.005,
+    "fast_burn_threshold": 14.4,
+    "final_active_version": "v2.3.1-pinned",
+    "rolled_back": true,
+    "rollback_window_idx": 2,
+    "max_canary_traffic_before_halt_pct": 10,
+    "peak_burn_rate": 19.48,
+    "burn_trace": [
+      0.43,
+      0.55,
+      19.48,
+      0.26,
+      0.29,
+      0.26,
+      0.22,
+      0.23,
+      0.31,
+      0.3,
+      0.32,
+      0.33
+    ],
+    "ttft_p95_trace": [
+      198.8,
+      231.6,
+      483.0,
+      201.7,
+      215.8,
+      224.1,
+      200.8,
+      218.1,
+      209.2,
+      214.1,
+      201.2,
+      204.1
+    ],
+    "traffic_trace": [
+      5,
+      5,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "shadow": {
+    "n_mirrored_requests": 300,
+    "schema_parity_rate": 0.9867,
+    "candidate_shadow_errors": 1,
+    "user_impact_from_candidate_errors": 0,
+    "baseline_errors": 3
+  },
+  "finops": {
+    "cluster_monthly_usd": 1680.0,
+    "total_allocated_local_usd": 1680.0,
+    "used_gpu_hours": 2400.0,
+    "idle_gpu_hours": 520.0,
+    "idle_overhead_pct": 17.8,
+    "tenants": [
+      {
+        "tenant": "field-support",
+        "requests": 420000,
+        "gpu_hours": 1480.0,
+        "local_infra_usd": 1036.0,
+        "escalation_usd": 232.05,
+        "total_usd": 1268.05,
+        "cost_per_1k_successful_tasks_usd": 3.138,
+        "within_budget_cap": true
+      },
+      {
+        "tenant": "compliance-audit",
+        "requests": 95000,
+        "gpu_hours": 510.0,
+        "local_infra_usd": 357.0,
+        "escalation_usd": 113.05,
+        "total_usd": 470.05,
+        "cost_per_1k_successful_tasks_usd": 5.236,
+        "within_budget_cap": true
+      },
+      {
+        "tenant": "parts-triage",
+        "requests": 260000,
+        "gpu_hours": 410.0,
+        "local_infra_usd": 287.0,
+        "escalation_usd": 55.25,
+        "total_usd": 342.25,
+        "cost_per_1k_successful_tasks_usd": 1.342,
+        "within_budget_cap": true
+      }
+    ],
+    "accounting_reconciles_exact": true
+  },
+  "assertions": {
+    "incomplete_model_card_blocked": true,
+    "complete_model_card_promoted": true,
+    "all_k8s_kserve_ray_otel_manifests_valid": true,
+    "otel_zero_pii_leaks": true,
+    "healthy_canary_reaches_100pct": true,
+    "regressed_canary_fast_burn_rollback": true,
+    "shadow_zero_user_impact": true,
+    "finops_exact_cluster_reconciliation": true
+  },
+  "assertions_passed": 8,
+  "assertions_total": 8
+}

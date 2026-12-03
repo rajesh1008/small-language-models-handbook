@@ -1,0 +1,90 @@
+apiVersion: serving.kserve.io/v1beta1
+kind: InferenceService
+metadata:
+  name: fieldnote-slm-3b
+  namespace: slm-prod
+  annotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "8000"
+    prometheus.io/path: "/metrics"
+    slm.handbook/model-card-sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    slm.handbook/release-tier: "canary"
+spec:
+  predictor:
+    canaryTrafficPercent: 10
+    minReplicas: 2
+    maxReplicas: 8
+    scaleTarget: 24
+    scaleMetric: concurrency
+    timeout: 30
+    nodeSelector:
+      nvidia.com/mig.config: "all-1g.10gb"
+    tolerations:
+      - key: "nvidia.com/gpu"
+        operator: "Exists"
+        effect: "NoSchedule"
+    containers:
+      - name: kserve-container
+        image: ghcr.io/fieldnote-ai/slm-runtime@sha256:4a7f2c91b8e3d650c12f8a3e7b90d4c2156e8f9a0b1c2d3e4f5a6b7c8d9e0f1a
+        imagePullPolicy: IfNotPresent
+        ports:
+          - containerPort: 8000
+            name: http1
+            protocol: TCP
+        env:
+          - name: MODEL_DIGEST_SHA256
+            value: "9b1a2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef"
+          - name: CHAT_TEMPLATE_SHA256
+            value: "11223344556677889900aabbccddeeff11223344556677889900aabbccddeeff"
+          - name: MAX_MODEL_LEN
+            value: "4096"
+          - name: GPU_MEMORY_UTILIZATION
+            value: "0.85"
+          - name: OTEL_EXPORTER_OTLP_ENDPOINT
+            value: "http://otel-collector.observability.svc:4317"
+        resources:
+          requests:
+            cpu: "4"
+            memory: "12Gi"
+            nvidia.com/mig-1g.10gb: "1"
+          limits:
+            cpu: "8"
+            memory: "16Gi"
+            nvidia.com/mig-1g.10gb: "1"
+        securityContext:
+          allowPrivilegeEscalation: false
+          runAsNonRoot: true
+          runAsUser: 10001
+          readOnlyRootFilesystem: true
+          capabilities:
+            drop: ["ALL"]
+        startupProbe:
+          httpGet:
+            path: /health/startup
+            port: 8000
+          failureThreshold: 30
+          periodSeconds: 5
+        readinessProbe:
+          httpGet:
+            path: /health/ready
+            port: 8000
+          periodSeconds: 5
+          timeoutSeconds: 2
+        livenessProbe:
+          httpGet:
+            path: /health/live
+            port: 8000
+          periodSeconds: 15
+          timeoutSeconds: 3
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: tenant-field-support-quota
+  namespace: slm-prod
+spec:
+  hard:
+    requests.nvidia.com/mig-1g.10gb: "8"
+    limits.nvidia.com/mig-1g.10gb: "8"
+    requests.memory: "128Gi"
+    pods: "16"

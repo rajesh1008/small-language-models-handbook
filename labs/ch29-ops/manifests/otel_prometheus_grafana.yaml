@@ -1,0 +1,86 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+      http:
+        endpoint: 0.0.0.0:4318
+
+processors:
+  attributes/pii_scrub:
+    actions:
+      - key: gen_ai.prompt
+        action: delete
+      - key: gen_ai.completion
+        action: delete
+      - key: user.email
+        action: delete
+      - key: customer.phone
+        action: delete
+      - key: tenant.id
+        action: hash
+  batch:
+    timeout: 5s
+    send_batch_size: 512
+
+exporters:
+  prometheus:
+    endpoint: "0.0.0.0:9464"
+    namespace: "fieldnote_slm"
+    resource_to_telemetry_conversion:
+      enabled: true
+  otlp/tempo:
+    endpoint: "tempo.observability.svc:4317"
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [attributes/pii_scrub, batch]
+      exporters: [otlp/tempo]
+    metrics:
+      receivers: [otlp]
+      processors: [attributes/pii_scrub, batch]
+      exporters: [prometheus]
+---
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: fieldnote-slm-slo-alerts
+  namespace: observability
+spec:
+  groups:
+    - name: slm.slo.burnrate
+      interval: 30s
+      rules:
+        - alert: SLMErrorBudgetFastBurn
+          expr: |
+            (
+              sum(rate(fieldnote_slm_request_errors_total[5m])) / sum(rate(fieldnote_slm_requests_total[5m]))
+              > (14.4 * 0.005)
+            )
+            and
+            (
+              sum(rate(fieldnote_slm_request_errors_total[1h])) / sum(rate(fieldnote_slm_requests_total[1h]))
+              > (14.4 * 0.005)
+            )
+          for: 2m
+          labels:
+            severity: page
+            rollback_eligible: "true"
+          annotations:
+            summary: "Fast error-budget burn (>14.4x) on Fieldnote SLM; automatic canary halt"
+        - alert: SLMKVCacheSaturation
+          expr: histogram_quantile(0.95, sum(rate(fieldnote_slm_kv_cache_util_bucket[5m])) by (le)) > 0.90
+          for: 3m
+          labels:
+            severity: warning
+          annotations:
+            summary: "KV-cache utilisation p95 above 90%; scale out or shed non-critical traffic"
+        - alert: SLMTTFTP95Violation
+          expr: histogram_quantile(0.95, sum(rate(fieldnote_slm_ttft_seconds_bucket[5m])) by (le)) > 0.35
+          for: 5m
+          labels:
+            severity: page
+          annotations:
+            summary: "TTFT p95 breached 350 ms SLO for 5 minutes"
