@@ -1,0 +1,92 @@
+{
+  "lab": "59-C",
+  "sparrow_capstone": {
+    "config": {
+      "name": "sparrow-135m-research-v1",
+      "vocab_size": 32768,
+      "d_model": 768,
+      "n_layers": 18,
+      "n_heads": 12,
+      "n_kv_heads": 4,
+      "d_ff": 2048,
+      "context_len": 4096,
+      "tied_embeddings": true,
+      "norm": "RMSNorm",
+      "pos_encoding": "RoPE (theta=500000)"
+    },
+    "exact_parameter_count": 138440448,
+    "kv_bytes_per_token_fp16": 18432,
+    "kv_cache_4096_tokens_mib": 72.0,
+    "chinchilla_tokens_B": 2.77,
+    "slm_overtrained_tokens_B": 20.77,
+    "manifest_sha256": "963421eba5de4f3815d71be373807c85e9f8e2af38d8a440051c2280ebac8bd0",
+    "gates": {
+      "gqa_kv_compression_3x": true,
+      "param_count_in_135m_class": true,
+      "kv_cache_4k_under_80mib": true,
+      "overtrained_exceeds_chinchilla": true,
+      "reproducibility_manifest_hashed": true
+    },
+    "all_passed": true
+  },
+  "fieldnote_capstone": {
+    "stages": {
+      "stage1_edge_ota_signed": {
+        "ed25519_verified": true,
+        "deletion_denylist_checked": true,
+        "offline_webgpu_fallback_ready": true
+      },
+      "stage2_retrieval_and_context": {
+        "hybrid_bm25_dense_graphrag": true,
+        "context_tokens_used": 3840,
+        "context_budget_cap": 4096
+      },
+      "stage3_routing_and_constrained_mcp": {
+        "fsm_json_valid": true,
+        "local_slm_coverage": 0.855,
+        "frontier_escalation_rate": 0.145,
+        "abstention_on_unreadable_input": true
+      },
+      "stage4_security_and_privacy": {
+        "safetensors_only": true,
+        "malicious_lora_audit_passed": true,
+        "prompt_injection_asr": 0.0,
+        "benign_over_refusal_rate": 0.0,
+        "otel_pii_leaks": 0,
+        "gdpr_art17_tombstone_honoured": true
+      },
+      "stage5_durable_execution_and_hitl": {
+        "idempotency_key_enforced": true,
+        "checkpoint_crash_resume": true,
+        "lifo_saga_compensation": true,
+        "hitl_signed_token_over_5k": true
+      },
+      "stage6_slo_and_finops": {
+        "ttft_p95_ms": 217.3,
+        "slo_ttft_limit_ms": 350.0,
+        "fast_burn_auto_rollback_armed": true,
+        "cluster_finops_exact_reconciliation": true
+      },
+      "stage7_governance_evidence_pack": {
+        "schema": "fieldnote.release_evidence.v1",
+        "cyclonedx_aibom_present": true,
+        "slsa_level": 3,
+        "nist_ai_rmf_signed": true
+      }
+    },
+    "contract_sha256": "e00a92061bc2fb2e8e6a4c5ef9b1bcf8002051336270c586341ef684ce73ce3b",
+    "gates": {
+      "edge_ota_ready": true,
+      "context_within_4096": true,
+      "mcp_and_routing_valid": true,
+      "zero_injection_zero_pii_leak": true,
+      "durable_saga_and_hitl_enforced": true,
+      "slo_and_finops_green": true,
+      "capstone_contract_ed25519_verified": true
+    },
+    "all_passed": true
+  },
+  "all_passed": true,
+  "total_gates_passed": 12,
+  "total_gates": 12
+}
