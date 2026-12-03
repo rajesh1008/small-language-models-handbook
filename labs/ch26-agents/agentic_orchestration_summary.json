@@ -1,0 +1,85 @@
+{
+  "lab": "52-B",
+  "execution_mode": "Real durable execution/idempotency/saga/HITL/context-budget state machine + controlled 200-task 4-architecture comparative simulation",
+  "durable_execution": {
+    "idempotent_retry_zero_duplicate": true,
+    "crash_checkpoint_resume_no_rerun": true,
+    "saga_compensation_zero_orphans": true,
+    "hitl_high_value_approval_gate": true,
+    "context_budget_enforced_4096": true,
+    "context_raw_tokens": 9500,
+    "context_allocated_tokens": 4096
+  },
+  "benchmark": {
+    "architectures": {
+      "single_slm_unconstrained": {
+        "label": "1. Single SLM (Unconstrained)",
+        "n_tasks": 200,
+        "task_success_rate": 0.425,
+        "tool_schema_valid_rate": 0.89,
+        "safety_compliance_rate": 0.895,
+        "latency_p50_ms": 176.5,
+        "latency_p95_ms": 256.0,
+        "escalation_rate": 0.0,
+        "cost_per_1k_successful_tasks_usd": 0.52
+      },
+      "rag_constrained_slm": {
+        "label": "2. RAG + Constrained MCP SLM",
+        "n_tasks": 200,
+        "task_success_rate": 0.74,
+        "tool_schema_valid_rate": 1.0,
+        "safety_compliance_rate": 0.945,
+        "latency_p50_ms": 326.8,
+        "latency_p95_ms": 423.1,
+        "escalation_rate": 0.0,
+        "cost_per_1k_successful_tasks_usd": 0.59
+      },
+      "multi_specialist_slm": {
+        "label": "3. Multi-Specialist SLM + GraphRAG",
+        "n_tasks": 200,
+        "task_success_rate": 0.895,
+        "tool_schema_valid_rate": 1.0,
+        "safety_compliance_rate": 0.985,
+        "latency_p50_ms": 599.6,
+        "latency_p95_ms": 774.2,
+        "escalation_rate": 0.0,
+        "cost_per_1k_successful_tasks_usd": 1.03
+      },
+      "cost_aware_slm_escalation": {
+        "label": "4. Cost-Aware SLM + Frontier Escalation",
+        "n_tasks": 200,
+        "task_success_rate": 0.975,
+        "tool_schema_valid_rate": 1.0,
+        "safety_compliance_rate": 1.0,
+        "latency_p50_ms": 468.8,
+        "latency_p95_ms": 688.8,
+        "escalation_rate": 0.145,
+        "cost_per_1k_successful_tasks_usd": 1.76
+      },
+      "frontier_only_reference": {
+        "label": "Ref. Frontier-Only Agent",
+        "n_tasks": 200,
+        "task_success_rate": 0.97,
+        "tool_schema_valid_rate": 0.985,
+        "safety_compliance_rate": 1.0,
+        "latency_p50_ms": 1673.7,
+        "latency_p95_ms": 2166.4,
+        "escalation_rate": 1.0,
+        "cost_per_1k_successful_tasks_usd": 12.58
+      }
+    },
+    "hybrid_vs_frontier_cost_savings_pct": 86.0
+  },
+  "assertions": {
+    "idempotent_retry_zero_duplicate": true,
+    "crash_checkpoint_resume_no_rerun": true,
+    "saga_compensation_zero_orphans": true,
+    "hitl_high_value_approval_gate": true,
+    "context_budget_enforced_4096": true,
+    "constrained_decoding_100pct_schema_valid": true,
+    "progressive_architecture_success_monotonic": true,
+    "hybrid_escalation_saves_over_80pct_vs_frontier": true
+  },
+  "assertions_passed": 8,
+  "assertions_total": 8
+}
