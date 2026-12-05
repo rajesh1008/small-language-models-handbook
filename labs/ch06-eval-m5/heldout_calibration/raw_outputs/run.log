@@ -1,0 +1,13 @@
+>>> Qwen/Qwen2.5-0.5B-Instruct
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  80%|████████  | 8/10 [00:00<00:00, 29.09it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 29.70it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1447.24it/s]
+    done 0.9282174580148421 {'mlx.core.bfloat16': 494032768}
+>>> mlx-community/Qwen2.5-0.5B-Instruct-4bit
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files:  91%|█████████ | 10/11 [00:00<00:00, 36.17it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 35.98it/s]
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3879.22it/s]
+    done 0.5561912919802126 {'mlx.core.uint32': 61745152, 'mlx.core.float16': 15507840}
+>>> mlx-community/Qwen2.5-3B-Instruct-4bit
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files:  91%|█████████ | 10/11 [00:00<00:00, 38.11it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 38.97it/s]
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3147.83it/s]
+    done 1.0867882919847034 {'mlx.core.uint32': 385712128, 'mlx.core.float16': 96669696}

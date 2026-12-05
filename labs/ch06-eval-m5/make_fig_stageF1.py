@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Generate Figures fig10g1.png, fig54c1.png, and fig36_2.png from real Apple M5 measurements."""
+"""HISTORICAL: regenerates the original in-sample versions of Figures 10g.1, 54c.1 and 36.2.
+
+The book now uses the held-out figures written by heldout_calibration/make_figures.py.
+This script writes *_insample_historical.png|svg so it cannot overwrite them.
+"""
 import json
 from pathlib import Path
 
@@ -129,10 +133,10 @@ def make_fig10g1():
     ax.spines["right"].set_visible(False)
 
     fig.tight_layout(rect=[0.01, 0.01, 0.99, 0.94])
-    fig.savefig(LAB_DIR / "fig10g1.png", dpi=220, facecolor="white")
-    fig.savefig(LAB_DIR / "fig10g1.svg", facecolor="white")
+    fig.savefig(LAB_DIR / "fig10g1_insample_historical.png", dpi=220, facecolor="white")
+    fig.savefig(LAB_DIR / "fig10g1_insample_historical.svg", facecolor="white")
     plt.close(fig)
-    print("Saved fig10g1.png")
+    print("Saved fig10g1_insample_historical.png")
 
 
 def make_fig54c1():
@@ -211,10 +215,10 @@ def make_fig54c1():
     ax2.spines["right"].set_visible(False)
 
     fig.tight_layout(rect=[0.01, 0.01, 0.99, 0.92])
-    fig.savefig(LAB_DIR / "fig54c1.png", dpi=220, facecolor="white")
-    fig.savefig(LAB_DIR / "fig54c1.svg", facecolor="white")
+    fig.savefig(LAB_DIR / "fig54c1_insample_historical.png", dpi=220, facecolor="white")
+    fig.savefig(LAB_DIR / "fig54c1_insample_historical.svg", facecolor="white")
     plt.close(fig)
-    print("Saved fig54c1.png")
+    print("Saved fig54c1_insample_historical.png")
 
 
 def make_fig36_2():
@@ -256,10 +260,10 @@ def make_fig36_2():
             transform=ax.transAxes, ha="right", va="bottom", fontsize=7.5, color=SLATE, style="italic")
 
     fig.tight_layout()
-    fig.savefig(LAB_DIR / "fig36_2.png", dpi=220, facecolor="white")
-    fig.savefig(LAB_DIR / "fig36_2.svg", facecolor="white")
+    fig.savefig(LAB_DIR / "fig36_2_insample_historical.png", dpi=220, facecolor="white")
+    fig.savefig(LAB_DIR / "fig36_2_insample_historical.svg", facecolor="white")
     plt.close(fig)
-    print("Saved fig36_2.png")
+    print("Saved fig36_2_insample_historical.png")
 
 
 if __name__ == "__main__":

@@ -81,5 +81,9 @@
     "hybrid_escalation_saves_over_80pct_vs_frontier": true
   },
   "assertions_passed": 8,
-  "assertions_total": 8
+  "assertions_total": 8,
+  "evidence_classes": {
+    "durable_execution": "Measured component result: a deterministic, CPU-only state machine (idempotency, journaling, saga compensation, approval gate, context budget) on synthetic tasks. No language model was executed.",
+    "benchmark": "Analytical simulation: per-architecture success probabilities, latencies and per-task prices are fixed inputs, and outcomes are sampled from them. The escalation tier was given the same success probabilities as frontier-only, so \"matched quality\" and the 86.0% lower cost per success follow from the assumptions. They are not measured."
+  }
 }

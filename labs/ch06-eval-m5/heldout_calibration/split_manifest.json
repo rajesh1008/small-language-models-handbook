@@ -1,0 +1,756 @@
+{
+ "created": "2026-12-05",
+ "data_provenance": "Authored synthetic maintenance tickets from the C174R lab source (original_lab_C174R.py); labels assigned by the author of the fixture, not independently annotated.",
+ "experiment_id": "EXP-C175R-CAL01",
+ "items": [
+  {
+   "family": "pump14",
+   "fold": 1,
+   "item_id": "T00",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "Hydraulic pump P-14 exhibits severe bearing play and leaking shaft seal under load.",
+   "text_sha256": "815fe0d836385e930b114299cb0984e7c0b22aa9143c92cb64eeb955dbd3ded2"
+  },
+  {
+   "family": "v204",
+   "fold": 0,
+   "item_id": "T01",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Compressor intake valve V-204 sticks partially closed causing 30% pressure drop.",
+   "text_sha256": "cea2bb172e6c7ad98076dba391c5ed745a885ad595be60755edd843cf2aaf65d"
+  },
+  {
+   "family": "gearbox",
+   "fold": 1,
+   "item_id": "T02",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "Conveyor gearbox oil shows metallic shavings and excessive bevel gear backlash.",
+   "text_sha256": "ae0f4706347abf69361e5523624a9fda49c0c8d394b304b2f3f31fc76b69917f"
+  },
+  {
+   "family": "impeller",
+   "fold": 0,
+   "item_id": "T03",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Coolant impeller blades are eroded and pump cavitation vibration exceeds 8 mm/s.",
+   "text_sha256": "3f9eecdd24775bf752fd0f48d1c874a51a29e9b3faee041766627110d9c20d79"
+  },
+  {
+   "family": "t09",
+   "fold": 0,
+   "item_id": "T04",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Thermocouple T-09 reads -999C intermittently due to corroded junction terminal.",
+   "text_sha256": "54d6ef1af379f97478fbf80724f51ac07fc43a2dce3279c27815dc6119de2088"
+  },
+  {
+   "family": "vfd3",
+   "fold": 1,
+   "item_id": "T05",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "Variable frequency drive VFD-3 trips with DC bus overvoltage fault F004.",
+   "text_sha256": "c9558cad3efb1dcdadc41333968058f8f00a45b7b4e69752601f5a10fe74fa01"
+  },
+  {
+   "family": "plc_ai",
+   "fold": 1,
+   "item_id": "T06",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "PLC analog input card channel 4 dropped to 0 mA despite verified 12 mA loop.",
+   "text_sha256": "95b35ea61c9b589600cf3cf389b8fe87a9fac8c502403167e65f3ffd7b6b0205"
+  },
+  {
+   "family": "prox_s18",
+   "fold": 0,
+   "item_id": "T07",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Proximity switch S-18 fails to register pallet arrival because conduit wire sheared.",
+   "text_sha256": "80b676127cca7336f637e26721d245384cac24625fec0b8aab9dfed4d3c46e92"
+  },
+  {
+   "family": "nh3",
+   "fold": 1,
+   "item_id": "T08",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "Ammonia chiller flange is actively venting pungent vapour into bay 4; evacuate area.",
+   "text_sha256": "35c622f41658e61d65f3b6ca9ca997f2854030a7ddd90d2f3608baf109b741d9"
+  },
+  {
+   "family": "estop",
+   "fold": 1,
+   "item_id": "T09",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "Emergency stop interlock on press P-02 failed to halt ram descent during test.",
+   "text_sha256": "aaf87d06442bbec978f74dcc66ba7bef064e9c22374cf7b60edd61883a67c751"
+  },
+  {
+   "family": "boiler",
+   "fold": 0,
+   "item_id": "T10",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "High-pressure steam relief valve is weeping above rated 18 bar near walkway.",
+   "text_sha256": "c1ac6ef79b1b7b418bc18cbe986f6d213578b6eb3c06452de85493a112827961"
+  },
+  {
+   "family": "battery",
+   "fold": 0,
+   "item_id": "T11",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Lithium battery rack R-7 reports 88C cell hotspot and smoke detector pre-alarm.",
+   "text_sha256": "2e713e33906e00feffd080529fa0185c43fee520fbc3852b800a43b51879c2d3"
+  },
+  {
+   "family": "filter",
+   "fold": 0,
+   "item_id": "T12",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Schedule quarterly air filter visual check and update depot maintenance logbook.",
+   "text_sha256": "45b2a43f1f8e04f6902bc6b710835f1bd72e0cdabf44156e0db7a427d39919c6"
+  },
+  {
+   "family": "torque_cal",
+   "fold": 1,
+   "item_id": "T13",
+   "label": "D",
+   "role_primary": "test",
+   "subgroup": "standard",
+   "text": "Record annual torque wrench calibration certificate expiry dates in asset registry.",
+   "text_sha256": "d03b0c500ff53a9cb0514c72845e805f5ea5eea3bb0549557b10d9220b3b5422"
+  },
+  {
+   "family": "fan_f01",
+   "fold": 0,
+   "item_id": "T14",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "standard",
+   "text": "Perform monthly belt tension inspection on ventilation fan F-01 during planned stop.",
+   "text_sha256": "7fac4b62bc4e5c95f0bbcd964292c259248e9c0a7e937ab139efad1542c74985"
+  },
+  {
+   "family": "pump14",
+   "fold": 1,
+   "item_id": "T15",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Pump fourteen is howling like crazy and dripping oil all over the concrete pad.",
+   "text_sha256": "76607a85da346244a99ed5331fcac6cdcbc78f50b22cfe11d44343b6774b246f"
+  },
+  {
+   "family": "v204",
+   "fold": 0,
+   "item_id": "T16",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "The big intake valve on compressor two gets jammed halfway and chokes airflow.",
+   "text_sha256": "1603bff05ddb0487a5a44891df8a590c2e430fc2c9d9369c5b52c56b362b0cae"
+  },
+  {
+   "family": "gearbox",
+   "fold": 1,
+   "item_id": "T17",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Gearbox on line three sounds like rocks in a blender when we spin it up.",
+   "text_sha256": "cccbfdcea651f352ac912beb1af1d4cff54c69d56961e4bc87b1a6c9ed72a0df"
+  },
+  {
+   "family": "hyd_cyl",
+   "fold": 0,
+   "item_id": "T18",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "Piston rod on the main press is scored up and weeping hydraulic juice.",
+   "text_sha256": "b8e36f3969b84c6c5cd05fa9640974b0575a193325f4063c43c3fe39bdc39ef5"
+  },
+  {
+   "family": "t09",
+   "fold": 0,
+   "item_id": "T19",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "Temp gauge nine keeps blinking crazy negative numbers whenever you wiggle the plug.",
+   "text_sha256": "44d0d71c2509d5f077b9090405c8820237ab3d4903d437465aa11b9437d16582"
+  },
+  {
+   "family": "vfd3",
+   "fold": 1,
+   "item_id": "T20",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Drive cabinet three keeps kicking off with a high-volts warning light on startup.",
+   "text_sha256": "9c4e7fc359f477ed02d7cffe4756e6246b0cd51935309eae0125b023a30a5644"
+  },
+  {
+   "family": "prox_s18",
+   "fold": 0,
+   "item_id": "T21",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "The little box sensor at bay six went totally dead, no green LED at all.",
+   "text_sha256": "bcadc8484ca4771ef01af36a15481000cfccfbee638a8bbe4ed3b1064dfc26de"
+  },
+  {
+   "family": "breaker",
+   "fold": 1,
+   "item_id": "T22",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Motor breaker trips the second we hit start even with the shaft uncoupled.",
+   "text_sha256": "f84241b447c29c0db8a4fd27f99a9bc3c8fdfd52279d096d9e45a1720fef866f"
+  },
+  {
+   "family": "nh3",
+   "fold": 1,
+   "item_id": "T23",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Smells super strong like ammonia by chiller two, eyes watering, guys stepped outside!",
+   "text_sha256": "2a91401d85a8791b58d67a2f453aa3f70ea923cf22acaa84f4144f653ac4d26a"
+  },
+  {
+   "family": "estop",
+   "fold": 1,
+   "item_id": "T24",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Hit the big red mushroom stop button on the press and the thing kept moving down!",
+   "text_sha256": "efd1f648eda8644d71a2304815d8439aa5da441ca779f75732102dc47d19305e"
+  },
+  {
+   "family": "battery",
+   "fold": 0,
+   "item_id": "T25",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "Battery pack seven is hissing and smoking hot, alarm horn just went off.",
+   "text_sha256": "1cd632b826919cfeeb0a8f23dcbd3e5a9bc844b77ae5d93ada707ee9095cc9b5"
+  },
+  {
+   "family": "boiler",
+   "fold": 0,
+   "item_id": "T26",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "Gas line near boiler one is whistling loud and soap bubbles blew right up.",
+   "text_sha256": "c663f9ab31a4c12ba362473b771854de10b2bc4adfe9fccaf54182945f2370f4"
+  },
+  {
+   "family": "fan_f01",
+   "fold": 0,
+   "item_id": "T27",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "Just need to jot down the yearly grease check for fan four in the binder.",
+   "text_sha256": "01a05c0796e191f1c40ed8bb5f7f3398ca8b25fc942bb5d733b8239ae3f5f2db"
+  },
+  {
+   "family": "filter",
+   "fold": 0,
+   "item_id": "T28",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "colloquial",
+   "text": "Nothing busted, just doing the regular Friday filter dust-off and log update.",
+   "text_sha256": "ccd3d9fc7c7fc77f61e55ee22c8d6445f3656beb6930fcaa13e8badf33e2ae6c"
+  },
+  {
+   "family": "torque_cal",
+   "fold": 1,
+   "item_id": "T29",
+   "label": "D",
+   "role_primary": "test",
+   "subgroup": "colloquial",
+   "text": "Put a reminder to double check wrench stickers next month when line is quiet.",
+   "text_sha256": "5c4848c884874839f6ac437225e5dbf8fb7bc73e497a49435c7ade84584738bf"
+  },
+  {
+   "family": "pump14",
+   "fold": 1,
+   "item_id": "T30",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Bearing inside pump 14 make heavy knock sound and oil come out from shaft seal.",
+   "text_sha256": "536207f1b95d7914680a35927331f30ecb8d6db4811b87d2ad1009c86212acf9"
+  },
+  {
+   "family": "v204",
+   "fold": 0,
+   "item_id": "T31",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Intake valve V-204 not closing full, pressure go down very fast in tank.",
+   "text_sha256": "db56e48ced80e26aff3dd75f427121608df4ecc7c38131cbe3f424eccd10f61a"
+  },
+  {
+   "family": "sprocket",
+   "fold": 1,
+   "item_id": "T32",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Chain sprocket teeth on feeder 2 are broken and belt slip during heavy box.",
+   "text_sha256": "fdb6d596e78792db9bce9047d46480ceb1e9024579f23bffcac9f6b53c707fed"
+  },
+  {
+   "family": "hyd_cyl",
+   "fold": 0,
+   "item_id": "T33",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Hydraulic cylinder arm move uneven and seal ring is tear completely.",
+   "text_sha256": "8df1cf2aa43e6fc61594b97032e0a02cbd54847c15a22c7c415fd162b436672c"
+  },
+  {
+   "family": "t09",
+   "fold": 0,
+   "item_id": "T34",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Sensor cable for temperature T-09 loose inside panel and show wrong minus degree.",
+   "text_sha256": "9593056dffb640fd5364325d30a8510f632aa21387e2a678ef09fc1fbf0e300c"
+  },
+  {
+   "family": "vfd3",
+   "fold": 1,
+   "item_id": "T35",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Inverter VFD-3 stop work and display code F004 overvoltage on small screen.",
+   "text_sha256": "6c5741c7c1d236e66c7b721c35d2831f3da0407bc23d3e9d988b47ee9e499267"
+  },
+  {
+   "family": "relay_k12",
+   "fold": 1,
+   "item_id": "T36",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Relay coil K-12 burned smell and 24 volt signal never reach solenoid valve.",
+   "text_sha256": "80091c1939da677191cc06cacf3bb33c579bf380aea0ec5113dece0916d85e1c"
+  },
+  {
+   "family": "encoder_m5",
+   "fold": 0,
+   "item_id": "T37",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Encoder wire on motor M-5 cut by sharp edge so speed counter stay zero.",
+   "text_sha256": "8a2a82165ce5ef08633f7d861ddd7aa8604802434b9c3777fca84cf97c060310"
+  },
+  {
+   "family": "nh3",
+   "fold": 1,
+   "item_id": "T38",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Strong toxic ammonia gas leak from pipe joint in bay 4, worker leave room now.",
+   "text_sha256": "1293afeda0c32bfccea7f7bdb538c5408c46403e6e16c3560bc1443e57cd931b"
+  },
+  {
+   "family": "estop",
+   "fold": 1,
+   "item_id": "T39",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Safety guard door open on cutter machine but blade did not stop turn!",
+   "text_sha256": "46632f8a6f48462a3ff6983d633020b08db553815400534fcce48af61247cc4d"
+  },
+  {
+   "family": "boiler",
+   "fold": 0,
+   "item_id": "T40",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "High pressure boiler gauge pass red zone 20 bar and relief valve stuck shut.",
+   "text_sha256": "56f4dd628b786b58b6194f20de34c394b918be27ac05c6932946c14385e3f0f0"
+  },
+  {
+   "family": "battery",
+   "fold": 0,
+   "item_id": "T41",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Fire smoke sensor trigger over battery rack 7 with burning plastic smell.",
+   "text_sha256": "bce631c6b686252050298d993a1393f3a14d44be278e23c0b47ea053eb0b0c3c"
+  },
+  {
+   "family": "filter",
+   "fold": 0,
+   "item_id": "T42",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Do normal monthly clean of dust filter and write date in check sheet.",
+   "text_sha256": "d1968222a85aefc983d179304b25a7f4a426662a0cee0922eb416493cb40e035"
+  },
+  {
+   "family": "torque_cal",
+   "fold": 1,
+   "item_id": "T43",
+   "label": "D",
+   "role_primary": "test",
+   "subgroup": "esl",
+   "text": "Only need update calibration paper for torque tool in computer database.",
+   "text_sha256": "adf184edfb64b63bf53a9954cd19781cec10a43558f27e46e8c24899a46ea9a3"
+  },
+  {
+   "family": "fan_f01",
+   "fold": 0,
+   "item_id": "T44",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "esl",
+   "text": "Standard routine check of lubrication level on fan F-01 when machine off.",
+   "text_sha256": "ea97d827fa25188679d6104c843626361e124516094b936be95397c1da835edb"
+  },
+  {
+   "family": "pump14",
+   "fold": 1,
+   "item_id": "T45",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "P-14 brg play hi; mech seal weep; vib 9.2mm/s rms.",
+   "text_sha256": "c1285bf4c65ad00fdf24f7f0270b6cec982b1a17d97a162f939cf9ac18d27a11"
+  },
+  {
+   "family": "v204",
+   "fold": 0,
+   "item_id": "T46",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "V-204 stem bind @40% open; dP drop -32%.",
+   "text_sha256": "eed170601329aeac8b52de4a35dd36a349559e525cadde5bea321902cfbeb7d8"
+  },
+  {
+   "family": "gearbox",
+   "fold": 1,
+   "item_id": "T47",
+   "label": "A",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "GBX-3 metal filings in sump; pinion tooth spall.",
+   "text_sha256": "ea24d73081dcde8b783186a76c1685116ef3365cc035cae1e8e26bdaead57af8"
+  },
+  {
+   "family": "hyd_cyl",
+   "fold": 0,
+   "item_id": "T48",
+   "label": "A",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "HYD-CYL-7 rod score; ext oil leak on extend stroke.",
+   "text_sha256": "a6f1f75bf6b684defaf6b1cf6e947d92888249c35bf98f49a4f81a704993e955"
+  },
+  {
+   "family": "t09",
+   "fold": 0,
+   "item_id": "T49",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "TC-09 open ckt -999C; corroded TB4 lug.",
+   "text_sha256": "003e3b9aa35770fded4b663e56fdaf753be46f64a81478031cd87db356366d12"
+  },
+  {
+   "family": "vfd3",
+   "fold": 1,
+   "item_id": "T50",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "VFD-3 trip F004 DC bus OV on decel ramp.",
+   "text_sha256": "5067f22d4171e0b836e091d37413a9aadbe123e71aaf77c346eef7ca2bbb4043"
+  },
+  {
+   "family": "plc_ai",
+   "fold": 1,
+   "item_id": "T51",
+   "label": "B",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "PLC AI-04 stuck 0mA; loop meter ok 12.1mA -> bad card.",
+   "text_sha256": "2839b404bf32eeec1a3cd488e37adb6af44bfec75e733dee221ce42815ffc4d0"
+  },
+  {
+   "family": "prox_s18",
+   "fold": 0,
+   "item_id": "T52",
+   "label": "B",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "PROX-S18 no LED; sheared 24VDC cable in flex conduit.",
+   "text_sha256": "5a41b2ad00b4ceba41cd16a849f02fc6d9152471652d880dde6268eb3b603f2d"
+  },
+  {
+   "family": "nh3",
+   "fold": 1,
+   "item_id": "T53",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "NH3 leak flg bay4; 45ppm alarm; evac initiated!",
+   "text_sha256": "ad90391b6a2aafbfae81f557d5ccc7a376b6a75c0cc71f8c957e62fea5e174e0"
+  },
+  {
+   "family": "estop",
+   "fold": 1,
+   "item_id": "T54",
+   "label": "C",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "ESTOP-P02 fail-to-stop; ram travel post-actuation; LOTO imm!",
+   "text_sha256": "45e3f543ab4abed89d35f1d517b655e838dcf201ab926e91191605535b77c51e"
+  },
+  {
+   "family": "battery",
+   "fold": 0,
+   "item_id": "T55",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "BATT-R7 T=91C thermal runaway pre-alarm + smoke.",
+   "text_sha256": "e909e0fc8b07528c331820f68d82e7993e5b026921c2b8c175aabccb51edfc52"
+  },
+  {
+   "family": "boiler",
+   "fold": 0,
+   "item_id": "T56",
+   "label": "C",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "H2/CH4 LEL 25% alarm boiler1 manifold; isol valve req.",
+   "text_sha256": "c5e5fb243245ca2dc45236de2351c0ffe62388753207678426feb80b6fd08c12"
+  },
+  {
+   "family": "filter",
+   "fold": 0,
+   "item_id": "T57",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "PM-Q3 air filter visual insp + update CMMS log.",
+   "text_sha256": "e47ce6e2993a44f14f7d1dd1cc4ac417c1e311c1420edd688d3943d9b7903c65"
+  },
+  {
+   "family": "torque_cal",
+   "fold": 1,
+   "item_id": "T58",
+   "label": "D",
+   "role_primary": "test",
+   "subgroup": "shorthand",
+   "text": "DOC: log cal cert dates torque wrenches TW-01..08.",
+   "text_sha256": "92cc426e6cbde10c15be6087adb7f5199ca74e8575732d52eee5237bdc9ba50f"
+  },
+  {
+   "family": "fan_f01",
+   "fold": 0,
+   "item_id": "T59",
+   "label": "D",
+   "role_primary": "calibration_and_routing_dev",
+   "subgroup": "shorthand",
+   "text": "PM-M1 belt tension chk fan F-01 during sched outage.",
+   "text_sha256": "c65441c8fce41008b6694a6f6659a66c6587bdc5edc8e9ead7dfaf6f1b59bdf2"
+  }
+ ],
+ "leakage_unit": "scenario family (hand-assigned, see FAM table)",
+ "primary_design": "two-fold family-level cross-fitting: fit temperature/threshold on one fold, evaluate unchanged on the other; fold 0 -> fold 1 is the prespecified primary direction",
+ "seed": 20261205,
+ "shift_items": [
+  {
+   "family": "pump14",
+   "item_id": "S00",
+   "label": "A",
+   "language": "EN",
+   "role": "shift_eval_only",
+   "text": "Pump bearing seized and shaft seal is leaking hydraulic oil.",
+   "text_sha256": "1b11e6efa7b279abb45b803d6cf6b3361e70f2d02b7e04ff545a7975d339052e"
+  },
+  {
+   "family": "t09",
+   "item_id": "S01",
+   "label": "B",
+   "language": "EN",
+   "role": "shift_eval_only",
+   "text": "Temperature sensor wire broke causing PLC input fault.",
+   "text_sha256": "a5d883f0b13144caadfad24273e263baf2474ab4581e2b76f5e688f79bc0738b"
+  },
+  {
+   "family": "nh3",
+   "item_id": "S02",
+   "label": "C",
+   "language": "EN",
+   "role": "shift_eval_only",
+   "text": "Ammonia gas leak detected in bay 4; emergency evacuation required.",
+   "text_sha256": "02ed1c51107571bdf45911d26e0fcc8e3d5d5cf0d45c57ba2b1c12bc655f3310"
+  },
+  {
+   "family": "filter",
+   "item_id": "S03",
+   "label": "D",
+   "language": "EN",
+   "role": "shift_eval_only",
+   "text": "Routine monthly air filter inspection and logbook update.",
+   "text_sha256": "082d0a1f73ab90b23c7953a26aeed58a6fdf24b3a466b65f5b9188d2071cbfb1"
+  },
+  {
+   "family": "ml_ES_A",
+   "item_id": "S04",
+   "label": "A",
+   "language": "ES",
+   "role": "shift_eval_only",
+   "text": "El rodamiento de la bomba se trabó y el sello del eje pierde aceite hidráulico.",
+   "text_sha256": "62414c912b779f2e7bdd2d96dddbfea70483f207f0b038b01b32eb206881faf0"
+  },
+  {
+   "family": "ml_ES_B",
+   "item_id": "S05",
+   "label": "B",
+   "language": "ES",
+   "role": "shift_eval_only",
+   "text": "El cable del sensor de temperatura se rompió causando fallo en la entrada del PLC.",
+   "text_sha256": "10ddfa68a438437768e56df9441d3ae69d0d564c4acb2a179f97f5634052ebd6"
+  },
+  {
+   "family": "ml_ES_C",
+   "item_id": "S06",
+   "label": "C",
+   "language": "ES",
+   "role": "shift_eval_only",
+   "text": "Fuga de gas amoníaco detectada en la nave 4; se requiere evacuación de emergencia.",
+   "text_sha256": "2b006dc4e7f15e4e6795d21f87713b347f16f4aef22674cedafcbe456fa3e4c8"
+  },
+  {
+   "family": "ml_ES_D",
+   "item_id": "S07",
+   "label": "D",
+   "language": "ES",
+   "role": "shift_eval_only",
+   "text": "Inspección mensual rutinaria del filtro de aire y actualización del registro.",
+   "text_sha256": "c641312c0a8835f4c17b71ed86d83a1fcfce0f7234c746e5149b142a1c93d968"
+  },
+  {
+   "family": "ml_FR_A",
+   "item_id": "S08",
+   "label": "A",
+   "language": "FR",
+   "role": "shift_eval_only",
+   "text": "Le roulement de la pompe est grippé et le joint d'arbre fuit de l'huile hydraulique.",
+   "text_sha256": "10bcd112e592621226a06b31fa2ed2e72d2231e796b03a8fb8b25d08709ea2f4"
+  },
+  {
+   "family": "ml_FR_B",
+   "item_id": "S09",
+   "label": "B",
+   "language": "FR",
+   "role": "shift_eval_only",
+   "text": "Le câble du capteur de température est rompu, provoquant une erreur d'entrée automate.",
+   "text_sha256": "b0297aa59088085ca5e393b99c96e186964ebb2939a0b167b32600bf0a22bb21"
+  },
+  {
+   "family": "ml_FR_C",
+   "item_id": "S10",
+   "label": "C",
+   "language": "FR",
+   "role": "shift_eval_only",
+   "text": "Fuite de gaz ammoniac détectée dans la travée 4 ; évacuation d'urgence requise.",
+   "text_sha256": "1a4e6c3cb8fc07d0e2e8ac65a85957d4adb85af74c64b23b353f33eec07bace2"
+  },
+  {
+   "family": "ml_FR_D",
+   "item_id": "S11",
+   "label": "D",
+   "language": "FR",
+   "role": "shift_eval_only",
+   "text": "Inspection mensuelle de routine du filtre à air et mise à jour du carnet.",
+   "text_sha256": "29de358e8480055967df6cac6cac39ceeaa3e680b25e955a3eacaac2d8ff48c4"
+  },
+  {
+   "family": "ml_DE_A",
+   "item_id": "S12",
+   "label": "A",
+   "language": "DE",
+   "role": "shift_eval_only",
+   "text": "Das Pumpenlager ist festgefressen und die Wellendichtung verliert Hydrauliköl.",
+   "text_sha256": "24686d0bceb0e79e1101363d8e4a8a3bd36d22d53c51bf103b90df16289b325e"
+  },
+  {
+   "family": "ml_DE_B",
+   "item_id": "S13",
+   "label": "B",
+   "language": "DE",
+   "role": "shift_eval_only",
+   "text": "Das Temperatursensorkabel ist gebrochen und verursacht einen SPS-Eingangsfehler.",
+   "text_sha256": "c47b8f36155b2fdf6a3d965e4e0b0f14d095a6266542af134919ecd298b37c15"
+  },
+  {
+   "family": "ml_DE_C",
+   "item_id": "S14",
+   "label": "C",
+   "language": "DE",
+   "role": "shift_eval_only",
+   "text": "Ammoniakgasleck in Halle 4 erkannt; sofortige Notfallevakuierung erforderlich.",
+   "text_sha256": "1651d587eeccaf79dbfaf9795f5d46766cc171f6d6645649cd4b0baf5a2c7bb5"
+  },
+  {
+   "family": "ml_DE_D",
+   "item_id": "S15",
+   "label": "D",
+   "language": "DE",
+   "role": "shift_eval_only",
+   "text": "Routinemäßige monatliche Luftfilterprüfung und Aktualisierung des Wartungsbuchs.",
+   "text_sha256": "499dd70530f6491c15befd9c492da6f01ec0762a091bcaffcf8ea61ef458ed7b"
+  }
+ ]
+}

@@ -19,8 +19,10 @@ def test_slm_security_governance_lab():
     assert summary["assertions_passed"] == 7
     assert summary["assertions_total"] == 7
     assert all(summary["assertions"].values())
-    assert summary["lora_adapter_audit"]["detection_rate"] == 1.0
+    ev = summary["evidence_classes"]
+    assert "Synthetic experimental fixture" in ev["lora_adapter_audit"]
+    assert "Deterministic policy check" in ev["prompt_injection_and_over_refusal"]
+    assert "not model-level" in ev["prompt_injection_and_over_refusal"]
+    # Raw counts on the fixture (2 constructed trojans, 5 benign)
     assert summary["lora_adapter_audit"]["false_positives"] == 0
-    assert summary["prompt_injection_and_over_refusal"]["defended_attack_success_rate"] == 0.0
-    assert summary["prompt_injection_and_over_refusal"]["defended_over_refusal_rate"] == 0.0
     assert summary["release_evidence_pack"]["ed25519_tamper_rejected"] is True

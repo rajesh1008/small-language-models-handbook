@@ -28,6 +28,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Tuple
 
+# Evidence class of each result block (evidence classes as defined in the handbook).
+EVIDENCE_CLASSES = {
+    "durable_execution": "Measured component result: a deterministic, CPU-only state machine (idempotency, journaling, saga compensation, approval gate, context budget) on synthetic tasks. No language model was executed.",
+    "benchmark": "Analytical simulation: per-architecture success probabilities, latencies and per-task prices are fixed inputs, and outcomes are sampled from them. The escalation tier was given the same success probabilities as frontier-only, so \"matched quality\" and the 86.0% lower cost per success follow from the assumptions. They are not measured."
+}
+
 LAB_DIR = Path(__file__).resolve().parent
 
 
@@ -345,6 +351,8 @@ def main() -> None:
         "assertions_passed": sum(assertions.values()),
         "assertions_total": len(assertions),
     }
+
+    summary["evidence_classes"] = EVIDENCE_CLASSES
 
     (LAB_DIR / "agentic_orchestration_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(f"Lab 52-B complete: {summary['assertions_passed']}/{summary['assertions_total']} assertions PASS")

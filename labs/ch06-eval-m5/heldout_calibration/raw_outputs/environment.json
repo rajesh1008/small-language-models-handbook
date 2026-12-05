@@ -1,0 +1,19 @@
+{
+ "python": "3.12.13 (main, Jun 23 2026, 15:44:24) [Clang 22.1.3 ]",
+ "platform": "macOS-26.6.2-arm64-arm-64bit",
+ "machine": "arm64",
+ "mlx": "0.32.5",
+ "mlx_lm": "0.32.2",
+ "numpy": "2.5.5",
+ "started": "2026-12-05T16:25:34+0530",
+ "manifest_sha256": "007bbc96acd9fc3d52b6e05b3baa8afe8442141eae02a132e7d163d48a714725",
+ "device": "Device(gpu, 0)",
+ "hw": [
+  "Apple",
+  "M5",
+  "25769803776",
+  "10"
+ ],
+ "macos": "26.6.2",
+ "finished": "2026-12-05T16:27:25+0530"
+}

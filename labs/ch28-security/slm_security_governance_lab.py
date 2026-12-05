@@ -24,6 +24,15 @@ import numpy as np
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from safetensors.numpy import load_file as st_load_file, save_file as st_save_file
 
+# Evidence class of each result block (evidence classes as defined in the handbook).
+EVIDENCE_CLASSES = {
+    "lora_adapter_audit": "Synthetic experimental fixture: 5 generated benign and 2 deliberately constructed rank-1 trojan matrices. 2/2 flagged, 0/5 false positives. This is not a general sensitivity or specificity, and SVD thresholds cannot certify an adapter as safe.",
+    "serialization_gate": "Measured component result on crafted fixtures: safetensors round-trip and a static pickle-opcode scan. Rejecting these payloads does not show that every unsafe deserialization path is closed.",
+    "prompt_injection_and_over_refusal": "Deterministic policy check: each case sets proposed_tool to the fixture target_tool, and the allow-list and quarantine policy is applied to it. No language model generated tool calls, and the baseline is a keyword heuristic. 0/20 attacks passing describes the policy logic on this fixture, not model-level prompt-injection resistance.",
+    "extraction_and_licensing": "Deterministic policy component on synthetic request streams and licence strings.",
+    "release_evidence_pack": "Measured component result: real Ed25519 signing, verification and 1-byte tamper rejection. A valid signature binds the bytes to a key; it does not establish that the contents are true. Framework names (CycloneDX, SLSA, NIST AI RMF) are labels on the fixture, not certifications."
+}
+
 LAB_DIR = Path(__file__).resolve().parent
 
 
@@ -386,6 +395,8 @@ def main() -> None:
         "assertions_passed": sum(assertions.values()),
         "assertions_total": len(assertions),
     }
+
+    summary["evidence_classes"] = EVIDENCE_CLASSES
 
     (LAB_DIR / "security_governance_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(f"Lab 56-G complete: {summary['assertions_passed']}/{summary['assertions_total']} assertions PASS")

@@ -19,4 +19,6 @@ def test_agentic_orchestration_lab():
     assert summary["assertions_passed"] == 8
     assert summary["assertions_total"] == 8
     assert all(summary["assertions"].values())
-    assert summary["benchmark"]["hybrid_vs_frontier_cost_savings_pct"] >= 80.0
+    # The architecture comparison is an analytical simulation; check the label, not a preferred winner.
+    assert "Analytical simulation" in summary["evidence_classes"]["benchmark"]
+    assert "No language model" in summary["evidence_classes"]["durable_execution"]

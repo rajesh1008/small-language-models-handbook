@@ -1,13 +1,9 @@
-# Chapter 26 Lab: Durable SLM Agentic Orchestration, Saga Compensation & Cost-Aware Escalation (Lab 52-B)
+# Chapter 26 Lab 52-B: Durable orchestration and a four-architecture cost comparison
 
-This directory contains the executable agentic orchestration suite for **The Small Language Models Handbook** (Chapter 26, Topic 52):
-
-- **`agentic_orchestration_lab.py`**: Runs 8 deterministic assertions across two subsystems:
-  1. **Real Durable Execution Engine**: Idempotent retries (zero duplicate part reservations), crash checkpoint journaling and resume without re-executing completed steps, LIFO saga compensation on downstream dispatch failure (zero orphaned reservations), cryptographic HITL approval gating for orders > $5,000, and priority-tiered 4,096-token context budgeting.
-  2. **Controlled 4-Architecture Comparative Benchmark (200 multi-tier tasks)**: Evaluates Single Unconstrained SLM (`42.5%`, `$0.52/1k`), RAG + FSM-Constrained MCP SLM (`74.0%`, `$0.59/1k`), Multi-Specialist SLM + GraphRAG (`89.5%`, `$1.03/1k`), and Cost-Aware SLM + 14.5% Frontier Escalation (`97.5%`, `$1.76/1k`, `86.0%` cheaper than Frontier-Only `$12.58/1k` at matched quality).
-- **`make_fig_stageH1.py`**: Generates `fig52b1.png` / `fig52b1.svg`.
-
-## Running the Lab
+- **`agentic_orchestration_lab.py`**: two subsystems.
+  1. A **CPU-only durable-execution state machine** (idempotent retries, crash journaling and resume, LIFO saga compensation, HITL approval gate, context budgeting). Evidence class: **measured component result** on synthetic tasks; no language model is executed.
+  2. A **four-architecture comparative benchmark** of 200 multi-tier tasks. Success probabilities, latencies and prices are **fixed inputs**; outcomes are sampled from them. The escalation tier is given the same success probabilities as frontier-only, so the matching accuracy and the 86% lower cost per success **follow from the assumptions**. Evidence class: **analytical simulation**.
+- Result metadata carries an `evidence_classes` field for both blocks. Tests check those labels; they no longer assert that the hybrid must beat an 80% cost-saving threshold as if it were a measurement.
 
 ```bash
 python agentic_orchestration_lab.py

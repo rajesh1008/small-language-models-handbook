@@ -18,6 +18,12 @@ from typing import Dict, List
 
 import numpy as np
 
+# Evidence class of each result block (evidence classes as defined in the handbook).
+EVIDENCE_CLASSES = {
+    "voice_latency": "Analytical simulation: 500 turns sampled (seed 42) from assumed, clipped normal latency distributions for VAD, ASR, SLM, TTS and native S2S components. No audio model was executed and no microphone-to-speaker latency was measured. Both pipelines are simulated, so their comparison is a comparison of assumptions.",
+    "multimodal_fieldnote": "Synthetic experimental fixture: 4 authored cases scored by a deterministic regex/rule verifier. No OCR, VLM, ASR or SLM model was executed. 4/4 is a contract check, not an extraction accuracy."
+}
+
 OUT_DIR = Path(__file__).resolve().parent
 
 
@@ -146,6 +152,7 @@ def main() -> None:
         "multimodal_missing_info_abstention": mm["abstention_accuracy"] == 1.0,
     }
     payload = {"voice_latency": voice, "multimodal_fieldnote": mm, "assertions": assertions, "n_assertions_passed": sum(assertions.values())}
+    payload["evidence_classes"] = EVIDENCE_CLASSES
     (OUT_DIR / "voice_multimodal_summary.json").write_text(json.dumps(payload, indent=2))
     print("=== LAB 48-E VOICE LATENCY & MULTIMODAL FIELDNOTE ===")
     print("  Cascaded ASR-SLM-TTS TTFA:", voice["cascaded_asr_slm_tts"]["ttfa"])

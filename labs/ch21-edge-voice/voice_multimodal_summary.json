@@ -47,5 +47,9 @@
     "multimodal_field_extraction_exact": true,
     "multimodal_missing_info_abstention": true
   },
-  "n_assertions_passed": 4
+  "n_assertions_passed": 4,
+  "evidence_classes": {
+    "voice_latency": "Analytical simulation: 500 turns sampled (seed 42) from assumed, clipped normal latency distributions for VAD, ASR, SLM, TTS and native S2S components. No audio model was executed and no microphone-to-speaker latency was measured. Both pipelines are simulated, so their comparison is a comparison of assumptions.",
+    "multimodal_fieldnote": "Synthetic experimental fixture: 4 authored cases scored by a deterministic regex/rule verifier. No OCR, VLM, ASR or SLM model was executed. 4/4 is a contract check, not an extraction accuracy."
+  }
 }

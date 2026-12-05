@@ -32,13 +32,16 @@ def test_voice_multimodal_latency_lab():
     summary = json.loads((LAB_DIR / "voice_multimodal_summary.json").read_text())
     assert summary["n_assertions_passed"] == 4
     assert all(summary["assertions"].values())
-    assert summary["voice_latency"]["native_speech_to_speech"]["ttfa"]["p50_ms"] < 500.0
-    assert (
-        summary["voice_latency"]["cascaded_asr_slm_tts"]["ttfa"]["p50_ms"]
-        > summary["voice_latency"]["native_speech_to_speech"]["ttfa"]["p50_ms"]
-    )
+    # Both pipelines are simulated from assumed distributions; check labelling and internal consistency.
+    ev = summary["evidence_classes"]
+    assert ev["voice_latency"].startswith("Analytical simulation")
+    assert "No OCR, VLM, ASR or SLM model was executed" in ev["multimodal_fieldnote"]
+    for pipe in ("cascaded_asr_slm_tts", "native_speech_to_speech"):
+        t = summary["voice_latency"][pipe]["ttfa"]
+        assert t["p50_ms"] <= t["p95_ms"] <= t["p99_ms"]
 
 
 def test_browser_app_assets_exist():
+    """File-presence check only: this does not test browser inference, caching or offline use."""
     assert (LAB_DIR / "fieldnote_browser_app" / "index.html").is_file()
     assert (LAB_DIR / "fieldnote_browser_app" / "worker.js").is_file()

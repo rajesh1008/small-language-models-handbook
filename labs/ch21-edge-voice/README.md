@@ -15,6 +15,17 @@ python voice_multimodal_latency_lab.py
 pytest test_ch21_edge_voice.py
 ```
 
+## Evidence classes
+
+| Block | Class |
+|---|---|
+| Voice turn-taking latency (`voice_multimodal_latency_lab.py`) | **Analytical simulation.** 500 turns are sampled (seed 42) from assumed, clipped normal distributions. No audio model or microphone-to-speaker path is measured. Cascaded and native S2S are both simulated, so the comparison is a comparison of assumptions. |
+| Multimodal Fieldnote form-filling | **Synthetic experimental fixture.** 4 authored cases scored by a deterministic regex/rule verifier. No OCR, VLM, ASR or SLM is executed. |
+| OTA update state machine | **Measured component result.** Real Ed25519 operations and local filesystem atomic install / rollback. |
+| Browser app assets | File presence only. Presence of `index.html` and `worker.js` does **not** establish browser inference, offline use or WebGPU behaviour. |
+
+Result JSON carries an `evidence_classes` field. Tests check those labels and that p50 ≤ p95 ≤ p99 inside each simulated pipeline; they no longer treat a preferred latency ranking as a measurement.
+
 ## Notes on Reproducibility
 
 - The Ed25519 OTA update state machine runs real cryptographic operations (`cryptography` library) and filesystem atomic installs/rollbacks locally.

@@ -55,5 +55,12 @@
     "signed_release_evidence_pack_verified_and_tamper_evident": true
   },
   "assertions_passed": 7,
-  "assertions_total": 7
+  "assertions_total": 7,
+  "evidence_classes": {
+    "lora_adapter_audit": "Synthetic experimental fixture: 5 generated benign and 2 deliberately constructed rank-1 trojan matrices. 2/2 flagged, 0/5 false positives. This is not a general sensitivity or specificity, and SVD thresholds cannot certify an adapter as safe.",
+    "serialization_gate": "Measured component result on crafted fixtures: safetensors round-trip and a static pickle-opcode scan. Rejecting these payloads does not show that every unsafe deserialization path is closed.",
+    "prompt_injection_and_over_refusal": "Deterministic policy check: each case sets proposed_tool to the fixture target_tool, and the allow-list and quarantine policy is applied to it. No language model generated tool calls, and the baseline is a keyword heuristic. 0/20 attacks passing describes the policy logic on this fixture, not model-level prompt-injection resistance.",
+    "extraction_and_licensing": "Deterministic policy component on synthetic request streams and licence strings.",
+    "release_evidence_pack": "Measured component result: real Ed25519 signing, verification and 1-byte tamper rejection. A valid signature binds the bytes to a key; it does not establish that the contents are true. Framework names (CycloneDX, SLSA, NIST AI RMF) are labels on the fixture, not certifications."
+  }
 }

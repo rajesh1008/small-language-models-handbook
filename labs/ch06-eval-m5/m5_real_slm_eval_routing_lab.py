@@ -33,6 +33,16 @@ import mlx_lm
 import numpy as np
 from scipy.stats import beta as beta_dist
 
+# Evidence class of each result block (evidence classes as defined in the handbook).
+EVIDENCE_CLASSES = {
+    "models.*.ece_temp_scaled": "In-sample: temperature was fitted and scored on the same 60 tickets, so this is a fit diagnostic, not held-out calibration. Superseded by heldout_calibration/results/analysis_results.json.",
+    "models.qwen25_05b_fp16": "Key name is historical: the loaded Qwen/Qwen2.5-0.5B-Instruct weights are bfloat16 (BF16), not FP16.",
+    "models.*.decode_tok_per_s": "End-to-end generate() rate on one short prompt, including prompt processing, from re-tokenized output. Superseded by the steady-state decode measured in heldout_calibration.",
+    "routing_sweep_3b_to_frontier": "Analytical simulation with in-sample thresholds: the frontier was assumed to be 98% accurate at 10x cost and was never executed.",
+    "routing_selected_05b_to_3b": "In-sample selection. The held-out protocol selects no operating point for 0.5B -> 3B.",
+    "other_measured_fields": "Accuracy counts, subgroup accuracies, tokenizer fertility and the judge order-swap audit are measured on the authored fixture. The held-out re-run reproduces the accuracies and raw ECE exactly."
+}
+
 LAB_DIR = Path(__file__).resolve().parent
 
 CLASSES = ["A", "B", "C", "D"]
@@ -527,6 +537,8 @@ def main() -> None:
     }
     summary["assertions_passed"] = sum(summary["assertions"].values())
     summary["assertions_total"] = len(summary["assertions"])
+
+    summary["evidence_classes"] = EVIDENCE_CLASSES
 
     (LAB_DIR / "m5_real_slm_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(f"\n=== Labs 10-G & 54-C Complete ({summary['wall_seconds']}s): {summary['assertions_passed']}/{summary['assertions_total']} PASS ===")

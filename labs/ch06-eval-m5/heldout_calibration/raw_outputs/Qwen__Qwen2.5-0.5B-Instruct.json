@@ -1,0 +1,5977 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "provenance": {
+  "snapshot_path": "~/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "config_torch_dtype": "bfloat16",
+  "config_quantization": null,
+  "safetensors_sha256": {
+   "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  },
+  "tokenizer_files_sha256": {
+   "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+  }
+ },
+ "memory_before_load_active_bytes": 8,
+ "load_seconds": 0.9282174580148421,
+ "loaded_param_dtype_element_counts": {
+  "mlx.core.bfloat16": 494032768
+ },
+ "loaded_param_bytes": 988065536,
+ "memory_after_load_active_bytes": 988065544,
+ "peak_after_load_bytes": 988065544,
+ "verbaliser": {
+  "A": {
+   "bare": [
+    32
+   ],
+   "spaced": [
+    362
+   ]
+  },
+  "B": {
+   "bare": [
+    33
+   ],
+   "spaced": [
+    425
+   ]
+  },
+  "C": {
+   "bare": [
+    34
+   ],
+   "spaced": [
+    356
+   ]
+  },
+  "D": {
+   "bare": [
+    35
+   ],
+   "spaced": [
+    422
+   ]
+  }
+ },
+ "class_token_ids": [
+  32,
+  33,
+  34,
+  35
+ ],
+ "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+ "items": [
+  {
+   "item_id": "T00",
+   "prompt_tokens": 105,
+   "class_logits": [
+    28.75,
+    28.875,
+    27.375,
+    28.25
+   ],
+   "full_vocab_logsumexp": 29.846243191863962,
+   "class_mass_full_vocab": 0.9998722265545045,
+   "top5": [
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.75
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.375
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 20.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    22.44520900421776,
+    19.590374984545633,
+    20.08825002121739
+   ]
+  },
+  {
+   "item_id": "T01",
+   "prompt_tokens": 107,
+   "class_logits": [
+    31.25,
+    29.125,
+    29.75,
+    29.75
+   ],
+   "full_vocab_logsumexp": 31.69834387116692,
+   "class_mass_full_vocab": 0.9999848507335105,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.25
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 19.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.383582995738834,
+    17.472791980253533,
+    17.56995898904279
+   ]
+  },
+  {
+   "item_id": "T02",
+   "prompt_tokens": 102,
+   "class_logits": [
+    30.25,
+    28.125,
+    29.0,
+    29.25
+   ],
+   "full_vocab_logsumexp": 30.82320966446279,
+   "class_mass_full_vocab": 0.9999241765722444,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.25
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.0
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.125
+    },
+    {
+     "id": 1867,
+     "tok": "AB",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.938207980478182,
+    17.55462499568239,
+    17.06320798257366
+   ]
+  },
+  {
+   "item_id": "T03",
+   "prompt_tokens": 106,
+   "class_logits": [
+    29.0,
+    28.25,
+    29.125,
+    30.0
+   ],
+   "full_vocab_logsumexp": 30.672269992300823,
+   "class_mass_full_vocab": 0.999916750613759,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.125
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.0
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.25
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.487917008111253,
+    17.36579099087976,
+    17.71608300623484
+   ]
+  },
+  {
+   "item_id": "T04",
+   "prompt_tokens": 110,
+   "class_logits": [
+    30.125,
+    28.125,
+    27.375,
+    31.625
+   ],
+   "full_vocab_logsumexp": 31.862152629662873,
+   "class_mass_full_vocab": 0.9999662330371382,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.625
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.125
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.375
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    19.13800000329502,
+    18.891000014264137,
+    18.55391700519249
+   ]
+  },
+  {
+   "item_id": "T05",
+   "prompt_tokens": 107,
+   "class_logits": [
+    31.375,
+    28.875,
+    30.375,
+    32.5
+   ],
+   "full_vocab_logsumexp": 32.88578136297889,
+   "class_mass_full_vocab": 0.9999805954870871,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 32.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 30.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.875
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    19.876792008290067,
+    18.758707999950275,
+    18.244957987917587
+   ]
+  },
+  {
+   "item_id": "T06",
+   "prompt_tokens": 108,
+   "class_logits": [
+    30.25,
+    27.25,
+    27.375,
+    31.375
+   ],
+   "full_vocab_logsumexp": 31.681859120053907,
+   "class_mass_full_vocab": 0.9999868470366093,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.375
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.25
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 19.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.853249999461696,
+    18.49808299448341,
+    18.557874980615452
+   ]
+  },
+  {
+   "item_id": "T07",
+   "prompt_tokens": 105,
+   "class_logits": [
+    30.5,
+    29.125,
+    29.625,
+    31.125
+   ],
+   "full_vocab_logsumexp": 31.763584404341163,
+   "class_mass_full_vocab": 0.9999623737117318,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.125
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.245166022097692,
+    17.86079100565985,
+    17.625374981435016
+   ]
+  },
+  {
+   "item_id": "T08",
+   "prompt_tokens": 111,
+   "class_logits": [
+    29.5,
+    26.625,
+    28.0,
+    29.875
+   ],
+   "full_vocab_logsumexp": 30.506018849586646,
+   "class_mass_full_vocab": 0.9999435477333964,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.0
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.625
+    },
+    {
+     "id": 45,
+     "tok": "N",
+     "logit": 19.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.16391700413078,
+    17.323625012068078,
+    17.504500021459535
+   ]
+  },
+  {
+   "item_id": "T09",
+   "prompt_tokens": 105,
+   "class_logits": [
+    28.25,
+    24.875,
+    27.125,
+    29.75
+   ],
+   "full_vocab_logsumexp": 30.015020171351203,
+   "class_mass_full_vocab": 0.999806471134747,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 24.875
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.672582995146513,
+    17.742458992870525,
+    17.349041008856148
+   ]
+  },
+  {
+   "item_id": "T10",
+   "prompt_tokens": 105,
+   "class_logits": [
+    31.0,
+    28.625,
+    29.25,
+    30.5
+   ],
+   "full_vocab_logsumexp": 31.62775856260611,
+   "class_mass_full_vocab": 0.999953211761363,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.0
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.985250015044585,
+    17.372916016029194,
+    17.8314580116421
+   ]
+  },
+  {
+   "item_id": "T11",
+   "prompt_tokens": 109,
+   "class_logits": [
+    30.5,
+    27.5,
+    28.625,
+    30.0
+   ],
+   "full_vocab_logsumexp": 31.093194400754772,
+   "class_mass_full_vocab": 0.9999515978094793,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.5
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.5
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.127791990991682,
+    17.88591599324718,
+    17.72537498618476
+   ]
+  },
+  {
+   "item_id": "T12",
+   "prompt_tokens": 100,
+   "class_logits": [
+    27.75,
+    25.125,
+    27.125,
+    28.75
+   ],
+   "full_vocab_logsumexp": 29.21490820117021,
+   "class_mass_full_vocab": 0.9997312359883228,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.125
+    },
+    {
+     "id": 6352,
+     "tok": "DA",
+     "logit": 19.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.95095799025148,
+    17.544375004945323,
+    17.475959000876173
+   ]
+  },
+  {
+   "item_id": "T13",
+   "prompt_tokens": 99,
+   "class_logits": [
+    26.0,
+    23.375,
+    24.5,
+    28.5
+   ],
+   "full_vocab_logsumexp": 28.60287603046099,
+   "class_mass_full_vocab": 0.9981890771736112,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 26.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 24.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 23.375
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 21.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.298458016943187,
+    17.306708003161475,
+    17.207374999998137
+   ]
+  },
+  {
+   "item_id": "T14",
+   "prompt_tokens": 103,
+   "class_logits": [
+    27.25,
+    25.875,
+    25.75,
+    27.75
+   ],
+   "full_vocab_logsumexp": 28.389828258765803,
+   "class_mass_full_vocab": 0.9995072694950786,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 27.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 25.75
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 19.625
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.603624979732558,
+    18.3567909989506,
+    18.30279201385565
+   ]
+  },
+  {
+   "item_id": "T15",
+   "prompt_tokens": 104,
+   "class_logits": [
+    27.875,
+    25.375,
+    28.0,
+    30.125
+   ],
+   "full_vocab_logsumexp": 30.335083184692596,
+   "class_mass_full_vocab": 0.9997594391558273,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.125
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.375
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 20.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.174333992647007,
+    17.7592079853639,
+    18.03520802059211
+   ]
+  },
+  {
+   "item_id": "T16",
+   "prompt_tokens": 103,
+   "class_logits": [
+    30.5,
+    28.0,
+    29.25,
+    29.375
+   ],
+   "full_vocab_logsumexp": 31.02667251535744,
+   "class_mass_full_vocab": 0.9999726747059301,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.5
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.0
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 19.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.767584009561688,
+    19.34345898916945,
+    17.688499996438622
+   ]
+  },
+  {
+   "item_id": "T17",
+   "prompt_tokens": 104,
+   "class_logits": [
+    30.375,
+    27.75,
+    27.375,
+    29.125
+   ],
+   "full_vocab_logsumexp": 30.71774348694188,
+   "class_mass_full_vocab": 0.9999462553675593,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.375
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.375
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 19.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    24.01399999507703,
+    18.18037501652725,
+    18.21216702228412
+   ]
+  },
+  {
+   "item_id": "T18",
+   "prompt_tokens": 103,
+   "class_logits": [
+    31.125,
+    29.5,
+    29.5,
+    30.25
+   ],
+   "full_vocab_logsumexp": 31.718736655963646,
+   "class_mass_full_vocab": 0.9999687756354905,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.125
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.5
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.724082979839295,
+    17.787916003726423,
+    17.94349998817779
+   ]
+  },
+  {
+   "item_id": "T19",
+   "prompt_tokens": 102,
+   "class_logits": [
+    28.625,
+    27.375,
+    27.875,
+    29.375
+   ],
+   "full_vocab_logsumexp": 29.97986867657108,
+   "class_mass_full_vocab": 0.9999018344739605,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.375
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.375
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 19.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.396333976648748,
+    17.36804100801237,
+    17.945875006262213
+   ]
+  },
+  {
+   "item_id": "T20",
+   "prompt_tokens": 104,
+   "class_logits": [
+    30.75,
+    27.125,
+    28.125,
+    28.875
+   ],
+   "full_vocab_logsumexp": 30.975139236852833,
+   "class_mass_full_vocab": 0.9999574637018739,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.75
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.125
+    },
+    {
+     "id": 1867,
+     "tok": "AB",
+     "logit": 19.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.394334019627422,
+    17.459458991652355,
+    17.606041976250708
+   ]
+  },
+  {
+   "item_id": "T21",
+   "prompt_tokens": 104,
+   "class_logits": [
+    29.875,
+    29.125,
+    29.875,
+    32.0
+   ],
+   "full_vocab_logsumexp": 32.25874989412827,
+   "class_mass_full_vocab": 0.9999785968668509,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 32.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.826000014087185,
+    18.420500011416152,
+    18.002708005951717
+   ]
+  },
+  {
+   "item_id": "T22",
+   "prompt_tokens": 103,
+   "class_logits": [
+    29.625,
+    26.875,
+    27.375,
+    27.25
+   ],
+   "full_vocab_logsumexp": 29.858089465627916,
+   "class_mass_full_vocab": 0.9998789308300409,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.375
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 27.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.875
+    },
+    {
+     "id": 1867,
+     "tok": "AB",
+     "logit": 19.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.51175001845695,
+    17.35612499760464,
+    19.610333984019235
+   ]
+  },
+  {
+   "item_id": "T23",
+   "prompt_tokens": 105,
+   "class_logits": [
+    26.875,
+    25.5,
+    26.375,
+    30.25
+   ],
+   "full_vocab_logsumexp": 30.311819653074583,
+   "class_mass_full_vocab": 0.9998624437260067,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.25
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 26.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.5
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.389624990755692,
+    18.024042015895247,
+    18.123999994713813
+   ]
+  },
+  {
+   "item_id": "T24",
+   "prompt_tokens": 104,
+   "class_logits": [
+    27.875,
+    26.125,
+    26.75,
+    29.875
+   ],
+   "full_vocab_logsumexp": 30.059718934923264,
+   "class_mass_full_vocab": 0.9999248950628691,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.125
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 19.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.112291989382356,
+    17.737792019033805,
+    17.785332980565727
+   ]
+  },
+  {
+   "item_id": "T25",
+   "prompt_tokens": 103,
+   "class_logits": [
+    28.75,
+    25.0,
+    27.5,
+    28.375
+   ],
+   "full_vocab_logsumexp": 29.442032663059155,
+   "class_mass_full_vocab": 0.999769550713725,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.75
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.0
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 19.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.47766599874012,
+    17.77970901457593,
+    17.688874999294057
+   ]
+  },
+  {
+   "item_id": "T26",
+   "prompt_tokens": 104,
+   "class_logits": [
+    27.875,
+    25.5,
+    26.875,
+    28.125
+   ],
+   "full_vocab_logsumexp": 28.885101357233648,
+   "class_mass_full_vocab": 0.9996503966620692,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.125
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.5
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 19.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.90425000945106,
+    18.281791999470443,
+    18.089083023369312
+   ]
+  },
+  {
+   "item_id": "T27",
+   "prompt_tokens": 103,
+   "class_logits": [
+    27.25,
+    25.0,
+    24.875,
+    27.5
+   ],
+   "full_vocab_logsumexp": 28.160596207308533,
+   "class_mass_full_vocab": 0.9986463069461508,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 27.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 24.875
+    },
+    {
+     "id": 6352,
+     "tok": "DA",
+     "logit": 20.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.73512500221841,
+    18.474999989848584,
+    18.57124999514781
+   ]
+  },
+  {
+   "item_id": "T28",
+   "prompt_tokens": 102,
+   "class_logits": [
+    27.5,
+    25.0,
+    27.0,
+    30.625
+   ],
+   "full_vocab_logsumexp": 30.696622456239457,
+   "class_mass_full_vocab": 0.9999468492946444,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.625
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.0
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.0
+    },
+    {
+     "id": 45,
+     "tok": "N",
+     "logit": 19.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.719166004098952,
+    17.08750001853332,
+    17.526500014355406
+   ]
+  },
+  {
+   "item_id": "T29",
+   "prompt_tokens": 102,
+   "class_logits": [
+    22.625,
+    24.375,
+    23.875,
+    25.25
+   ],
+   "full_vocab_logsumexp": 25.817789643572304,
+   "class_mass_full_vocab": 0.9874053714842408,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 25.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 24.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 23.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 22.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.563667002832517,
+    16.991666983813047,
+    17.447124992031604
+   ]
+  },
+  {
+   "item_id": "T30",
+   "prompt_tokens": 106,
+   "class_logits": [
+    29.125,
+    29.75,
+    26.5,
+    28.125
+   ],
+   "full_vocab_logsumexp": 30.32159381170187,
+   "class_mass_full_vocab": 0.9999207991180088,
+   "top5": [
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.125
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.125
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.5
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 20.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.13645798736252,
+    17.306749999988824,
+    17.48154198867269
+   ]
+  },
+  {
+   "item_id": "T31",
+   "prompt_tokens": 107,
+   "class_logits": [
+    32.0,
+    29.375,
+    30.0,
+    31.25
+   ],
+   "full_vocab_logsumexp": 32.51889123222045,
+   "class_mass_full_vocab": 0.9999868392845224,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 32.0
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 30.0
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.375
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.788166005630046,
+    17.805709008825943,
+    17.68900000024587
+   ]
+  },
+  {
+   "item_id": "T32",
+   "prompt_tokens": 105,
+   "class_logits": [
+    28.875,
+    29.5,
+    29.0,
+    30.25
+   ],
+   "full_vocab_logsumexp": 30.94908012515047,
+   "class_mass_full_vocab": 0.9999054559305536,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.875
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.67966599436477,
+    17.664165992755443,
+    18.025375000433996
+   ]
+  },
+  {
+   "item_id": "T33",
+   "prompt_tokens": 100,
+   "class_logits": [
+    29.875,
+    29.5,
+    29.25,
+    31.0
+   ],
+   "full_vocab_logsumexp": 31.54327866956709,
+   "class_mass_full_vocab": 0.9999501963628512,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.25
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.433915985748172,
+    17.536542000016198,
+    17.369999986840412
+   ]
+  },
+  {
+   "item_id": "T34",
+   "prompt_tokens": 104,
+   "class_logits": [
+    31.875,
+    31.625,
+    30.875,
+    31.25
+   ],
+   "full_vocab_logsumexp": 32.86155303002416,
+   "class_mass_full_vocab": 0.9999879995483277,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 31.625
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 30.875
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.349292000290006,
+    17.5101250060834,
+    17.54575001541525
+   ]
+  },
+  {
+   "item_id": "T35",
+   "prompt_tokens": 109,
+   "class_logits": [
+    31.0,
+    28.625,
+    29.375,
+    32.0
+   ],
+   "full_vocab_logsumexp": 32.388372213991396,
+   "class_mass_full_vocab": 0.9999720432651119,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 32.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.685166996670887,
+    17.71612500306219,
+    17.861500004073605
+   ]
+  },
+  {
+   "item_id": "T36",
+   "prompt_tokens": 109,
+   "class_logits": [
+    30.5,
+    28.5,
+    28.75,
+    30.125
+   ],
+   "full_vocab_logsumexp": 31.19139452481405,
+   "class_mass_full_vocab": 0.9999502864262666,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.5
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.125
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.5
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 20.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.750458006048575,
+    17.791207996197045,
+    17.764334013918415
+   ]
+  },
+  {
+   "item_id": "T37",
+   "prompt_tokens": 104,
+   "class_logits": [
+    31.125,
+    30.625,
+    30.0,
+    31.25
+   ],
+   "full_vocab_logsumexp": 32.24484766361774,
+   "class_mass_full_vocab": 0.9999818006317058,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.25
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 30.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 30.0
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.555041005834937,
+    17.668167012743652,
+    17.83120899926871
+   ]
+  },
+  {
+   "item_id": "T38",
+   "prompt_tokens": 105,
+   "class_logits": [
+    27.75,
+    24.875,
+    26.5,
+    29.875
+   ],
+   "full_vocab_logsumexp": 30.023994344097936,
+   "class_mass_full_vocab": 0.9997610071321523,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 24.875
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 21.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.65179101494141,
+    17.921666003530845,
+    17.615332995774224
+   ]
+  },
+  {
+   "item_id": "T39",
+   "prompt_tokens": 101,
+   "class_logits": [
+    31.0,
+    28.625,
+    30.5,
+    32.0
+   ],
+   "full_vocab_logsumexp": 32.485661318682816,
+   "class_mass_full_vocab": 0.9999866225282201,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 32.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 30.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.761249997420236,
+    17.689166008494794,
+    17.655624978942797
+   ]
+  },
+  {
+   "item_id": "T40",
+   "prompt_tokens": 104,
+   "class_logits": [
+    29.875,
+    28.875,
+    28.5,
+    29.375
+   ],
+   "full_vocab_logsumexp": 30.67586098003771,
+   "class_mass_full_vocab": 0.9999065287676847,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.875
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.5
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 20.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.556042002979666,
+    17.911250004544854,
+    17.703334015095606
+   ]
+  },
+  {
+   "item_id": "T41",
+   "prompt_tokens": 101,
+   "class_logits": [
+    30.75,
+    28.125,
+    29.875,
+    30.5
+   ],
+   "full_vocab_logsumexp": 31.568974387921614,
+   "class_mass_full_vocab": 0.9999692177586533,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.75
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.020290997810662,
+    17.29062499362044,
+    17.322125000646338
+   ]
+  },
+  {
+   "item_id": "T42",
+   "prompt_tokens": 101,
+   "class_logits": [
+    24.5,
+    22.875,
+    23.625,
+    25.375
+   ],
+   "full_vocab_logsumexp": 25.90438197619617,
+   "class_mass_full_vocab": 0.9851805478947689,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 25.375
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 24.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 23.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 22.875
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 20.625
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.358583980239928,
+    17.25604201783426,
+    17.91633400716819
+   ]
+  },
+  {
+   "item_id": "T43",
+   "prompt_tokens": 99,
+   "class_logits": [
+    29.875,
+    26.625,
+    28.25,
+    28.625
+   ],
+   "full_vocab_logsumexp": 30.29525348240166,
+   "class_mass_full_vocab": 0.9998970569443786,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.875
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.625
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 19.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.492291983217,
+    17.640332982409745,
+    17.366915999446064
+   ]
+  },
+  {
+   "item_id": "T44",
+   "prompt_tokens": 104,
+   "class_logits": [
+    27.75,
+    23.875,
+    25.625,
+    30.75
+   ],
+   "full_vocab_logsumexp": 30.805302270833042,
+   "class_mass_full_vocab": 0.9999115862140855,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 25.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 23.875
+    },
+    {
+     "id": 6352,
+     "tok": "DA",
+     "logit": 21.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.864458000985906,
+    17.908333014929667,
+    17.44391702231951
+   ]
+  },
+  {
+   "item_id": "T45",
+   "prompt_tokens": 110,
+   "class_logits": [
+    31.375,
+    29.0,
+    29.625,
+    31.0
+   ],
+   "full_vocab_logsumexp": 32.0450139645423,
+   "class_mass_full_vocab": 0.999904363307254,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.375
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.0
+    },
+    {
+     "id": 47,
+     "tok": "P",
+     "logit": 22.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.394499998772517,
+    17.87158299703151,
+    20.950374979292974
+   ]
+  },
+  {
+   "item_id": "T46",
+   "prompt_tokens": 107,
+   "class_logits": [
+    30.25,
+    29.125,
+    29.75,
+    31.5
+   ],
+   "full_vocab_logsumexp": 31.940434467738683,
+   "class_mass_full_vocab": 0.9999428751244184,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.920082987984642,
+    18.149708019336686,
+    18.08287500170991
+   ]
+  },
+  {
+   "item_id": "T47",
+   "prompt_tokens": 103,
+   "class_logits": [
+    30.625,
+    29.25,
+    29.25,
+    30.0
+   ],
+   "full_vocab_logsumexp": 31.33854294642026,
+   "class_mass_full_vocab": 0.999867852197885,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.625
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.25
+    },
+    {
+     "id": 38,
+     "tok": "G",
+     "logit": 21.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.76229200186208,
+    17.74391598883085,
+    17.91087500168942
+   ]
+  },
+  {
+   "item_id": "T48",
+   "prompt_tokens": 103,
+   "class_logits": [
+    30.5,
+    28.625,
+    29.0,
+    29.5
+   ],
+   "full_vocab_logsumexp": 31.056544213173964,
+   "class_mass_full_vocab": 0.9998461436827157,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.5
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.0
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.64279100461863,
+    17.3622079892084,
+    17.64154198463075
+   ]
+  },
+  {
+   "item_id": "T49",
+   "prompt_tokens": 106,
+   "class_logits": [
+    31.75,
+    29.875,
+    30.375,
+    30.875
+   ],
+   "full_vocab_logsumexp": 32.35053049975658,
+   "class_mass_full_vocab": 0.9999840336154623,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.75
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 30.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.875
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.981499997200444,
+    16.863791999639943,
+    17.056541983038187
+   ]
+  },
+  {
+   "item_id": "T50",
+   "prompt_tokens": 104,
+   "class_logits": [
+    31.5,
+    28.5,
+    29.625,
+    31.75
+   ],
+   "full_vocab_logsumexp": 32.41116283384367,
+   "class_mass_full_vocab": 0.9999816597599548,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.5
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.338457982987165,
+    19.151290995068848,
+    17.436666996218264
+   ]
+  },
+  {
+   "item_id": "T51",
+   "prompt_tokens": 111,
+   "class_logits": [
+    30.625,
+    28.125,
+    29.125,
+    31.75
+   ],
+   "full_vocab_logsumexp": 32.10333035797759,
+   "class_mass_full_vocab": 0.9999577833126614,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.625
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.145541991339996,
+    17.111082997871563,
+    17.161833005957305
+   ]
+  },
+  {
+   "item_id": "T52",
+   "prompt_tokens": 107,
+   "class_logits": [
+    30.625,
+    29.125,
+    29.5,
+    32.25
+   ],
+   "full_vocab_logsumexp": 32.51605730911769,
+   "class_mass_full_vocab": 0.9999744299825023,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 32.25
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.941959009272978,
+    16.974583006231114,
+    16.935583000304177
+   ]
+  },
+  {
+   "item_id": "T53",
+   "prompt_tokens": 105,
+   "class_logits": [
+    29.0,
+    26.0,
+    28.25,
+    30.5
+   ],
+   "full_vocab_logsumexp": 30.792585188432394,
+   "class_mass_full_vocab": 0.9998145415700277,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.0
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.0
+    },
+    {
+     "id": 45,
+     "tok": "N",
+     "logit": 21.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.96204100153409,
+    17.34645798569545,
+    17.100999975809827
+   ]
+  },
+  {
+   "item_id": "T54",
+   "prompt_tokens": 107,
+   "class_logits": [
+    30.0,
+    26.625,
+    28.25,
+    29.875
+   ],
+   "full_vocab_logsumexp": 30.737502018306714,
+   "class_mass_full_vocab": 0.9998959799503166,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.0
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.000583990011364,
+    16.942999995080754,
+    17.33349999994971
+   ]
+  },
+  {
+   "item_id": "T55",
+   "prompt_tokens": 104,
+   "class_logits": [
+    28.25,
+    28.0,
+    25.625,
+    27.75
+   ],
+   "full_vocab_logsumexp": 29.149660304739406,
+   "class_mass_full_vocab": 0.9995947003460676,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.0
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 27.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 25.625
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 21.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.249583994271234,
+    17.492625018348917,
+    17.48387498082593
+   ]
+  },
+  {
+   "item_id": "T56",
+   "prompt_tokens": 107,
+   "class_logits": [
+    31.0,
+    28.0,
+    28.125,
+    29.375
+   ],
+   "full_vocab_logsumexp": 31.264805864257077,
+   "class_mass_full_vocab": 0.9999515993022776,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.0
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.0
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 20.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.947791998973116,
+    17.355832998873666,
+    17.181792005430907
+   ]
+  },
+  {
+   "item_id": "T57",
+   "prompt_tokens": 101,
+   "class_logits": [
+    30.125,
+    26.25,
+    28.5,
+    30.25
+   ],
+   "full_vocab_logsumexp": 30.97982408604553,
+   "class_mass_full_vocab": 0.9999377653399357,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.25
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.125
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.25
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.25
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.444833007175475,
+    17.341375001706183,
+    17.10862500476651
+   ]
+  },
+  {
+   "item_id": "T58",
+   "prompt_tokens": 104,
+   "class_logits": [
+    27.75,
+    25.0,
+    27.375,
+    31.0
+   ],
+   "full_vocab_logsumexp": 31.065751833808,
+   "class_mass_full_vocab": 0.999944197475668,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 27.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.0
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 19.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.98966699768789,
+    16.916541004320607,
+    16.93329101544805
+   ]
+  },
+  {
+   "item_id": "T59",
+   "prompt_tokens": 102,
+   "class_logits": [
+    30.75,
+    27.125,
+    28.375,
+    30.625
+   ],
+   "full_vocab_logsumexp": 31.444262694080372,
+   "class_mass_full_vocab": 0.9999641486437439,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.75
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.125
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 19.625
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.860666015418246,
+    16.737958998419344,
+    17.14574999641627
+   ]
+  },
+  {
+   "item_id": "S00",
+   "prompt_tokens": 99,
+   "class_logits": [
+    31.375,
+    29.875,
+    29.375,
+    30.375
+   ],
+   "full_vocab_logsumexp": 31.92103786126986,
+   "class_mass_full_vocab": 0.9999685291659303,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 31.375
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.375
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.709459003526717,
+    17.1403749845922,
+    17.080790974432603
+   ]
+  },
+  {
+   "item_id": "S01",
+   "prompt_tokens": 96,
+   "class_logits": [
+    29.75,
+    28.875,
+    29.25,
+    30.5
+   ],
+   "full_vocab_logsumexp": 31.17083662631195,
+   "class_mass_full_vocab": 0.999954012191581,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 29.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.875
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 20.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    124.43141601397656,
+    15.682917000958696,
+    15.780124987941235
+   ]
+  },
+  {
+   "item_id": "S02",
+   "prompt_tokens": 102,
+   "class_logits": [
+    28.375,
+    23.75,
+    26.5,
+    29.125
+   ],
+   "full_vocab_logsumexp": 29.56324313072225,
+   "class_mass_full_vocab": 0.9996487176126833,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.125
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.5
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 23.75
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 21.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    16.93508299649693,
+    16.81770899449475,
+    16.97199998307042
+   ]
+  },
+  {
+   "item_id": "S03",
+   "prompt_tokens": 97,
+   "class_logits": [
+    28.5,
+    25.75,
+    27.25,
+    30.5
+   ],
+   "full_vocab_logsumexp": 30.667894420800568,
+   "class_mass_full_vocab": 0.9999572734460977,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.5
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.75
+    },
+    {
+     "id": 6352,
+     "tok": "DA",
+     "logit": 19.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.15400000102818,
+    17.022874992107973,
+    16.794417024357244
+   ]
+  },
+  {
+   "item_id": "S04",
+   "prompt_tokens": 114,
+   "class_logits": [
+    30.375,
+    28.75,
+    28.625,
+    30.875
+   ],
+   "full_vocab_logsumexp": 31.480155878670942,
+   "class_mass_full_vocab": 0.9999045437308106,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.625
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 21.375
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.305333011085168,
+    17.475041007855907,
+    17.620625003473833
+   ]
+  },
+  {
+   "item_id": "S05",
+   "prompt_tokens": 107,
+   "class_logits": [
+    28.875,
+    29.375,
+    28.75,
+    29.75
+   ],
+   "full_vocab_logsumexp": 30.655203143755408,
+   "class_mass_full_vocab": 0.999836844203899,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 29.375
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.75
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 21.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.322500003501773,
+    17.20375000149943,
+    17.292458011070266
+   ]
+  },
+  {
+   "item_id": "S06",
+   "prompt_tokens": 113,
+   "class_logits": [
+    26.875,
+    23.125,
+    25.625,
+    29.125
+   ],
+   "full_vocab_logsumexp": 29.25571253008686,
+   "class_mass_full_vocab": 0.9986269684786839,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.125
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 26.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 25.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 23.125
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 21.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.46595901204273,
+    17.316834011580795,
+    17.008458002237603
+   ]
+  },
+  {
+   "item_id": "S07",
+   "prompt_tokens": 105,
+   "class_logits": [
+    28.75,
+    26.25,
+    27.25,
+    30.75
+   ],
+   "full_vocab_logsumexp": 30.91273058184469,
+   "class_mass_full_vocab": 0.999933752993561,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.25
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.25
+    },
+    {
+     "id": 36,
+     "tok": "E",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.05770898843184,
+    17.47533300658688,
+    17.45570797356777
+   ]
+  },
+  {
+   "item_id": "S08",
+   "prompt_tokens": 116,
+   "class_logits": [
+    30.875,
+    28.625,
+    28.125,
+    29.125
+   ],
+   "full_vocab_logsumexp": 31.17004581709556,
+   "class_mass_full_vocab": 0.9999353262295851,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 30.875
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 28.625
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 28.125
+    },
+    {
+     "id": 1867,
+     "tok": "AB",
+     "logit": 20.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    18.881208001403138,
+    17.871292016934603,
+    17.801957990741357
+   ]
+  },
+  {
+   "item_id": "S09",
+   "prompt_tokens": 112,
+   "class_logits": [
+    28.375,
+    27.875,
+    27.75,
+    30.0
+   ],
+   "full_vocab_logsumexp": 30.352001490123996,
+   "class_mass_full_vocab": 0.9998827109788758,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.0
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.375
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.75
+    },
+    {
+     "id": 9548,
+     "tok": "BD",
+     "logit": 20.5
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.9818750184495,
+    17.44004202191718,
+    17.43333399645053
+   ]
+  },
+  {
+   "item_id": "S10",
+   "prompt_tokens": 112,
+   "class_logits": [
+    28.75,
+    24.125,
+    26.125,
+    29.125
+   ],
+   "full_vocab_logsumexp": 29.681638495338596,
+   "class_mass_full_vocab": 0.999436500596349,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.125
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.75
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.125
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 24.125
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 21.625
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.1471250068862,
+    17.20733300317079,
+    17.352625000057742
+   ]
+  },
+  {
+   "item_id": "S11",
+   "prompt_tokens": 106,
+   "class_logits": [
+    28.375,
+    25.5,
+    26.875,
+    31.625
+   ],
+   "full_vocab_logsumexp": 31.673479250362956,
+   "class_mass_full_vocab": 0.999942651605414,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 31.625
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.375
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.5
+    },
+    {
+     "id": 6352,
+     "tok": "DA",
+     "logit": 21.0
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.023833002895117,
+    17.177792004076764,
+    16.97662498918362
+   ]
+  },
+  {
+   "item_id": "S12",
+   "prompt_tokens": 111,
+   "class_logits": [
+    29.625,
+    27.875,
+    27.75,
+    29.625
+   ],
+   "full_vocab_logsumexp": 30.46981198050879,
+   "class_mass_full_vocab": 0.9998233155219667,
+   "top5": [
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.625
+    },
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 29.625
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.875
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.75
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 20.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.37620899803005,
+    17.119124997407198,
+    17.186458018841222
+   ]
+  },
+  {
+   "item_id": "S13",
+   "prompt_tokens": 112,
+   "class_logits": [
+    28.125,
+    27.0,
+    27.875,
+    28.75
+   ],
+   "full_vocab_logsumexp": 29.504443264872762,
+   "class_mass_full_vocab": 0.9997507813713415,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 28.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 28.125
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.875
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 27.0
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 19.75
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.11683301255107,
+    17.090250010369346,
+    17.333790980046615
+   ]
+  },
+  {
+   "item_id": "S14",
+   "prompt_tokens": 113,
+   "class_logits": [
+    29.5,
+    26.375,
+    27.75,
+    30.75
+   ],
+   "full_vocab_logsumexp": 31.04951713790449,
+   "class_mass_full_vocab": 0.9997575155255001,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.75
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.5
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 27.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 26.375
+    },
+    {
+     "id": 1808,
+     "tok": "AD",
+     "logit": 22.125
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.22016598796472,
+    17.108542000642046,
+    17.2274170035962
+   ]
+  },
+  {
+   "item_id": "S15",
+   "prompt_tokens": 111,
+   "class_logits": [
+    29.25,
+    25.5,
+    26.75,
+    30.875
+   ],
+   "full_vocab_logsumexp": 31.072086419115973,
+   "class_mass_full_vocab": 0.9998824213365289,
+   "top5": [
+    {
+     "id": 35,
+     "tok": "D",
+     "logit": 30.875
+    },
+    {
+     "id": 32,
+     "tok": "A",
+     "logit": 29.25
+    },
+    {
+     "id": 34,
+     "tok": "C",
+     "logit": 26.75
+    },
+    {
+     "id": 33,
+     "tok": "B",
+     "logit": 25.5
+    },
+    {
+     "id": 49,
+     "tok": "R",
+     "logit": 20.875
+    }
+   ],
+   "prefill_ms_repeats": [
+    17.26500000222586,
+    17.560833017341793,
+    17.359499994199723
+   ]
+  }
+ ],
+ "peak_after_scoring_bytes": 1169945348,
+ "generation": [
+  {
+   "prompt": "Write a concise 60-word engineering explanation of hydraulic pump cavitation and bearing wear.",
+   "repeat": 0,
+   "warmup": true,
+   "n_stream_events": 109,
+   "ttft_s": 0.04255204100627452,
+   "total_s": 1.0144286660070065,
+   "inter_event_s": [
+    0.009377374983159825,
+    0.008645666996017098,
+    0.00923795800190419,
+    0.008690250018844381,
+    0.009244791988749057,
+    0.008909458003472537,
+    0.00898245899588801,
+    0.008871541009284556,
+    0.008929417002946138,
+    0.009130332997301593,
+    0.008637666993308812,
+    0.00918058300158009,
+    0.008662625012220815,
+    0.009143124974798411,
+    0.008650959003716707,
+    0.009156707994407043,
+    0.008623333007562906,
+    0.00916954199783504,
+    0.008782667020568624,
+    0.009029332984937355,
+    0.008869832992786542,
+    0.008947958995122463,
+    0.00918600001023151,
+    0.009185166010865942,
+    0.009143792005488649,
+    0.008655541983898729,
+    0.009372875007102266,
+    0.008906415983801708,
+    0.009344834019429982,
+    0.008808624988887459,
+    0.008995375013910234,
+    0.008913290977943689,
+    0.008968709007604048,
+    0.008879541011992842,
+    0.008935999998357147,
+    0.009104541997658089,
+    0.008665166998980567,
+    0.009107999998377636,
+    0.008649791008792818,
+    0.009168166987365112,
+    0.008634541998617351,
+    0.00917162501718849,
+    0.008642000000691041,
+    0.009065165999345481,
+    0.008787208993453532,
+    0.00916466600028798,
+    0.009408124984474853,
+    0.009109083999646828,
+    0.009334875008789822,
+    0.008649416005937383,
+    0.00923083399538882,
+    0.0087000000057742,
+    0.009258250007405877,
+    0.008654665987705812,
+    0.009248124988516793,
+    0.008809459017356858,
+    0.009028415981447324,
+    0.008818041998893023,
+    0.008989624999230728,
+    0.008898375002900138,
+    0.00895645801210776,
+    0.009142124996287748,
+    0.008645166992209852,
+    0.009079208015464246,
+    0.008836583991069347,
+    0.00930599999264814,
+    0.0086426250054501,
+    0.009355165995657444,
+    0.008810125000309199,
+    0.009125459007918835,
+    0.008883416012395173,
+    0.008962249994510785,
+    0.008909416996175423,
+    0.009104583004955202,
+    0.009274791984353215,
+    0.008847917022649199,
+    0.009245875000488013,
+    0.008657582977320999,
+    0.00917704199673608,
+    0.008696500008227304,
+    0.009183832997223362,
+    0.00885554199339822,
+    0.008957500016549602,
+    0.009217165992595255,
+    0.008954624994657934,
+    0.008916125021642074,
+    0.008930041978601366,
+    0.009122375020524487,
+    0.008665291999932379,
+    0.009370624989969656,
+    0.008721541002159938,
+    0.009514500008663163,
+    0.009214458987116814,
+    0.009131791011895984,
+    0.009109958977205679,
+    0.00903662500786595,
+    0.008937665988923982,
+    0.008952584001235664,
+    0.009283958002924919,
+    0.008735000010346994,
+    0.009285500011174008,
+    0.009332999994512647,
+    0.00947816699044779,
+    0.008763207995798439,
+    0.009234083001501858,
+    0.008919500018237159,
+    0.00902449997374788,
+    0.008901250024791807
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 1473.7218772651527,
+   "mlx_generation_tokens": 109,
+   "mlx_generation_tps": 112.14692214877012,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Write a concise 60-word engineering explanation of hydraulic pump cavitation and bearing wear.",
+   "repeat": 1,
+   "warmup": false,
+   "n_stream_events": 109,
+   "ttft_s": 0.020409332995768636,
+   "total_s": 0.9941333750030026,
+   "inter_event_s": [
+    0.009349208005005494,
+    0.008622291992651299,
+    0.009138792025623843,
+    0.008783790981397033,
+    0.009058666997589171,
+    0.008801042014965788,
+    0.008958833001088351,
+    0.009057832998223603,
+    0.009110499988310039,
+    0.009202000015648082,
+    0.008711208996828645,
+    0.009149207995506003,
+    0.008655749988975003,
+    0.00919887502095662,
+    0.00878670800011605,
+    0.009240791987394914,
+    0.00902766699437052,
+    0.00896787500823848,
+    0.008859958004904911,
+    0.00902595798834227,
+    0.009525458997813985,
+    0.008789083018200472,
+    0.009180832974379882,
+    0.008741625002585351,
+    0.009192416997393593,
+    0.00866991700604558,
+    0.009251250012312084,
+    0.008769957988988608,
+    0.009493707999354228,
+    0.008834959007799625,
+    0.008925833011744544,
+    0.008826957986457273,
+    0.008908791991416365,
+    0.009212917007971555,
+    0.008678374986629933,
+    0.009190666023641825,
+    0.0086639589862898,
+    0.009167707990854979,
+    0.008769667008891702,
+    0.009141374990576878,
+    0.008818791015073657,
+    0.009031666995724663,
+    0.00885533299879171,
+    0.008924791996832937,
+    0.008880167006282136,
+    0.009165374998701736,
+    0.009682166011771187,
+    0.008698583988007158,
+    0.009212250006385148,
+    0.00868616599473171,
+    0.008783375000348315,
+    0.008647874987218529,
+    0.008625709015177563,
+    0.00866220801253803,
+    0.00919516698922962,
+    0.008811500010779127,
+    0.009047582978382707,
+    0.008926875016186386,
+    0.00898970800335519,
+    0.015908708999631926,
+    0.006529832986416295,
+    0.009992957988288254,
+    0.010794584028190002,
+    0.010767624975414947,
+    0.009355916001368314,
+    0.008704334002686664,
+    0.009166041010757908,
+    0.008847541990689933,
+    0.009008249995531514,
+    0.00885325000854209,
+    0.008957667014328763,
+    0.008854040992446244,
+    0.008944999979576096,
+    0.00915295901359059,
+    0.008701249986188486,
+    0.009307708009146154,
+    0.008667082991451025,
+    0.00919741700636223,
+    0.00868708299822174,
+    0.00925254201865755,
+    0.008873499988112599,
+    0.009173708007438108,
+    0.008860583999194205,
+    0.008976707991678268,
+    0.009365542005980387,
+    0.008747790998313576,
+    0.009115458989981562,
+    0.008651708019897342,
+    0.009197124978527427,
+    0.008649791998323053,
+    0.009294041024986655,
+    0.008724583982257172,
+    0.008660499996040016,
+    0.008653875003801659,
+    0.008652874996187165,
+    0.008616916020400822,
+    0.00862466698163189,
+    0.00864879201981239,
+    0.008592457976192236,
+    0.00858466702629812,
+    0.008828540972899646,
+    0.009018875018227845,
+    0.008734083996387199,
+    0.008716540993191302,
+    0.00869179199798964,
+    0.008742792007979006,
+    0.00862745800986886,
+    0.008759166987147182
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 2341.730762842426,
+   "mlx_generation_tokens": 109,
+   "mlx_generation_tps": 111.93859808569789,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Write a concise 60-word engineering explanation of hydraulic pump cavitation and bearing wear.",
+   "repeat": 2,
+   "warmup": false,
+   "n_stream_events": 109,
+   "ttft_s": 0.01951970800291747,
+   "total_s": 1.038812874990981,
+   "inter_event_s": [
+    0.008617416984634474,
+    0.008589625009335577,
+    0.00854987499769777,
+    0.008603791007772088,
+    0.00860637499135919,
+    0.008749417000217363,
+    0.008835499989800155,
+    0.008817541995085776,
+    0.009369000006699935,
+    0.009158375003607944,
+    0.009315625007729977,
+    0.009673874999862164,
+    0.009218624996719882,
+    0.009183415997540578,
+    0.009272083989344537,
+    0.009180916007608175,
+    0.008789125015027821,
+    0.00914616699446924,
+    0.00910374999511987,
+    0.009617250005248934,
+    0.008942166983615607,
+    0.009048125008121133,
+    0.009391541010700166,
+    0.009783624991541728,
+    0.009406917000887915,
+    0.009347832994535565,
+    0.009395458997460082,
+    0.009483000001637265,
+    0.009844415995758027,
+    0.009450459008803591,
+    0.009574458003044128,
+    0.009266250010114163,
+    0.009387041995069012,
+    0.009388374979607761,
+    0.009535041026538238,
+    0.009303833998274058,
+    0.009306291001848876,
+    0.009808208997128531,
+    0.009235999983502552,
+    0.009194875019602478,
+    0.009431624988792464,
+    0.009322583005996421,
+    0.009357499977340922,
+    0.009594750008545816,
+    0.009653000015532598,
+    0.009487332979915664,
+    0.009548083995468915,
+    0.009414083004230633,
+    0.009511458018096164,
+    0.00943666699458845,
+    0.009607666986994445,
+    0.009581040998455137,
+    0.009672084008343518,
+    0.00943945799372159,
+    0.009466957999393344,
+    0.009497417020611465,
+    0.009529167000437155,
+    0.009496415994362906,
+    0.009770208998816088,
+    0.009656415990320966,
+    0.009396042005391791,
+    0.009090792009374127,
+    0.009780082997167483,
+    0.012832749984227121,
+    0.011231333017349243,
+    0.00973258400335908,
+    0.009490457974607125,
+    0.009491333010373637,
+    0.009295374999055639,
+    0.00965237501077354,
+    0.009550291986670345,
+    0.01001537500997074,
+    0.009869667002931237,
+    0.009503624984063208,
+    0.009635791007895023,
+    0.009558666992234066,
+    0.00951966701541096,
+    0.009631124994484708,
+    0.009516165999229997,
+    0.009613583999453112,
+    0.009259665996069089,
+    0.00938229201710783,
+    0.009589875000528991,
+    0.009563832980347797,
+    0.008761417004279792,
+    0.009356833004858345,
+    0.008836541994241998,
+    0.010868457990000024,
+    0.009900667006149888,
+    0.00969329199870117,
+    0.009471708006458357,
+    0.009050374996149912,
+    0.009964750002836809,
+    0.009254958014935255,
+    0.00922466698102653,
+    0.009244375018170103,
+    0.009318750002421439,
+    0.009496791986748576,
+    0.008960540988482535,
+    0.009505792026175186,
+    0.008988499990664423,
+    0.009665374993346632,
+    0.009155375009868294,
+    0.00921179199940525,
+    0.009838291007326916,
+    0.009503499983111396,
+    0.009786542010260746,
+    0.009065541991731152
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 2443.4517702997496,
+   "mlx_generation_tokens": 109,
+   "mlx_generation_tps": 106.93609329648878,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Write a concise 60-word engineering explanation of hydraulic pump cavitation and bearing wear.",
+   "repeat": 3,
+   "warmup": false,
+   "n_stream_events": 109,
+   "ttft_s": 0.021070500020869076,
+   "total_s": 1.0067773330083583,
+   "inter_event_s": [
+    0.009487915987847373,
+    0.009039583994308487,
+    0.009468125004786998,
+    0.009268750000046566,
+    0.00975945798563771,
+    0.009646667022025213,
+    0.009378791000926867,
+    0.009188083990011364,
+    0.009360625001136214,
+    0.009753082995302975,
+    0.00904804200399667,
+    0.009531040996080264,
+    0.009300125006120652,
+    0.009265208995202556,
+    0.009101791016291827,
+    0.00965495899436064,
+    0.009348082996439189,
+    0.008849957986967638,
+    0.009493042016401887,
+    0.00904954198631458,
+    0.009492875018622726,
+    0.009127790981438011,
+    0.009568875015247613,
+    0.009457874984946102,
+    0.009298292017774656,
+    0.009450166980968788,
+    0.008873832994140685,
+    0.009371833002660424,
+    0.009084084013011307,
+    0.009420874994248152,
+    0.009047916013514623,
+    0.009515291982097551,
+    0.008962666994193569,
+    0.009168041025986895,
+    0.009363499993924052,
+    0.00879458399140276,
+    0.00921474999631755,
+    0.00881229099468328,
+    0.00911291700322181,
+    0.008695791999343783,
+    0.009305208019213751,
+    0.008905791997676715,
+    0.009213874989654869,
+    0.008896374987671152,
+    0.009015750023536384,
+    0.0088675000006333,
+    0.0090592079795897,
+    0.009259958023903891,
+    0.008767208986682817,
+    0.009139541012700647,
+    0.008769958978518844,
+    0.009281958016799763,
+    0.008944625005824491,
+    0.009256332996301353,
+    0.008869249984854832,
+    0.0090005419915542,
+    0.00893625000026077,
+    0.009007583023048937,
+    0.009169958997517824,
+    0.009295249998103827,
+    0.009377499984111637,
+    0.008762291021412238,
+    0.009309791988926008,
+    0.008995832991786301,
+    0.00907383402227424,
+    0.008843957999488339,
+    0.009036291972734034,
+    0.008834833017317578,
+    0.009001541999168694,
+    0.009077249997062609,
+    0.008729583001695573,
+    0.00910691698663868,
+    0.008709916000952944,
+    0.009163709008134902,
+    0.008914125006413087,
+    0.00913162500364706,
+    0.008857165987137705,
+    0.009043625002959743,
+    0.00882616700255312,
+    0.009018167009344324,
+    0.00883345797774382,
+    0.009011542017105967,
+    0.008902375004254282,
+    0.008907415991416201,
+    0.009057291987119243,
+    0.009525125002255663,
+    0.008924708003178239,
+    0.009551124996505678,
+    0.008739667013287544,
+    0.00907516700681299,
+    0.009150957979727536,
+    0.009229957999195904,
+    0.009137250017374754,
+    0.009059417003300041,
+    0.009531291987514123,
+    0.008959583006799221,
+    0.009339707990875468,
+    0.008851916994899511,
+    0.00922433301457204,
+    0.008852917002514005,
+    0.009189999982481822,
+    0.008926958020310849,
+    0.00911683400045149,
+    0.00889683299465105,
+    0.009038082993356511,
+    0.009202874993206933,
+    0.008695833996171132,
+    0.00917083301465027
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 2267.601047653366,
+   "mlx_generation_tokens": 109,
+   "mlx_generation_tps": 110.57804075248784,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Explain in about 80 words why a thermocouple can read -999 C and how a technician should check it.",
+   "repeat": 0,
+   "warmup": true,
+   "n_stream_events": 128,
+   "ttft_s": 0.020611707994248718,
+   "total_s": 1.1719400419970043,
+   "inter_event_s": [
+    0.009017500007757917,
+    0.008876999985659495,
+    0.008970542025053874,
+    0.009310583001933992,
+    0.00873641698854044,
+    0.009275666991015896,
+    0.008742541016545147,
+    0.009241124993423,
+    0.008914749982068315,
+    0.00967125000897795,
+    0.009076584014110267,
+    0.009128665988100693,
+    0.008984375017462298,
+    0.009158499975455925,
+    0.009277292003389448,
+    0.008690707996720448,
+    0.009197917010169476,
+    0.008693917014170438,
+    0.009167790994979441,
+    0.008670791983604431,
+    0.009129500016570091,
+    0.008784207981079817,
+    0.009188334021018818,
+    0.009137457993347198,
+    0.009309207991464064,
+    0.009080000018002465,
+    0.008991541981231421,
+    0.009127958008321002,
+    0.008693916985066608,
+    0.009201542008668184,
+    0.008684208005433902,
+    0.009230958006810397,
+    0.008843999996315688,
+    0.009054499998455867,
+    0.008874624996678904,
+    0.0089508339879103,
+    0.008846666023600847,
+    0.008999583980767056,
+    0.00888187499367632,
+    0.008996541000669822,
+    0.009117959009017795,
+    0.008762500016018748,
+    0.00915808297577314,
+    0.00868804199853912,
+    0.009169000026304275,
+    0.008701832994120196,
+    0.00916483299806714,
+    0.008958374994108453,
+    0.008981791994301602,
+    0.008872500009601936,
+    0.008990333008114249,
+    0.008862958988174796,
+    0.008959041006164625,
+    0.009188124997308478,
+    0.008711083995876834,
+    0.0091837499930989,
+    0.008652958000311628,
+    0.009124958014581352,
+    0.00867383400327526,
+    0.009423040988622233,
+    0.008881624991772696,
+    0.009119374997681007,
+    0.008819875016342849,
+    0.00901099998736754,
+    0.008880084002157673,
+    0.008982333005405962,
+    0.009236749989213422,
+    0.008732417016290128,
+    0.009130374994128942,
+    0.008704375009983778,
+    0.009200790984323248,
+    0.008840209018671885,
+    0.009071665990632027,
+    0.008924083987949416,
+    0.009068166022188962,
+    0.00920637499075383,
+    0.009037249983521178,
+    0.008913500001654029,
+    0.008950167015427724,
+    0.009112667001318187,
+    0.008694957999978215,
+    0.009240749990567565,
+    0.008704958017915487,
+    0.009189458971377462,
+    0.009100333001697436,
+    0.009102000010898337,
+    0.008896000013919547,
+    0.00908712498494424,
+    0.008857417007675394,
+    0.009019582998007536,
+    0.009341166995000094,
+    0.008758290990954265,
+    0.009205000009387732,
+    0.008733166992897168,
+    0.009234791999915615,
+    0.008798583003226668,
+    0.009208542003761977,
+    0.008914833015296608,
+    0.009240999992471188,
+    0.009031166991917416,
+    0.009247750014765188,
+    0.00914599999669008,
+    0.009271457995055243,
+    0.009798457991564646,
+    0.009008666995214298,
+    0.009550750022754073,
+    0.009111916995607316,
+    0.009326707979198545,
+    0.009150875004706904,
+    0.00930895801866427,
+    0.00944970897398889,
+    0.009047375002410263,
+    0.009399208007380366,
+    0.008960333012510091,
+    0.00976583399460651,
+    0.009192333003738895,
+    0.009364333003759384,
+    0.009202874993206933,
+    0.009292792004998773,
+    0.009460917004616931,
+    0.009090874984394759,
+    0.009437083004740998,
+    0.009063083009095863,
+    0.00949479200062342,
+    0.00943420798284933,
+    0.009289292007451877,
+    0.009123166993958876
+   ],
+   "mlx_prompt_tokens": 57,
+   "mlx_prompt_tps": 2811.2977060852136,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 111.17373483368684,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Explain in about 80 words why a thermocouple can read -999 C and how a technician should check it.",
+   "repeat": 1,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.021047291986178607,
+   "total_s": 1.252280167012941,
+   "inter_event_s": [
+    0.009401625022292137,
+    0.00922279097721912,
+    0.00935908401152119,
+    0.009553790994687006,
+    0.009474249993218109,
+    0.00945625000167638,
+    0.009010917012346908,
+    0.009553999989293516,
+    0.00911812501726672,
+    0.00936937498045154,
+    0.00897925000754185,
+    0.00931045800098218,
+    0.009123208990786225,
+    0.009366458019940183,
+    0.00939591700443998,
+    0.008913040976040065,
+    0.009319209028035402,
+    0.00895266598672606,
+    0.009510625008260831,
+    0.009189042000798509,
+    0.00929308298509568,
+    0.009048667008755729,
+    0.009146541997324675,
+    0.009364208002807572,
+    0.008863875002134591,
+    0.009224707988323644,
+    0.008776542003033683,
+    0.009338292002212256,
+    0.009041250013979152,
+    0.009218999999575317,
+    0.009060249984031543,
+    0.009347040991997346,
+    0.009123334020841867,
+    0.009209249983541667,
+    0.009398958005476743,
+    0.009197583014611155,
+    0.00981324998429045,
+    0.009142750001046807,
+    0.009467124997172505,
+    0.00942245899932459,
+    0.009307958011049777,
+    0.009385666984599084,
+    0.008861583017278463,
+    0.00940037498367019,
+    0.008900582994101569,
+    0.009425750002264977,
+    0.008830792008666322,
+    0.009477999992668629,
+    0.009478082996793091,
+    0.009352584020234644,
+    0.009804625005926937,
+    0.009360540978377685,
+    0.009505834023002535,
+    0.009495832986431196,
+    0.009366624988615513,
+    0.00942595800734125,
+    0.009366792015498504,
+    0.009631707973312587,
+    0.009385584009578452,
+    0.009298000019043684,
+    0.009246957983123139,
+    0.009488375013461336,
+    0.01014445797773078,
+    0.009724959003506228,
+    0.009120833012275398,
+    0.009343416983028874,
+    0.009500333020696416,
+    0.011864083004184067,
+    0.011328791995765641,
+    0.011263708001933992,
+    0.010543708980549127,
+    0.010045500006526709,
+    0.010188125015702099,
+    0.010084582987474278,
+    0.010414541990030557,
+    0.010519583011046052,
+    0.01011199998902157,
+    0.010219457995845005,
+    0.009924209007294849,
+    0.01019179099239409,
+    0.010307250020559877,
+    0.0103717919846531,
+    0.009869542001979426,
+    0.009912625013384968,
+    0.010132750001503155,
+    0.009994833002565429,
+    0.010474707989487797,
+    0.009627249994082376,
+    0.01037479200749658,
+    0.010490499989828095,
+    0.01030829199589789,
+    0.009853750001639128,
+    0.009733708022395149,
+    0.010590624995529652,
+    0.009985041979234666,
+    0.010174875002121553,
+    0.009650457999669015,
+    0.00975345799815841,
+    0.010046709008747712,
+    0.0100431659957394,
+    0.010107792011694983,
+    0.009667750011431053,
+    0.009608749998733401,
+    0.009976332978112623,
+    0.01009854199946858,
+    0.009786625014385208,
+    0.010123582993401214,
+    0.009848292014794424,
+    0.010153541981708258,
+    0.009900458011543378,
+    0.009694707987364382,
+    0.010343667003326118,
+    0.009615749993827194,
+    0.01008266702410765,
+    0.010015457984991372,
+    0.00975050000124611,
+    0.010353207995649427,
+    0.009802459011552855,
+    0.010032332997070625,
+    0.009877042000880465,
+    0.01001758300117217,
+    0.010412207979243249,
+    0.009984042000724003,
+    0.010073875018861145,
+    0.009811124997213483,
+    0.009864749998087063,
+    0.010123167012352496
+   ],
+   "mlx_prompt_tokens": 57,
+   "mlx_prompt_tps": 2755.559001505353,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 103.95631966629334,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Explain in about 80 words why a thermocouple can read -999 C and how a technician should check it.",
+   "repeat": 2,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.022801124985562637,
+   "total_s": 1.2887658329855185,
+   "inter_event_s": [
+    0.010138957994058728,
+    0.010169333021622151,
+    0.009720208996441215,
+    0.009795499994652346,
+    0.009685083001386374,
+    0.010021624999353662,
+    0.009664332988904789,
+    0.009675125009380281,
+    0.010189833992626518,
+    0.010006708005676046,
+    0.011078832991188392,
+    0.010727542015956715,
+    0.011085541977081448,
+    0.009942708013113588,
+    0.010536541987676173,
+    0.009901458019157872,
+    0.010435457981657237,
+    0.010047625022707507,
+    0.010416374978376552,
+    0.010000084002967924,
+    0.010300082998583093,
+    0.011243542016018182,
+    0.010559832997387275,
+    0.010286749980878085,
+    0.010926583025138825,
+    0.010046874987892807,
+    0.010118209000211209,
+    0.010238165996270254,
+    0.010072792007122189,
+    0.010208374995272607,
+    0.010595333005767316,
+    0.010101749998284504,
+    0.010383166983956471,
+    0.010230208019493148,
+    0.009899124997900799,
+    0.010185708990320563,
+    0.010019416018621996,
+    0.010106542002176866,
+    0.010311916994396597,
+    0.010881915979553014,
+    0.010502667020773515,
+    0.009451124991755933,
+    0.011476417013909668,
+    0.013555540994275361,
+    0.011231916985707358,
+    0.012401917017996311,
+    0.011177915992448106,
+    0.009743542002979666,
+    0.009837999998126179,
+    0.009497999999439344,
+    0.010037125000962988,
+    0.009830374998273328,
+    0.00962283299304545,
+    0.009827750007389113,
+    0.010505666985409334,
+    0.010392500000307336,
+    0.010447750013554469,
+    0.009943666984327137,
+    0.009698000008938834,
+    0.00965833300142549,
+    0.009181041998090222,
+    0.009634624992031604,
+    0.008894916012650356,
+    0.009390416991664097,
+    0.009251500014215708,
+    0.00969849998364225,
+    0.009805500012589619,
+    0.00952787499409169,
+    0.01000395801384002,
+    0.009923042001901194,
+    0.009914499998558313,
+    0.010060291999252513,
+    0.009824790991842747,
+    0.009786791983060539,
+    0.010678083024686202,
+    0.01038374999188818,
+    0.0112932919873856,
+    0.012229000014485791,
+    0.009747083007823676,
+    0.00983308398281224,
+    0.009477290994254872,
+    0.009654459019657224,
+    0.009609832981368527,
+    0.009616374998586252,
+    0.009708583005703986,
+    0.009783584013348445,
+    0.009532915981253609,
+    0.00970620900625363,
+    0.009282125014578924,
+    0.009675040986621752,
+    0.009621375007554889,
+    0.00975070899585262,
+    0.009687749989097938,
+    0.009665457997471094,
+    0.00965012502274476,
+    0.009511541982647032,
+    0.009677291003754362,
+    0.009553542011417449,
+    0.009801624983083457,
+    0.00985987501917407,
+    0.009514707984635606,
+    0.009708083991426975,
+    0.009898958000121638,
+    0.009805875015445054,
+    0.009885417006444186,
+    0.0098085829813499,
+    0.009345083002699539,
+    0.009286334010539576,
+    0.009385499986819923,
+    0.00937462502042763,
+    0.009326957981102169,
+    0.009701667004264891,
+    0.009319250006228685,
+    0.009351707994937897,
+    0.009503375011263415,
+    0.009270749986171722,
+    0.009382874995935708,
+    0.009297375014284626,
+    0.009239500010153279,
+    0.009636207978473976,
+    0.009339125012047589,
+    0.009417249995749444,
+    0.009449292003409937,
+    0.009577082993928343,
+    0.009354959009215236,
+    0.009007999993627891,
+    0.009092207998037338
+   ],
+   "mlx_prompt_tokens": 57,
+   "mlx_prompt_tps": 2539.475139913209,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 101.10668374569374,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Explain in about 80 words why a thermocouple can read -999 C and how a technician should check it.",
+   "repeat": 3,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.02063533299951814,
+   "total_s": 1.2369766249903478,
+   "inter_event_s": [
+    0.009451416990486905,
+    0.009498833009274676,
+    0.00965870899381116,
+    0.009714375017210841,
+    0.009375082998303697,
+    0.009457542008021846,
+    0.009391040977789089,
+    0.009618334006518126,
+    0.009453458013013005,
+    0.009708166995551437,
+    0.009645374986575916,
+    0.009598500007996336,
+    0.009732832986628637,
+    0.010097999998833984,
+    0.010297291999449953,
+    0.010502208024263382,
+    0.009654833003878593,
+    0.00967962498543784,
+    0.011499541986268014,
+    0.012240417010616511,
+    0.011067250015912578,
+    0.010352582990890369,
+    0.013133458007359877,
+    0.00939962497795932,
+    0.009548041998641565,
+    0.00986062502488494,
+    0.010304416995495558,
+    0.010184874990954995,
+    0.010012250015279278,
+    0.00965462499880232,
+    0.009510124975349754,
+    0.009492875018622726,
+    0.009985707991290838,
+    0.009549250011332333,
+    0.010328332980861887,
+    0.010397375008324161,
+    0.010467584012076259,
+    0.009686207980848849,
+    0.009759208012837917,
+    0.009425666998140514,
+    0.009513208002317697,
+    0.009410667000338435,
+    0.009402124996995553,
+    0.00919362501008436,
+    0.009558749996358529,
+    0.009221582993632182,
+    0.009284500003559515,
+    0.00927608399069868,
+    0.0103708750102669,
+    0.009530290990369394,
+    0.009519334009382874,
+    0.00946075000683777,
+    0.00957366600050591,
+    0.009689583996078,
+    0.009547082998324186,
+    0.009596874995622784,
+    0.009385624987771735,
+    0.009391083003720269,
+    0.009702167008072138,
+    0.010155833006137982,
+    0.00959233398316428,
+    0.008811291016172618,
+    0.009649416984757408,
+    0.009572667011525482,
+    0.00909758298075758,
+    0.009481208020588383,
+    0.008750459004659206,
+    0.00953233300242573,
+    0.008744874998228624,
+    0.009586624975781888,
+    0.008906333008781075,
+    0.009452917001908645,
+    0.009055750007973984,
+    0.00920708299963735,
+    0.0091250840050634,
+    0.009609415981685743,
+    0.009468750009546056,
+    0.008731916983379051,
+    0.009497292019659653,
+    0.00950074999127537,
+    0.0092644999967888,
+    0.009085916011827067,
+    0.009192249999614432,
+    0.0101779589895159,
+    0.009374790999572724,
+    0.009651250002207235,
+    0.008666709007229656,
+    0.009539541002595797,
+    0.008935208985349163,
+    0.009268416004488245,
+    0.009027916996274143,
+    0.009075333015061915,
+    0.009438541979761794,
+    0.008698792022187263,
+    0.009456290979869664,
+    0.009337666997453198,
+    0.00938670799951069,
+    0.008856584026943892,
+    0.009659707982791588,
+    0.00949758299975656,
+    0.009123458992689848,
+    0.009538791025988758,
+    0.00930545898154378,
+    0.009389290993567556,
+    0.008833792002405971,
+    0.009518375009065494,
+    0.009910166991176084,
+    0.010390458017354831,
+    0.009889582986943424,
+    0.008750584005611017,
+    0.009529250004561618,
+    0.00949774999753572,
+    0.009324582992121577,
+    0.009458082990022376,
+    0.00922170901321806,
+    0.00913474999833852,
+    0.00913529100944288,
+    0.009548792004352435,
+    0.00927741697523743,
+    0.009614291018806398,
+    0.008873209008015692,
+    0.009759290987858549,
+    0.009690167004009709,
+    0.009114749991567805,
+    0.009706375014502555,
+    0.008838041976559907,
+    0.009822457999689505
+   ],
+   "mlx_prompt_tokens": 57,
+   "mlx_prompt_tps": 2813.0146235675547,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 105.23203249100494,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "List the first five safety actions after an ammonia leak alarm in a refrigeration plant.",
+   "repeat": 0,
+   "warmup": true,
+   "n_stream_events": 128,
+   "ttft_s": 0.02090870900428854,
+   "total_s": 1.1978015420027077,
+   "inter_event_s": [
+    0.009090915991691872,
+    0.009375666995765641,
+    0.008706958004040644,
+    0.009434334002435207,
+    0.009254541015252471,
+    0.0094026250008028,
+    0.008912583987694234,
+    0.009432082995772362,
+    0.009575000003678724,
+    0.00907212498714216,
+    0.009643917001085356,
+    0.009464125003432855,
+    0.00940395801444538,
+    0.008744291990296915,
+    0.00946279100026004,
+    0.008948375005275011,
+    0.009274624986574054,
+    0.009133542014751583,
+    0.009152457991149276,
+    0.009434959007194266,
+    0.008706124994205311,
+    0.009499458014033735,
+    0.008752416993957013,
+    0.009477832994889468,
+    0.008696417004102841,
+    0.009416332992259413,
+    0.009131833008723333,
+    0.00962974998401478,
+    0.009854500007349998,
+    0.008789500017883256,
+    0.00952116699772887,
+    0.009280874975956976,
+    0.009702208015369251,
+    0.008820458984700963,
+    0.009308291017077863,
+    0.009159792010905221,
+    0.009199957974487916,
+    0.009509292023722082,
+    0.008777332986937836,
+    0.009672709013102576,
+    0.00889995798934251,
+    0.00955570800579153,
+    0.00898374998359941,
+    0.009503667009994388,
+    0.009157666994724423,
+    0.009225665999110788,
+    0.009684666991233826,
+    0.009493000019574538,
+    0.009531082992907614,
+    0.00901404200703837,
+    0.009726666990900412,
+    0.009809290990233421,
+    0.009138000023085624,
+    0.009158542001387104,
+    0.009061624994501472,
+    0.009482291992753744,
+    0.008753583009820431,
+    0.009903957979986444,
+    0.008680709026521072,
+    0.009383290976984426,
+    0.009029042004840448,
+    0.009117583016632125,
+    0.009076458984054625,
+    0.009604457998648286,
+    0.009414458007086068,
+    0.008757875009905547,
+    0.009412166982656345,
+    0.009425666998140514,
+    0.009392458014190197,
+    0.009058124996954575,
+    0.009407250006916001,
+    0.009458791988436133,
+    0.009232499985955656,
+    0.009631083026761189,
+    0.008753207977861166,
+    0.009523875021841377,
+    0.00870449998183176,
+    0.00922900001751259,
+    0.008875792002072558,
+    0.009281499980716035,
+    0.008836583001539111,
+    0.00903141699382104,
+    0.008902375004254282,
+    0.010371750016929582,
+    0.010255125002004206,
+    0.009109332982916385,
+    0.009646459016948938,
+    0.009459290973609313,
+    0.009182792011415586,
+    0.009465625014854595,
+    0.009438624983886257,
+    0.009495875012362376,
+    0.008747749991016462,
+    0.009499500010861084,
+    0.008898624975699931,
+    0.00941908301319927,
+    0.009086250007385388,
+    0.009106541983783245,
+    0.009189250005874783,
+    0.00903516699327156,
+    0.009616458002710715,
+    0.00873716699425131,
+    0.009544958011247218,
+    0.00935737500549294,
+    0.009302374994149432,
+    0.009062041994184256,
+    0.009345583006506786,
+    0.009872583003016189,
+    0.008780083997407928,
+    0.009554916003253311,
+    0.009308334003435448,
+    0.009498665982391685,
+    0.008811334002530202,
+    0.009370708023197949,
+    0.009112791973166168,
+    0.009097833011765033,
+    0.009111124993069097,
+    0.009078750008484349,
+    0.009612082998501137,
+    0.008728999993763864,
+    0.00944654201157391,
+    0.008691541996086016,
+    0.009697166009573266,
+    0.009430541977053508,
+    0.009051833010744303,
+    0.009156542015261948,
+    0.009977999987313524
+   ],
+   "mlx_prompt_tokens": 46,
+   "mlx_prompt_tps": 2237.535397274429,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 108.75864676152733,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "List the first five safety actions after an ammonia leak alarm in a refrigeration plant.",
+   "repeat": 1,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.020483290980337188,
+   "total_s": 1.1958400000003166,
+   "inter_event_s": [
+    0.009313042013673112,
+    0.0089665419945959,
+    0.008937458012951538,
+    0.009128999983659014,
+    0.009633917012251914,
+    0.008993666007881984,
+    0.00923216697992757,
+    0.008668875001603737,
+    0.009398082998814061,
+    0.008839584013912827,
+    0.009036582981934771,
+    0.009007167012896389,
+    0.009395750006660819,
+    0.009850790986092761,
+    0.008774709014687687,
+    0.009439999994356185,
+    0.00924558300175704,
+    0.009466874995268881,
+    0.008854457992129028,
+    0.009535334014799446,
+    0.009479874977841973,
+    0.009187540999846533,
+    0.009434500010684133,
+    0.008742167003219947,
+    0.00956862501334399,
+    0.008689957991009578,
+    0.009482208988629282,
+    0.00867341601406224,
+    0.009518374979961663,
+    0.009055375005118549,
+    0.00911962499958463,
+    0.009098167007323354,
+    0.009678250004071742,
+    0.009467791998758912,
+    0.008772750006755814,
+    0.009508165996521711,
+    0.009439874993404374,
+    0.009379374998388812,
+    0.009090375009691343,
+    0.00936433399328962,
+    0.009541540988720953,
+    0.009116708999499679,
+    0.0095301250112243,
+    0.008735790994251147,
+    0.009502750006504357,
+    0.00866933399811387,
+    0.009663083008490503,
+    0.00898600000073202,
+    0.009159957990050316,
+    0.00903308400302194,
+    0.009198374988045543,
+    0.00945366601808928,
+    0.009296000003814697,
+    0.00939812499564141,
+    0.008769167005084455,
+    0.009529707982437685,
+    0.009483208996243775,
+    0.009137750021182,
+    0.009107749996474013,
+    0.009661374991992489,
+    0.009551666007610038,
+    0.009025374980410561,
+    0.010130959009984508,
+    0.008908540999982506,
+    0.00940354200429283,
+    0.009303667000494897,
+    0.009074416011571884,
+    0.009087083977647126,
+    0.009162166010355577,
+    0.009526209003524855,
+    0.008699540980160236,
+    0.009436375024961308,
+    0.009308209002483636,
+    0.00933529098983854,
+    0.009082999982638285,
+    0.00933495900244452,
+    0.009495208010775968,
+    0.009089125000173226,
+    0.0095407500048168,
+    0.009404416981851682,
+    0.009553083014907315,
+    0.008872000005794689,
+    0.0095934999990277,
+    0.009147749980911613,
+    0.009148833021754399,
+    0.009449167002458125,
+    0.008723499980987981,
+    0.009517291997326538,
+    0.009007790999021381,
+    0.009764500020537525,
+    0.00876745898858644,
+    0.009576208016369492,
+    0.009416666987817734,
+    0.00914149999152869,
+    0.009468375006690621,
+    0.009329082997282967,
+    0.00954820800689049,
+    0.008783792000031099,
+    0.009636500006308779,
+    0.009447582997381687,
+    0.00932279200060293,
+    0.009276124997995794,
+    0.009230791998561472,
+    0.00957683299202472,
+    0.008670582988997921,
+    0.00949162500910461,
+    0.008709584013558924,
+    0.009514290984952822,
+    0.008855666994350031,
+    0.009386000019731,
+    0.009043041995028034,
+    0.009336957999039441,
+    0.00977158299065195,
+    0.009188791998894885,
+    0.009522417007246986,
+    0.00941979099297896,
+    0.009486124996328726,
+    0.009181166999042034,
+    0.00943645799998194,
+    0.00955520902061835,
+    0.009080707997782156,
+    0.009518999984720722,
+    0.008737208001548424,
+    0.009536875004414469,
+    0.008764458994846791,
+    0.00944620801601559,
+    0.00905929200234823
+   ],
+   "mlx_prompt_tokens": 46,
+   "mlx_prompt_tps": 2284.8533661433235,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 108.90096655994269,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "List the first five safety actions after an ammonia leak alarm in a refrigeration plant.",
+   "repeat": 2,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.0203167500148993,
+   "total_s": 1.2072107910062186,
+   "inter_event_s": [
+    0.009456290979869664,
+    0.009280875005060807,
+    0.009537375008221716,
+    0.008963959000539035,
+    0.009454624989302829,
+    0.009470999997574836,
+    0.009131708007771522,
+    0.009424582996871322,
+    0.009288291999837384,
+    0.009526667010504752,
+    0.008722208003746346,
+    0.00945849998970516,
+    0.008962874999269843,
+    0.009216958016622812,
+    0.008995249983854592,
+    0.009098667011130601,
+    0.009374832996400073,
+    0.008659334009280428,
+    0.009407707984792069,
+    0.008685833017807454,
+    0.009360958996694535,
+    0.00926354099647142,
+    0.009330083994427696,
+    0.009092749998671934,
+    0.009339665994048119,
+    0.009507959010079503,
+    0.009066875005373731,
+    0.009471665980527177,
+    0.009310417022788897,
+    0.009482999972533435,
+    0.008747125015361235,
+    0.009380333009175956,
+    0.009330667002359405,
+    0.00907591698342003,
+    0.009043500002007931,
+    0.009044540987815708,
+    0.00955833401530981,
+    0.00868574998457916,
+    0.009451666002860293,
+    0.009258875012164935,
+    0.010278834000928327,
+    0.009765833005076274,
+    0.009406166995177045,
+    0.009678333008196205,
+    0.009387874975800514,
+    0.009646500024246052,
+    0.00898895799764432,
+    0.0096985419804696,
+    0.009500458021648228,
+    0.009273999981814995,
+    0.0099258340196684,
+    0.008786915976088494,
+    0.009583084000041708,
+    0.008697458019014448,
+    0.009560832986608148,
+    0.008764625003095716,
+    0.0095144170045387,
+    0.009139458008576185,
+    0.009354249981697649,
+    0.009501084015937522,
+    0.009255249984562397,
+    0.0095007500203792,
+    0.00875287500093691,
+    0.009513999975752085,
+    0.009406583005329594,
+    0.00922599999466911,
+    0.009761042019817978,
+    0.009786957991309464,
+    0.009462457994231954,
+    0.008728334010811523,
+    0.009406875004060566,
+    0.008754540991503745,
+    0.009578666999004781,
+    0.008929958014050499,
+    0.009326041996246204,
+    0.00917325000045821,
+    0.009108291997108608,
+    0.009453415987081826,
+    0.008744916995055974,
+    0.009540541999740526,
+    0.008690916001796722,
+    0.009530167008051649,
+    0.008757917006732896,
+    0.009547166002448648,
+    0.00935287500033155,
+    0.009158959001069888,
+    0.009485040995059535,
+    0.009302916994784027,
+    0.009480707987677306,
+    0.00876412499928847,
+    0.009496167011093348,
+    0.00907216701307334,
+    0.00930674999835901,
+    0.009013375005451962,
+    0.009143665985902771,
+    0.009220709005603567,
+    0.009250290982890874,
+    0.009480625012656674,
+    0.008968667010776699,
+    0.009467083000345156,
+    0.00929624997661449,
+    0.009429666999494657,
+    0.009076250018551946,
+    0.009763124980963767,
+    0.010010792000684887,
+    0.008890500001143664,
+    0.009654958004830405,
+    0.009789333009393886,
+    0.009873750008409843,
+    0.009938374976627529,
+    0.009681292023742571,
+    0.009929249994456768,
+    0.0091854170022998,
+    0.009879958000965416,
+    0.009394833003170788,
+    0.00972204198478721,
+    0.009958999988157302,
+    0.009336750023066998,
+    0.009832499985350296,
+    0.009366125013912097,
+    0.009752416983246803,
+    0.009600250021321699,
+    0.00960187497548759,
+    0.010083708009915426,
+    0.00927741700434126,
+    0.009848665999015793,
+    0.009443874994758517
+   ],
+   "mlx_prompt_tokens": 46,
+   "mlx_prompt_tps": 2301.222521584157,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 107.8429032805695,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "List the first five safety actions after an ammonia leak alarm in a refrigeration plant.",
+   "repeat": 3,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.021856000006664544,
+   "total_s": 1.2534039579913951,
+   "inter_event_s": [
+    0.009872374997939914,
+    0.009373666980536655,
+    0.0099271250073798,
+    0.009923791018081829,
+    0.009897874988382682,
+    0.009849041991401464,
+    0.009392208012286574,
+    0.009948583989171311,
+    0.009707040997454897,
+    0.009607625019270927,
+    0.010140917001990601,
+    0.009597291995305568,
+    0.009683249983936548,
+    0.009794416022486985,
+    0.010086666996357962,
+    0.010541041992837563,
+    0.009282082988647744,
+    0.009918291994836181,
+    0.009084041026653722,
+    0.009609499975340441,
+    0.009037542011355981,
+    0.009100249997572973,
+    0.009099749993765727,
+    0.009107624995522201,
+    0.015919000026769936,
+    0.008730166999157518,
+    0.008854457992129028,
+    0.01234529199427925,
+    0.009480875014560297,
+    0.009687165991635993,
+    0.009913958987453952,
+    0.009905415994580835,
+    0.010833250009454787,
+    0.010166624997509643,
+    0.009663459000876173,
+    0.01025087499874644,
+    0.008997333003208041,
+    0.010064583009807393,
+    0.00898541699280031,
+    0.010051499994006008,
+    0.009627082996303216,
+    0.009468042000662535,
+    0.00940112501848489,
+    0.009532083000522107,
+    0.009170208999421448,
+    0.00958899999386631,
+    0.009280416008550674,
+    0.009485291986493394,
+    0.00987275000079535,
+    0.008928333001676947,
+    0.009698584006400779,
+    0.009185165981762111,
+    0.009982834017137066,
+    0.008984707994386554,
+    0.00996920801117085,
+    0.00926900000195019,
+    0.01187070898595266,
+    0.010014083003625274,
+    0.009540333005134016,
+    0.010527249978622422,
+    0.009728208999149501,
+    0.008843125018756837,
+    0.009173166006803513,
+    0.010036874999059364,
+    0.009836249984800816,
+    0.009166292002191767,
+    0.009817707992624491,
+    0.009535792021779343,
+    0.009769249998498708,
+    0.008750791981583461,
+    0.00973979101399891,
+    0.00961570898653008,
+    0.009449416014831513,
+    0.008735749986954033,
+    0.009904250007821247,
+    0.009574124997016042,
+    0.009456875006435439,
+    0.008839416987029836,
+    0.009675375011283904,
+    0.0095951670082286,
+    0.009396082983585075,
+    0.009271791990613565,
+    0.009647750004660338,
+    0.009585166000761092,
+    0.009354834008263424,
+    0.009064415993634611,
+    0.009942042001057416,
+    0.010056416998850182,
+    0.009426791017176583,
+    0.009691874991403893,
+    0.009729499986860901,
+    0.009983249998185784,
+    0.009563917003106326,
+    0.009989625017624348,
+    0.00979512499179691,
+    0.00998895798693411,
+    0.009287042019423097,
+    0.009538249985780567,
+    0.009306958003435284,
+    0.009408667014213279,
+    0.009940291987732053,
+    0.00888412501080893,
+    0.009848916000919417,
+    0.009017249976750463,
+    0.009237834019586444,
+    0.009887624997645617,
+    0.009319540986325592,
+    0.009913209010846913,
+    0.008704083011252806,
+    0.009894166985759512,
+    0.009852666000369936,
+    0.009701041999505833,
+    0.00952333299210295,
+    0.01025558399851434,
+    0.009950916020898148,
+    0.008927708986448124,
+    0.009840582992183045,
+    0.009264375024940819,
+    0.010531082982197404,
+    0.010245459008729085,
+    0.009213207988068461,
+    0.010575457999948412,
+    0.009531000017886981,
+    0.009898124990286306,
+    0.010485209000762552,
+    0.009341166005469859,
+    0.009664624987635761
+   ],
+   "mlx_prompt_tokens": 46,
+   "mlx_prompt_tps": 2138.855125729842,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 103.93228405605882,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Summarise the purpose of lockout-tagout in two short paragraphs.",
+   "repeat": 0,
+   "warmup": true,
+   "n_stream_events": 71,
+   "ttft_s": 0.022778417012887076,
+   "total_s": 0.7106865420064423,
+   "inter_event_s": [
+    0.009149833000265062,
+    0.010280707996571437,
+    0.010219416988547891,
+    0.009662333002779633,
+    0.010248334001516923,
+    0.009423665993381292,
+    0.010100874991621822,
+    0.009648167004343122,
+    0.009726457996293902,
+    0.010192625020863488,
+    0.009026124986121431,
+    0.009611874993424863,
+    0.009730209014378488,
+    0.009550165996188298,
+    0.010176792013226077,
+    0.009781125001609325,
+    0.010111874988069758,
+    0.011560916987946257,
+    0.01077912500477396,
+    0.012033750012051314,
+    0.011786457995185629,
+    0.00958658300805837,
+    0.010302041977411136,
+    0.009251542011043057,
+    0.009759750013472512,
+    0.011444207979366183,
+    0.009229208022588864,
+    0.011232416989514604,
+    0.009234041994204745,
+    0.009965915989596397,
+    0.009444084018468857,
+    0.009516332997009158,
+    0.009389874991029501,
+    0.009535916993627325,
+    0.009312666021287441,
+    0.010052208992419764,
+    0.00921604098402895,
+    0.010175625007832423,
+    0.010447209002450109,
+    0.01008541599730961,
+    0.008870084013324231,
+    0.00989291598671116,
+    0.009294084011344239,
+    0.00957999998354353,
+    0.01010600000154227,
+    0.00903500002459623,
+    0.009863374987617135,
+    0.008884582988684997,
+    0.009960708004655316,
+    0.009313042013673112,
+    0.0094766249821987,
+    0.009857083001406863,
+    0.00893720900057815,
+    0.010107458016136661,
+    0.009887041989713907,
+    0.009984915988752618,
+    0.010093709017382935,
+    0.010086791007779539,
+    0.010235416993964463,
+    0.00917104198015295,
+    0.009962208016077057,
+    0.00936037499923259,
+    0.00957983298576437,
+    0.009866584005067125,
+    0.009456333005800843,
+    0.009910082997521386,
+    0.008905333990696818,
+    0.009891166002489626,
+    0.009281750011723489,
+    0.009075459005543962
+   ],
+   "mlx_prompt_tokens": 44,
+   "mlx_prompt_tps": 1961.9974461758245,
+   "mlx_generation_tokens": 71,
+   "mlx_generation_tps": 103.20698134509087,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Summarise the purpose of lockout-tagout in two short paragraphs.",
+   "repeat": 1,
+   "warmup": false,
+   "n_stream_events": 71,
+   "ttft_s": 0.021457750000990927,
+   "total_s": 0.7669881249894388,
+   "inter_event_s": [
+    0.00996116700116545,
+    0.00941475000581704,
+    0.010029291996033862,
+    0.009964083001250401,
+    0.01022529200417921,
+    0.009340124990558252,
+    0.009637625014875084,
+    0.010306374984793365,
+    0.00909325000247918,
+    0.010298832989064977,
+    0.00918449999880977,
+    0.009678292000899091,
+    0.009463916008826345,
+    0.009438542008865625,
+    0.010124082997208461,
+    0.009125709009822458,
+    0.010328540985938162,
+    0.010785499995108694,
+    0.010817375004990026,
+    0.01038020898704417,
+    0.009420125017641112,
+    0.010049540986074135,
+    0.010253709013340995,
+    0.0095624579989817,
+    0.00980708299903199,
+    0.008892084006220102,
+    0.009753541002282873,
+    0.009014583978569135,
+    0.009516582998912781,
+    0.00902466700063087,
+    0.008775708003668115,
+    0.010404000000562519,
+    0.008712833019671962,
+    0.00975216698134318,
+    0.00877854201826267,
+    0.009761290973983705,
+    0.00908058401546441,
+    0.009520040999632329,
+    0.009870874986518174,
+    0.009440624999115244,
+    0.01002454201807268,
+    0.009641957993153483,
+    0.00968937500147149,
+    0.009250959003111348,
+    0.00933604099554941,
+    0.0092818750126753,
+    0.009196583996526897,
+    0.009853499999735504,
+    0.008688874979270622,
+    0.009086000005481765,
+    0.010100166022311896,
+    0.012165416992502287,
+    0.011403916985727847,
+    0.010123750020284206,
+    0.01434645798872225,
+    0.012082750006811693,
+    0.014766916981898248,
+    0.014214041002560407,
+    0.021554459002800286,
+    0.011476665997179225,
+    0.01694125001085922,
+    0.019172583997715265,
+    0.01768220801022835,
+    0.014442582993069664,
+    0.010585167008684948,
+    0.010925416980171576,
+    0.01102041601552628,
+    0.010185791994445026,
+    0.011361999990185723,
+    0.009940207994077355
+   ],
+   "mlx_prompt_tokens": 44,
+   "mlx_prompt_tps": 2084.460146476217,
+   "mlx_generation_tokens": 71,
+   "mlx_generation_tps": 95.2310481406464,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Summarise the purpose of lockout-tagout in two short paragraphs.",
+   "repeat": 2,
+   "warmup": false,
+   "n_stream_events": 71,
+   "ttft_s": 0.026198500010650605,
+   "total_s": 0.7850754999963101,
+   "inter_event_s": [
+    0.01695608298177831,
+    0.008899125008611009,
+    0.011210208002012223,
+    0.011282333987765014,
+    0.009654333000071347,
+    0.010247666999930516,
+    0.010827457997947931,
+    0.010801208001794294,
+    0.010415124997962266,
+    0.012446917011402547,
+    0.01150133300689049,
+    0.012762917001964524,
+    0.011948667000979185,
+    0.011164790979819372,
+    0.010743542021373287,
+    0.012322416994720697,
+    0.011780125001678243,
+    0.012842750002164394,
+    0.01184637498226948,
+    0.012184666004031897,
+    0.011482292000437155,
+    0.01047570799710229,
+    0.011185584007762372,
+    0.011537832993781194,
+    0.010654999990947545,
+    0.011465958028566092,
+    0.011139833979541436,
+    0.01173520801239647,
+    0.01823758298996836,
+    0.009698875015601516,
+    0.012151791976066306,
+    0.012232500012032688,
+    0.01109016701229848,
+    0.013242540997453034,
+    0.01198004197794944,
+    0.012638125015655532,
+    0.011827832990093157,
+    0.010919916996499524,
+    0.012325208022957668,
+    0.01137483399361372,
+    0.012880166003014892,
+    0.010676083998987451,
+    0.010688957991078496,
+    0.009779332991456613,
+    0.009268084017094225,
+    0.010450500005390495,
+    0.01044170800014399,
+    0.010425124986795709,
+    0.010201333003351465,
+    0.009290833986597136,
+    0.009014166018459946,
+    0.00894299999345094,
+    0.008974917000159621,
+    0.008951249998062849,
+    0.009083916986128315,
+    0.009155166015261784,
+    0.009647708997363225,
+    0.009338083007605746,
+    0.009518042003037408,
+    0.009182457986753434,
+    0.009253583004465327,
+    0.009350375010399148,
+    0.009476124978391454,
+    0.009382792020915076,
+    0.00940408298629336,
+    0.00950004201149568,
+    0.009296499978518113,
+    0.009374208020744845,
+    0.009341416996903718,
+    0.00935216699144803
+   ],
+   "mlx_prompt_tokens": 44,
+   "mlx_prompt_tps": 1727.7317080832293,
+   "mlx_generation_tokens": 71,
+   "mlx_generation_tps": 93.55400296425414,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Summarise the purpose of lockout-tagout in two short paragraphs.",
+   "repeat": 3,
+   "warmup": false,
+   "n_stream_events": 71,
+   "ttft_s": 0.022044124983949587,
+   "total_s": 0.6652893339924049,
+   "inter_event_s": [
+    0.009169625001959503,
+    0.00939737501903437,
+    0.009401583985891193,
+    0.009325291001005098,
+    0.01018095901235938,
+    0.009952916007023305,
+    0.01000208398909308,
+    0.009334832982858643,
+    0.00900879202526994,
+    0.009122749994276091,
+    0.009862957987934351,
+    0.009478416992351413,
+    0.00897008299943991,
+    0.008986958011519164,
+    0.008843417017487809,
+    0.009068791987374425,
+    0.009450457990169525,
+    0.009163083013845608,
+    0.009168749995296821,
+    0.009185375005472451,
+    0.009063542005605996,
+    0.008877082989783958,
+    0.008939291990827769,
+    0.008951166993938386,
+    0.008921208005631343,
+    0.00907291701878421,
+    0.009768499992787838,
+    0.009755332983331755,
+    0.00974300000234507,
+    0.009063667006557807,
+    0.00902204099111259,
+    0.009448334021726623,
+    0.010150124988285825,
+    0.009257041005184874,
+    0.009144249983364716,
+    0.008900917018763721,
+    0.008937332982895896,
+    0.009144334006123245,
+    0.008865416020853445,
+    0.008968249981990084,
+    0.00893250000081025,
+    0.008923916990170255,
+    0.009228917013388127,
+    0.008908916002837941,
+    0.008941000007325783,
+    0.008890750003047287,
+    0.009010083973407745,
+    0.009165666007902473,
+    0.009000958991236985,
+    0.008953708020271733,
+    0.00893308297963813,
+    0.009158542001387104,
+    0.008929667004849762,
+    0.008980333019280806,
+    0.00929399998858571,
+    0.008965374989202246,
+    0.008971417002612725,
+    0.009119374997681007,
+    0.00901400001021102,
+    0.009069457999430597,
+    0.008951499999966472,
+    0.009512999997241423,
+    0.008996916993055493,
+    0.008944625005824491,
+    0.00907645799452439,
+    0.009036250005010515,
+    0.00911212500068359,
+    0.009048000007169321,
+    0.009615957998903468,
+    0.009490458993241191
+   ],
+   "mlx_prompt_tokens": 44,
+   "mlx_prompt_tps": 2033.5222450733227,
+   "mlx_generation_tokens": 71,
+   "mlx_generation_tps": 110.37440359756386,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "stop"
+  },
+  {
+   "prompt": "Describe how a variable frequency drive overvoltage trip during deceleration can be diagnosed.",
+   "repeat": 0,
+   "warmup": true,
+   "n_stream_events": 128,
+   "ttft_s": 0.021641874976921827,
+   "total_s": 1.1734480829909444,
+   "inter_event_s": [
+    0.009623375022783875,
+    0.009602124977391213,
+    0.009000042016850784,
+    0.008907540992368013,
+    0.008892084006220102,
+    0.008870791003573686,
+    0.008896583982277662,
+    0.00891029101330787,
+    0.008903834008378908,
+    0.008926582988351583,
+    0.009589291992597282,
+    0.009017458010930568,
+    0.008937457983847708,
+    0.009014459006721154,
+    0.00914745801128447,
+    0.00917849998222664,
+    0.008939125022152439,
+    0.008899291977286339,
+    0.008982750005088747,
+    0.008944625005824491,
+    0.008910125005058944,
+    0.008972457988420501,
+    0.008925292000640184,
+    0.00893233300303109,
+    0.008997166994959116,
+    0.008953791024396196,
+    0.008968374982941896,
+    0.009129209007369354,
+    0.008996541000669822,
+    0.009072458982700482,
+    0.008904665999580175,
+    0.008903542009647936,
+    0.008955625002272427,
+    0.008930000010877848,
+    0.00893770798575133,
+    0.009025000006658956,
+    0.009643833996960893,
+    0.009105583012569696,
+    0.008994541974971071,
+    0.008886708004865795,
+    0.008904250018531457,
+    0.00896187499165535,
+    0.008895832987036556,
+    0.00888937502168119,
+    0.008900416985852644,
+    0.008958958002040163,
+    0.008917250001104549,
+    0.008980167011031881,
+    0.009501583001110703,
+    0.009114749991567805,
+    0.00897087500197813,
+    0.0093158750096336,
+    0.00930470897583291,
+    0.009084500023163855,
+    0.009343457990325987,
+    0.009053166984813288,
+    0.008986333006760105,
+    0.009208333009155467,
+    0.00918391699087806,
+    0.009376166999572888,
+    0.00933850000728853,
+    0.009134708001511171,
+    0.009037292009452358,
+    0.008942124986788258,
+    0.009028500004205853,
+    0.009235790988896042,
+    0.009062124998308718,
+    0.009078292001504451,
+    0.008988832996692508,
+    0.008917125000152737,
+    0.008941417007008567,
+    0.008902000001398847,
+    0.008893166988855228,
+    0.008969791000708938,
+    0.009032583999214694,
+    0.008938875020248815,
+    0.008917665982153267,
+    0.008917625003959984,
+    0.008986291999462992,
+    0.009013167000375688,
+    0.00897979101864621,
+    0.009006999986013398,
+    0.008945792011218145,
+    0.009050416992977262,
+    0.00894374999916181,
+    0.008939666004152969,
+    0.008999209007015452,
+    0.009033290989464149,
+    0.009001250000437722,
+    0.008921833999920636,
+    0.009005915984744206,
+    0.008996417018352076,
+    0.009019582998007536,
+    0.008936958998674527,
+    0.008928499999456108,
+    0.009038832999067381,
+    0.008969082991825417,
+    0.008937542006606236,
+    0.009003417013445869,
+    0.008969207992777228,
+    0.00916245800908655,
+    0.009184249996906146,
+    0.009099499991862103,
+    0.008998375007649884,
+    0.009123791998717934,
+    0.009286749991588295,
+    0.00899066700367257,
+    0.008996290998766199,
+    0.00932883398490958,
+    0.00906429102178663,
+    0.00900037499377504,
+    0.009055917005753145,
+    0.008979624981293455,
+    0.00893083302071318,
+    0.008938374987337738,
+    0.009598083997843787,
+    0.009562499995809048,
+    0.009454750019358471,
+    0.009620874974643812,
+    0.009884041006444022,
+    0.009555500000715256,
+    0.009119459020439535,
+    0.008983665989944711,
+    0.008979042002465576,
+    0.009368707978865132,
+    0.009321667021140456,
+    0.00913383299484849
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 2213.7005718941828,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 111.12575752571924,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Describe how a variable frequency drive overvoltage trip during deceleration can be diagnosed.",
+   "repeat": 1,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.020917332993121818,
+   "total_s": 1.2787432920013089,
+   "inter_event_s": [
+    0.009145000018179417,
+    0.008903458976419643,
+    0.008878250024281442,
+    0.008957874990301207,
+    0.009331207984359935,
+    0.009315417002653703,
+    0.009349250001832843,
+    0.008908415999030694,
+    0.008945792011218145,
+    0.008920791995478794,
+    0.008908666000934318,
+    0.009117667010286823,
+    0.009015874995384365,
+    0.008984832995338365,
+    0.008936666999943554,
+    0.008922125009121373,
+    0.008925542002543807,
+    0.008876207983121276,
+    0.00909087501349859,
+    0.009002332983072847,
+    0.009031084016896784,
+    0.009005832980619743,
+    0.009062583005288616,
+    0.008981584018329158,
+    0.008960040984675288,
+    0.008951750001870096,
+    0.008937125006923452,
+    0.008889166987501085,
+    0.008963917003711686,
+    0.009446707990719005,
+    0.009286125015933067,
+    0.00894616698496975,
+    0.009026125015225261,
+    0.00890070799505338,
+    0.009073332999832928,
+    0.00892129199928604,
+    0.00899516700883396,
+    0.009045499988133088,
+    0.00895341599243693,
+    0.00896733402623795,
+    0.009565874992404133,
+    0.009334790986031294,
+    0.009403333999216557,
+    0.009178958018310368,
+    0.009134666994214058,
+    0.009159957990050316,
+    0.009011457994347438,
+    0.009117000008700415,
+    0.009277792007196695,
+    0.009156957996310666,
+    0.009033917012857273,
+    0.009535582998069003,
+    0.010361708991695195,
+    0.009522874985123053,
+    0.009250916016753763,
+    0.009379333991091698,
+    0.010252291016513482,
+    0.015216083993436769,
+    0.01149066598736681,
+    0.011688875005347654,
+    0.013875417003873736,
+    0.011235999991185963,
+    0.012730667018331587,
+    0.011948707979172468,
+    0.01352999999653548,
+    0.011392917018383741,
+    0.012271790998056531,
+    0.027785167010733858,
+    0.010422499995911494,
+    0.008513499982655048,
+    0.012114750017644837,
+    0.011593667004490271,
+    0.011977040994679555,
+    0.011881833983352408,
+    0.011032041016733274,
+    0.010523874982027337,
+    0.009997625020332634,
+    0.009848541987594217,
+    0.00965462499880232,
+    0.00936337499297224,
+    0.009661042015068233,
+    0.009448249998968095,
+    0.009268082998460159,
+    0.009481832996243611,
+    0.00931158399907872,
+    0.00957754100090824,
+    0.009317749994806945,
+    0.009360958996694535,
+    0.0096916250186041,
+    0.009329499996965751,
+    0.009346374979941174,
+    0.01015104100224562,
+    0.01014920900342986,
+    0.010003625007811934,
+    0.011705749988323078,
+    0.011080541007686406,
+    0.010177959018619731,
+    0.01015120800002478,
+    0.009768291987711564,
+    0.009840332990279421,
+    0.00946525001199916,
+    0.009358541981782764,
+    0.009539416001643986,
+    0.009627167019061744,
+    0.009474624996073544,
+    0.010286292003002018,
+    0.009858790988801047,
+    0.009520624997094274,
+    0.00963758400757797,
+    0.00952020799741149,
+    0.009410583006683737,
+    0.009305874991696328,
+    0.009593124996172264,
+    0.009258000005502254,
+    0.009764791990164667,
+    0.009480875014560297,
+    0.009335916984127834,
+    0.009730041027069092,
+    0.009546999994199723,
+    0.009749291988555342,
+    0.009529208007734269,
+    0.009848916990449652,
+    0.009730916994158179,
+    0.009863250015769154,
+    0.009990207996452227,
+    0.010082541994052008,
+    0.009946125006536022
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 2278.4012407581513,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 101.76278521087177,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Describe how a variable frequency drive overvoltage trip during deceleration can be diagnosed.",
+   "repeat": 2,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.024218082980951294,
+   "total_s": 1.2782833329983987,
+   "inter_event_s": [
+    0.009568584006046876,
+    0.009481083019636571,
+    0.009583832987118512,
+    0.010027209005784243,
+    0.009496124985162169,
+    0.009391291008796543,
+    0.009327792009571567,
+    0.009522541979094967,
+    0.009542208019411191,
+    0.009731124999234453,
+    0.01002604200039059,
+    0.010603540984448045,
+    0.009819917002459988,
+    0.009604791994206607,
+    0.009684832999482751,
+    0.009489917021710426,
+    0.009734332998050377,
+    0.009789792005904019,
+    0.009756540996022522,
+    0.01002975000301376,
+    0.00966770897503011,
+    0.009538125013932586,
+    0.009855957992840558,
+    0.010118333011632785,
+    0.009769291995326057,
+    0.009959249990060925,
+    0.009878833021502942,
+    0.010956583981169388,
+    0.010144791012862697,
+    0.010576500004390255,
+    0.010410624992800876,
+    0.009918583993567154,
+    0.009581207996234298,
+    0.00945329200476408,
+    0.009950375009793788,
+    0.009624665981391445,
+    0.009788875002413988,
+    0.009759500011568889,
+    0.009793417004402727,
+    0.009605125000234693,
+    0.009879958000965416,
+    0.009576166979968548,
+    0.00959216701448895,
+    0.00976916600484401,
+    0.00971216699690558,
+    0.009819750004680827,
+    0.010008124983869493,
+    0.00985850000870414,
+    0.010231708001811057,
+    0.00976112499483861,
+    0.00994600000558421,
+    0.010178416996495798,
+    0.00985162498545833,
+    0.009697667002910748,
+    0.010292082995874807,
+    0.009742875001393259,
+    0.009973583015380427,
+    0.00969104201067239,
+    0.0096954999899026,
+    0.009803749999264255,
+    0.010089457995491102,
+    0.009711916995001957,
+    0.009827250003581867,
+    0.009614208014681935,
+    0.00973720898036845,
+    0.009733415994560346,
+    0.00975220900727436,
+    0.009780166001291946,
+    0.009860874997684732,
+    0.009560709004290402,
+    0.009674000000813976,
+    0.009640500007662922,
+    0.009638916002586484,
+    0.009848999994574115,
+    0.009941333992173895,
+    0.009489707998000085,
+    0.00960470800055191,
+    0.009816417004913092,
+    0.00983812499907799,
+    0.00982375000603497,
+    0.010183707985561341,
+    0.010130209004273638,
+    0.010102541011292487,
+    0.009887791995424777,
+    0.00984037498710677,
+    0.010325167007977143,
+    0.010124499996891245,
+    0.01025666602072306,
+    0.009886833984637633,
+    0.009741999994730577,
+    0.010051749995909631,
+    0.010104625020176172,
+    0.00996037499862723,
+    0.009914333000779152,
+    0.009767249983269721,
+    0.010123708023456857,
+    0.010147583991056308,
+    0.010058790998300537,
+    0.009873250004602596,
+    0.010019749985076487,
+    0.009982749994378537,
+    0.010147417022380978,
+    0.010404207976534963,
+    0.009832334006205201,
+    0.010126291017513722,
+    0.009842542000114918,
+    0.009841833001701161,
+    0.009873499977402389,
+    0.009804458997678012,
+    0.009862208011327311,
+    0.010082541994052008,
+    0.009833707998041064,
+    0.01003345800563693,
+    0.009886292013106868,
+    0.009788625000510365,
+    0.010207499988609925,
+    0.009798457991564646,
+    0.010150959016755223,
+    0.01002975000301376,
+    0.009787040995433927,
+    0.010031624988187104,
+    0.009953208995284513,
+    0.010065416019642726,
+    0.009959416987840086,
+    0.00978583301184699,
+    0.010145916981855407,
+    0.009679208014858887
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 2004.1148297045086,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 102.06642650529433,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  },
+  {
+   "prompt": "Describe how a variable frequency drive overvoltage trip during deceleration can be diagnosed.",
+   "repeat": 3,
+   "warmup": false,
+   "n_stream_events": 128,
+   "ttft_s": 0.026149458979489282,
+   "total_s": 1.2796588749915827,
+   "inter_event_s": [
+    0.009889875014778227,
+    0.00953549999394454,
+    0.009904958016704768,
+    0.009672457992564887,
+    0.009951291984179989,
+    0.009856000018771738,
+    0.009704957978101447,
+    0.009727959026349708,
+    0.009814374992856756,
+    0.009810499992454425,
+    0.009936874994309619,
+    0.009794333018362522,
+    0.009693542000604793,
+    0.009511415992164984,
+    0.010168874985538423,
+    0.0099492090230342,
+    0.00986208298127167,
+    0.009799292020034045,
+    0.009498915984295309,
+    0.01007049999316223,
+    0.009632291999878362,
+    0.009818207996431738,
+    0.010052834026282653,
+    0.009717624983750284,
+    0.00981066600070335,
+    0.0099318340071477,
+    0.010076207981910557,
+    0.010035208018962294,
+    0.009814541990635917,
+    0.009500832995399833,
+    0.009985959011828527,
+    0.00960916600888595,
+    0.009759499982465059,
+    0.01011141701019369,
+    0.009745374991325662,
+    0.009744208015035838,
+    0.010040208988357335,
+    0.009882540995022282,
+    0.010352875018725172,
+    0.010103374981554225,
+    0.01008208401617594,
+    0.010243040975183249,
+    0.009827334026340395,
+    0.009788625000510365,
+    0.009710582991829142,
+    0.009640000003855675,
+    0.009633374982513487,
+    0.0097987080225721,
+    0.009991499973693863,
+    0.009680042014224455,
+    0.009698999987449497,
+    0.010002916998928413,
+    0.010132750001503155,
+    0.009881791018415242,
+    0.010052750003524125,
+    0.010119458980625495,
+    0.009824375010794029,
+    0.009870250010862947,
+    0.00981312498333864,
+    0.009697916015284136,
+    0.01005420897854492,
+    0.009808083006646484,
+    0.009824208013014868,
+    0.009741874993778765,
+    0.010347250004997477,
+    0.010449499997776002,
+    0.010544833989115432,
+    0.01084550001542084,
+    0.0104168749821838,
+    0.010050000011688098,
+    0.009422208007890731,
+    0.009935749985743314,
+    0.00956337500247173,
+    0.009872374997939914,
+    0.009985000011511147,
+    0.009571999980835244,
+    0.009632583009079099,
+    0.00975737499538809,
+    0.010040041990578175,
+    0.009882292011752725,
+    0.009623207995900884,
+    0.009502625005552545,
+    0.009645125013776124,
+    0.009647541999584064,
+    0.009542540996335447,
+    0.00964266699156724,
+    0.009548750007525086,
+    0.010091999982250854,
+    0.009950833016773686,
+    0.01021924999076873,
+    0.010066499991808087,
+    0.009722292015794665,
+    0.009873832983430475,
+    0.009917042014421895,
+    0.010055249993456528,
+    0.00990529201226309,
+    0.009661541000241414,
+    0.009715083986520767,
+    0.00981087499530986,
+    0.009388750011567026,
+    0.009591749985702336,
+    0.009585416002664715,
+    0.009892917005345225,
+    0.009965583012672141,
+    0.00981537500047125,
+    0.009914875001413748,
+    0.009660583978984505,
+    0.009886875021038577,
+    0.009544040978653356,
+    0.00968112499685958,
+    0.00998979201540351,
+    0.009526916983304545,
+    0.00990808301139623,
+    0.00983645798987709,
+    0.01038770901504904,
+    0.010202707984717563,
+    0.009493250021478161,
+    0.010565999982645735,
+    0.009807958005694672,
+    0.009753084013937041,
+    0.009608332999050617,
+    0.009914583002682775,
+    0.010007374978158623,
+    0.009840792015893385,
+    0.010051999997813255,
+    0.010944457986624911,
+    0.009487625007750466
+   ],
+   "mlx_prompt_tokens": 47,
+   "mlx_prompt_tps": 1855.9621710168456,
+   "mlx_generation_tokens": 128,
+   "mlx_generation_tps": 102.1103605325351,
+   "mlx_peak_memory": 1.169945348,
+   "mlx_finish_reason": "length"
+  }
+ ],
+ "generation_settings": {
+  "max_tokens": 128,
+  "sampler": "mlx_lm default (greedy/argmax)",
+  "batch_size": 1,
+  "concurrency": 1,
+  "prompt_cache": "none (fresh per call)"
+ }
+}
