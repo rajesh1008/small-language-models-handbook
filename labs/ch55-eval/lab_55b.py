@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 55-B: quantisation drift, named parent versus a named compressed dest.
+"""Lab 55-B: quantisation drift, named parent versus a named compressed target.
 
 Parent: masked SmolLM2-135M F16 GGUF. Compressed: the same parent's Q4_K_M pack
 (mixed llama.cpp types, not Lab 33a's uniform 4-bit RTN). Same extract-v1 test
@@ -217,7 +217,7 @@ def main() -> int:
             "Parent is the masked F16 GGUF of the Chapter 18 extractor. "
             "Compressed is the same parent's Q4_K_M pack, a mixed llama.cpp type, not Lab 33a's per-row 4-bit RTN. "
             "complete_looking on offtask-test is a complete five-key record on a message that is not a completed job. "
-            "That is the dangerous generate dest, not a router wrong-route-to-door rate. "
+            "That is the dangerous generate backend, not a router wrong-route-to-door rate. "
             "valid_json is not complete-record."
         ),
     }

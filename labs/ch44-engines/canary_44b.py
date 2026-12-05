@@ -42,7 +42,7 @@ def main():
         "passed": True,
         "full_stem_blocks": 2,
         "partial_forked": True,
-        "label": "toy copy-on-write invariant, not a vLLM dest timing",
+        "label": "toy copy-on-write invariant, not a vLLM target timing",
     }
     Path(__file__).with_name("results-44b.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))

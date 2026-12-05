@@ -20,13 +20,13 @@ class Speaker(Protocol):
 
 
 class FakeTranscriber:
-    """Returns a canned transcript. Not Whisper, not a dest measurement."""
+    """Returns a canned transcript. Not Whisper, not a target measurement."""
 
     def __init__(self, text: str):
         self.text = text
 
     def transcribe(self, clip: Clip) -> str:
-        # The clip is accepted so a real dest can swap this class later.
+        # The clip is accepted so a real target can swap this class later.
         _ = clip
         return self.text
 
@@ -56,10 +56,10 @@ def spoken_not_filed(reply: DoorReply) -> str:
     if reply.status == 422:
         return "I could not file that, please add the missing details."
     if reply.status == 503:
-        return "The dest is not accepting tickets. Please wait and try again."
+        return "The target is not accepting tickets. Please wait and try again."
     if reply.status == 400:
         return "I did not catch a job to send."
-    return "I could not reach the dest."
+    return "I could not reach the target."
 
 
 @dataclass

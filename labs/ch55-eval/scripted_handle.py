@@ -10,7 +10,7 @@ from fieldnote.router.rules import looks_complete_report, privacy_cue, unfinishe
 
 
 def _curly_dont_file(text: str) -> bool:
-    """Broken typography dest: only a curly apostrophe counts as don't-file."""
+    """Broken typography case: only a curly apostrophe counts as don't-file."""
     return "don’t file" in (text or "").lower()
 
 

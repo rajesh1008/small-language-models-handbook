@@ -5,8 +5,8 @@ from fieldnote.graphrag.graph import Graph, Node
 from fieldnote.rag.corpus import DOCS
 
 
-# Explicit entities a clerk, or a later extract dest, would write down. The
-# fixture does not invent these from a 135M dest; they are part of the lab.
+# Explicit entities a clerk, or a later extract target, would write down. The
+# fixture does not invent these from a 135M target; they are part of the lab.
 ENTITIES = [
     Node("ent:door-shoe", "entity", "door shoe", "Door shoe wear on a lift car door.", ("door-shoe",)),
     Node("ent:door-12", "entity", "DOOR-12", "Published fault code for a worn door shoe.", ("door-shoe",)),
@@ -41,7 +41,7 @@ def build_fixture() -> Graph:
     for src, rel, dst in EDGES:
         g.add_edge(src, rel, dst)
     # Two fixture communities, with summaries written by a person for the lab,
-    # not by a generate dest.
+    # not by a generate backend.
     g.add_node(Node(
         "comm:doors",
         "community",

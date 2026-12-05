@@ -27,10 +27,10 @@ def plan_rollback(*, running_dest: str, pin_dest: str, reason: str) -> RollbackP
     steps = (
         "stop proposing new writes; confirms already open stay with the person",
         "POST /drain and wait until in_flight is 0",
-        f"switch the running dest from {running_dest!r} to the dest-note pin {pin_dest!r}",
-        "join /health, /ready, and the dest pin; refuse traffic if dest_match is false",
+        f"switch the running target from {running_dest!r} to the deployment-note pin {pin_dest!r}",
+        "join /health, /ready, and the target pin; refuse traffic if dest_match is false",
         "run the door canary and typography sabotage before opening writes",
-        "stamp the dest-note with the reason, the previous hash, the pin, and the time",
+        "stamp the deployment-note with the reason, the previous hash, the pin, and the time",
     )
     notes = (
         f"reason: {reason}",

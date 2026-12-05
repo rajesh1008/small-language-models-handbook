@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 46.2. A throughput-latency sketch from the two fixture dests, labelled as a fixture."""
+"""Figure 46.2. A throughput-latency sketch from the two fixture targets, labelled as a fixture."""
 from __future__ import annotations
 import json
 from pathlib import Path
@@ -22,14 +22,14 @@ def main():
         ax.annotate(s["dest"], (s["p95_ms"], s["goodput_rate"]), textcoords="offset points", xytext=(8, 6))
     ax.set_xlabel("p95 latency (ms), fixture")
     ax.set_ylabel("Goodput rate under 1200 ms budget, fixture")
-    ax.set_title("Fixture frontier, not a 135M dest measurement")
+    ax.set_title("Fixture frontier, not a 135M target measurement")
     ax.legend()
     ax.grid(True, alpha=0.3)
     out = here / "fig-46-2-frontier.png"
     fig.tight_layout()
     fig.savefig(out, dpi=150)
     # Also copy under the book's plot naming if later collected
-    print(json.dumps({"wrote": str(out), "rows": rows, "label": "fixture, not a 135M dest"}, indent=2))
+    print(json.dumps({"wrote": str(out), "rows": rows, "label": "fixture, not a 135M target"}, indent=2))
     return 0
 
 if __name__ == "__main__":

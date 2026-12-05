@@ -12,7 +12,7 @@
     "p99_ms": 2743.0,
     "budget_ms": 1200,
     "window_s": 30.0,
-    "label": "summarised from a one-dest JSONL, not an invented 135M timing"
+    "label": "summarised from a one-target JSONL, not an invented 135M timing"
   },
   "chunked": {
     "dest": "fixture-chunked",
@@ -26,7 +26,7 @@
     "p99_ms": 3243.0,
     "budget_ms": 1200,
     "window_s": 30.0,
-    "label": "summarised from a one-dest JSONL, not an invented 135M timing"
+    "label": "summarised from a one-target JSONL, not an invented 135M timing"
   },
-  "label": "fixture latencies, not a 135M dest timing"
+  "label": "fixture latencies, not a 135M target timing"
 }

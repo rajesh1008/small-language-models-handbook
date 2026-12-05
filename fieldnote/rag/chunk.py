@@ -1,4 +1,4 @@
-"""Chunking helpers. A boundary can hide a fault code; overlap is a dest pin."""
+"""Chunking helpers. A boundary can hide a fault code; overlap is a target pin."""
 from __future__ import annotations
 
 from dataclasses import dataclass

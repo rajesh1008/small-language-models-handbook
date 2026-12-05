@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arithmetic for complete-record time. Not a dest measurement unless inputs say so honestly."""
+"""Arithmetic for complete-record time. Not a target measurement unless inputs say so honestly."""
 from __future__ import annotations
 import argparse, json, sys
 
@@ -25,7 +25,7 @@ def estimate(ttft_ms, tpot_ms, n_out, overhead_ms=0, budget_ms=None,
         "dest": dest,
         "mixed_dests": mixed,
         "as_measurement": bool(as_measurement) and not mixed and bool(dest),
-        "label": "arithmetic, not a Fieldnote dest row unless as_measurement is true",
+        "label": "arithmetic, not a Fieldnote target row unless as_measurement is true",
     }
     return out
 

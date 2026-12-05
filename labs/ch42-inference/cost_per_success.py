@@ -15,7 +15,7 @@ def cost_per_success(box_cost_per_hour, hours, successful, licence=0.0, clerk_ho
         "total": round(total, 4),
         "successful": int(successful),
         "cost_per_success": round(total / successful, 6),
-        "label": "arithmetic, not a dest invoice",
+        "label": "arithmetic, not a target invoice",
     }
 
 def main(argv=None):

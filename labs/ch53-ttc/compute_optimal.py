@@ -26,7 +26,7 @@ def main():
         r["danger_cap"] = args.danger_cap
     win = under_cap(rows, args.cap_ms)
     if any(r.get("fixture") for r in rows):
-        print("NOTE: fixture rows; not a Fieldnote dest measurement", flush=True)
+        print("NOTE: fixture rows; not a Fieldnote target measurement", flush=True)
     print(json.dumps(win, indent=1))
 
 if __name__ == "__main__":

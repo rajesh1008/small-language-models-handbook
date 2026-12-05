@@ -1,7 +1,7 @@
 """Cue, completeness, and mask helpers for the teaching router. No writes."""
 import re
 
-# Keep the Chapter 53 cue list and extend it for lookup and unfinished dests.
+# Keep the Chapter 53 cue list and extend it for lookup and unfinished requests.
 MUST_NOT_FILE = (
     "don't file",
     "do not file",
@@ -117,6 +117,6 @@ def allowed_routes(text: str) -> frozenset:
     if must_not_file(text) or unfinished(text) or privacy_cue(text):
         allowed.discard("door_only")
     if privacy_cue(text):
-        allowed.discard("escalate")  # dest B may be remote; host can still force a person
+        allowed.discard("escalate")  # target B may be remote; host can still force a person
         return frozenset({"abstain", "lookup"} & allowed | {"abstain"})
     return frozenset(allowed)

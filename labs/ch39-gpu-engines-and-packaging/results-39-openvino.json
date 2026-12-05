@@ -12,7 +12,7 @@
     1,
     16
   ],
-  "label": "OpenVINO CPU compile-and-forward on the Lab 32c fp32 ONNX; not an extract-v1 dest",
+  "label": "OpenVINO CPU compile-and-forward on the Lab 32c fp32 ONNX; not an extract-v1 target",
   "peak_rss_gb_start": 0.09006118774414062,
   "read_s": 0.05571675100145512,
   "compile_s": 1.4552369110024301,

@@ -117,7 +117,7 @@ def main():
         "not_filed_status": bad.status,
         "empty_status": empty.status,
         "filed_count": 1,
-        "label": "in-process fake door, not a 135M dest",
+        "label": "in-process fake door, not a 135M target",
     }
     Path(__file__).with_name("results-47a.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))

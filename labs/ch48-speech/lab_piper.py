@@ -2,7 +2,7 @@
 """Lab 48-D: Piper TTS on this CPU. Writes fixture WAVs for Lab 48-C.
 
 Downloads a user-local Piper binary and one low English voice if missing.
-Does not start a microphone and does not call a cloud dest.
+Does not start a microphone and does not call a cloud target.
 """
 from __future__ import annotations
 
@@ -111,7 +111,7 @@ def main() -> dict:
         "binary": str(binary),
         "peak_rss_gb": round(peak_rss_gb(), 3),
         "lines": rows,
-        "label": "Piper on this CPU, not a cloud TTS dest",
+        "label": "Piper on this CPU, not a cloud TTS target",
     }
     Path(__file__).with_name("results-48d-piper.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps({k: result[k] for k in ("passed", "voice", "peak_rss_gb")}, indent=2))

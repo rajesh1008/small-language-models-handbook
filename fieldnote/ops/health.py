@@ -1,4 +1,4 @@
-"""Join /health, /ready, /metrics with the dest-note pin."""
+"""Join /health, /ready, /metrics with the deployment-note pin."""
 
 from __future__ import annotations
 
@@ -36,23 +36,23 @@ def join_health(
     got = health.get("dest") or ready.get("dest")
     dest_match = str(got) == str(expected_dest) and bool(expected_dest)
     if not expected_dest:
-        reasons.append("expected dest pin is missing")
+        reasons.append("expected target pin is missing")
         dest_match = False
     elif not dest_match:
-        reasons.append(f"dest mismatch: running {got!r} expected {expected_dest!r}")
+        reasons.append(f"target mismatch: running {got!r} expected {expected_dest!r}")
     ready_ok = bool(ready.get("ready"))
     accepting = bool(ready.get("accepting", True))
     if not ready_ok:
         reasons.append("ready is false")
     if not accepting:
-        reasons.append("dest is draining or not accepting")
+        reasons.append("target is draining or not accepting")
     if health.get("status") not in {"ok", "healthy", None} and health.get("ok") is not True:
         if health.get("status") not in (None,):
             reasons.append(f"health status {health.get('status')!r}")
     ok = dest_match and ready_ok and accepting and not any(
         r.startswith("health status") for r in reasons
     )
-    # dest mismatch or not ready always fails
+    # target mismatch or not ready always fails
     ok = dest_match and ready_ok and accepting
     snap = {"health": health, "ready": ready, "metrics": metrics or {}, "expected_dest": expected_dest}
     return HealthJoin(ok=ok, dest_match=dest_match, ready=ready_ok, accepting=accepting,

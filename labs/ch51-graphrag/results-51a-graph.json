@@ -22,5 +22,5 @@
   "door_shoe_query_top": "doc:door-shoe",
   "packed_holds_DOOR_12": true,
   "store_has_no_door_client": true,
-  "label": "fixture graph, explicit entities, not a 135M extract dest"
+  "label": "fixture graph, explicit entities, not a 135M extract target"
 }

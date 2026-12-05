@@ -18,5 +18,5 @@
   "target_passes": 2,
   "n_tokens": 8,
   "gamma": 3,
-  "label": "toy Leviathan accept/reject, not a dest timing"
+  "label": "toy Leviathan accept/reject, not a target timing"
 }

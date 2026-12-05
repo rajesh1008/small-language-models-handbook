@@ -22,7 +22,7 @@ def main() -> Path:
     fig, ax = plt.subplots(figsize=(8.2, 3.4))
     colours = ["#2A6F97", "#E07A3D", "#3B8D6E", "#8B5E83", "#C4A35A"]
     ax.barh(names[::-1], widths[::-1], left=lefts[::-1], color=list(reversed(colours[:len(names)])), height=0.6)
-    ax.set_xlabel("Milliseconds from start of the turn (fixture, not a dest measurement)")
+    ax.set_xlabel("Milliseconds from start of the turn (fixture, not a target measurement)")
     ax.set_title(f"Voice-turn budget, fixture total {total_ms(FIXTURE_STAGES):.0f} ms")
     ax.axvline(total_ms(FIXTURE_STAGES), color="#333333", linewidth=0.8, linestyle="--")
     fig.tight_layout()
@@ -32,7 +32,7 @@ def main() -> Path:
     Path(__file__).with_name("results-48-waterfall.json").write_text(
         json.dumps({"passed": True, "total_ms": total_ms(FIXTURE_STAGES),
                     "stages": [{"name": s.name, "ms": s.ms} for s in FIXTURE_STAGES],
-                    "label": "fixture waterfall, not a Whisper dest"}, indent=2)
+                    "label": "fixture waterfall, not a Whisper target"}, indent=2)
         + "\n"
     )
     print(out)

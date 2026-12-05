@@ -22,7 +22,7 @@ def main() -> None:
         years=4.0,
         hours_per_year=365.25 * 24,
         loaded_usd_per_hour=assume(40.0, "example people rate"),
-        api_usd_per_mtok=assume(1.0, "example if a remote dest is allowed"),
+        api_usd_per_mtok=assume(1.0, "example if a remote target is allowed"),
         remote_allowed=True,
         notes=["Lab 57-A fixtures. Not a Fieldnote electricity bill."],
     )

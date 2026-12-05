@@ -21,7 +21,7 @@ class Assumed:
 
 def assume(value: float, note: str) -> Assumed:
     if not note or not str(note).strip():
-        raise ValueError("assume() requires a dest-note explaining the assumption")
+        raise ValueError("assume() requires a deployment-note explaining the assumption")
     return Assumed(value=float(value), note=str(note).strip())
 
 
@@ -228,7 +228,7 @@ class Ledger:
         if busy_hours > hours + 1e-9:
             raise ValueError("busy hours exceed hours_per_year; volume does not fit this box")
         idle_hours = max(0.0, hours - busy_hours)
-        # If utilisation is a reserved dest, idle still exists on the year.
+        # If utilisation is a reserved target, idle still exists on the year.
         energy_j = joules(watts_busy, n_requests * seconds) + joules(watts_idle, idle_hours * 3600.0)
         energy_k = kwh(energy_j)
         elec = energy_k * _num(self.rates.kwh_usd)
@@ -281,7 +281,7 @@ class Ledger:
                 fixed_usd=0.0,
                 assumed_terms=[],
                 allowed=False,
-                reason="remote dest is not allowed on this rate card; no break-even against a forbidden dest",
+                reason="remote target is not allowed on this rate card; no break-even against a forbidden target",
             )
         if n_requests < 0 or output_tokens_per_request < 0 or fixed_usd < 0:
             raise ValueError("volume, tokens, and fixed_usd must be >= 0")
@@ -327,7 +327,7 @@ def breakeven_volume(
     if not remote_allowed:
         return {
             "volume": None,
-            "reason": "remote dest is not allowed; no break-even against a forbidden dest",
+            "reason": "remote target is not allowed; no break-even against a forbidden target",
         }
     denom = remote_marginal - local_marginal
     numer = local_fixed - remote_fixed
@@ -345,7 +345,7 @@ def breakeven_volume(
     if v < 0:
         return {
             "volume": None,
-            "reason": "crossing is at negative volume; one dest is cheaper at all positive volume",
+            "reason": "crossing is at negative volume; one target is cheaper at all positive volume",
             "signed_volume": v,
         }
     return {"volume": v, "reason": "crossing at this volume given the named inputs"}

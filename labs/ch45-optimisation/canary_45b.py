@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from semantic_cache import SemanticCache, cosine
 
 # Two tickets a clerk would not call "the same job". The vectors are close on
-# purpose, as a small-embedding dest might make them. Token-identical prefix
+# purpose, as a small-embedding model might make them. Token-identical prefix
 # cache would *not* reuse the record, because the minutes text differs.
 A_PROMPT = "Depot 14 lift 3 door stuck, waited 12 minutes."
 B_PROMPT = "Depot 14 lift 3 door stuck, waited 45 minutes."
@@ -37,7 +37,7 @@ def main():
         "loose_hit_minutes": l_hit["record"]["minutes"],
         "true_minutes": B_REC["minutes"],
         "false_hit": false_hit,
-        "label": "toy vectors, not a dest embedding model",
+        "label": "toy vectors, not a target embedding model",
     }
     Path(__file__).with_name("results-45b.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))

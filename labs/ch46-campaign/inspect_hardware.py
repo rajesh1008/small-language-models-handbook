@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 46-H. Report the dest's hardware. No model is loaded."""
+"""Lab 46-H. Report the target's hardware. No model is loaded."""
 from __future__ import annotations
 import json, os, platform, shutil, subprocess
 from pathlib import Path
@@ -51,7 +51,7 @@ def main():
         "torch_cuda_available": ok,
         "torch_cuda_version": cuda_ver,
         "nvidia": nvidia(),
-        "label": "hardware survey of this process's machine, not a dest timing",
+        "label": "hardware survey of this process's machine, not a target timing",
     }
     Path(__file__).with_name("results-46h.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))

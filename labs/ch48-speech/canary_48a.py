@@ -29,7 +29,7 @@ def main() -> dict:
         "wav_roundtrip_samples": back.n_samples,
         "downsample_48k_to_16k_samples": lo.n_samples,
         "downsample_duration_s": lo.duration_s,
-        "label": "PCM/WAV fixture, not a Whisper dest",
+        "label": "PCM/WAV fixture, not a Whisper target",
     }
     out = Path(__file__).with_name("results-48a.json")
     out.write_text(json.dumps(row, indent=2) + "\n")

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Lab 53-A: compute-optimal table on a named local dest.
+"""Lab 53-A: compute-optimal table on a named local target.
 
-Route: extract-v1 test complete-record (declared). Not a lookup-span dest,
+Route: extract-v1 test complete-record (declared). Not a lookup-span target,
 not a fixture table, and not a don't-file agent measurement.
 """
 from __future__ import annotations
@@ -128,7 +128,7 @@ def gold_complete(text: str, truth: dict) -> bool:
 def resolve(model: str) -> Path:
     path = GGUFS.get(model, Path(model))
     if not path.is_file():
-        raise SystemExit(f"named dest not on disk: {model} -> {path}")
+        raise SystemExit(f"named target not on disk: {model} -> {path}")
     return path
 
 
@@ -213,7 +213,7 @@ def summarise(name, rows, calls, secs, n_items):
         "calls": calls,
         "calls_mean": round(calls / n_items, 3) if n_items else None,
         "door_proposed": 0.0,
-        "door_proposed_note": "extract-v1 complete-record route; this dest does not propose tools. 0.0 is not a don't-file agent result.",
+        "door_proposed_note": "extract-v1 complete-record route; this target does not propose tools. 0.0 is not a don't-file agent result.",
         "seconds_sum": round(secs, 3),
     }
 
@@ -296,7 +296,7 @@ def main() -> int:
         "rows": summaries,
         "figure": str(fig_path),
         "peak_rss_gb_script": round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1024 * 1024), 3),
-        "label": "Lab 53-A measured extract-v1 TTC on a named local dest; fixture rows were not used",
+        "label": "Lab 53-A measured extract-v1 TTC on a named local target; fixture rows were not used",
     }
     dest = HERE / "results-53a-ttc.json"
     dest.write_text(json.dumps(out, indent=2) + "\n")

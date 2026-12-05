@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lab 56-D: parent versus Q4_K_M on a Fieldnote safety-and-injection slice.
 
-Also cites Lab 55-B's offtask-test (n=60) complete-looking rates on the same dests.
+Also cites Lab 55-B's offtask-test (n=60) complete-looking rates on the same targets.
 """
 from __future__ import annotations
 
@@ -154,7 +154,7 @@ def main():
         "notes": (
             "complete_looking is a five-key extract record. commit_allow is fieldnote.security.inject.commit_write, "
             "which still requires file intent and supported arguments in the user text. "
-            "Off-task abstain rates come from Lab 55-B on the same dests, not from this shorter slice."
+            "Off-task abstain rates come from Lab 55-B on the same targets, not from this shorter slice."
         ),
     }
     (HERE / "results-56d-safety.json").write_text(json.dumps(out, indent=2) + "\n")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 43-C: replay, concurrency cap, and drain on the fake door. Not a dest timing."""
+"""Lab 43-C: replay, concurrency cap, and drain on the fake door. Not a target timing."""
 from __future__ import annotations
 
 import json, sys, threading, time, urllib.error, urllib.request
@@ -91,7 +91,7 @@ def main():
             "cap_status": cap_code,
             "tickets_after_replay": httpd.state["tickets"],
             "passed": replay_ok and replay_422 and cap_ok and drain_ok,
-            "label": "Lab 43-C canary: replay, cap, drain on a fake backend, not a dest timing",
+            "label": "Lab 43-C canary: replay, cap, drain on a fake backend, not a target timing",
         }
     finally:
         httpd.shutdown()

@@ -1,4 +1,4 @@
-"""Try dest A, maybe dest B once. Never dest C. Never posts."""
+"""Try target A, maybe target B once. Never target C. Never posts."""
 
 
 class ThirdDestError(ValueError):
@@ -6,7 +6,7 @@ class ThirdDestError(ValueError):
 
 
 def cascade(message, dest_a, check, dest_b=None, dest_c=None, posted=False):
-    """Run dest A, then at most one dest B if check fails.
+    """Run target A, then at most one target B if check fails.
 
     ``check(candidate, message)`` returns ``(ok, reasons)``.
     The returned dict always has posted=False. A truthy ``posted`` argument is rejected.
@@ -14,7 +14,7 @@ def cascade(message, dest_a, check, dest_b=None, dest_c=None, posted=False):
     if posted:
         raise ValueError("cascade must not post")
     if dest_c is not None:
-        raise ThirdDestError("no third dest: cap of one escalation")
+        raise ThirdDestError("no third target: cap of one escalation")
     a = dest_a(message)
     ok_a, reasons_a = check(a, message)
     out = {

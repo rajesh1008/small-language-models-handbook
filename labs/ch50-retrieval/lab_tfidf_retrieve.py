@@ -46,7 +46,7 @@ def main() -> dict:
     src = inspect.getsource(index_mod)
     assert "v1/extract" not in src and "DoorClient" not in src and "handle_extract" not in src
 
-    # Two chunk dests: a mid-sized window, and a smaller window with overlap.
+    # Two chunk targets: a mid-sized window, and a smaller window with overlap.
     a_chunks = build_chunks(size=160, overlap=0)
     b_chunks = build_chunks(size=80, overlap=20)
     a = TfidfIndex(a_chunks)
@@ -66,7 +66,7 @@ def main() -> dict:
         "rows_160_0": rows_a,
         "rows_80_20": rows_b,
         "rows_80_20_rerank": rows_r,
-        "label": "TF-IDF fixture corpus, not a neural embedding dest",
+        "label": "TF-IDF fixture corpus, not a neural embedding model",
     }
     Path(__file__).with_name("results-50b-tfidf.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps({

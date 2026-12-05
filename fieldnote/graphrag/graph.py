@@ -1,4 +1,4 @@
-"""A small directed labelled graph. Nodes and edges are explicit; this is not a vector dest."""
+"""A small directed labelled graph. Nodes and edges are explicit; this is not a vector store."""
 from __future__ import annotations
 
 from dataclasses import dataclass, field

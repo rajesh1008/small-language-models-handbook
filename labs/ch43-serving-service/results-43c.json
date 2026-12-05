@@ -6,5 +6,5 @@
   "cap_status": 503,
   "tickets_after_replay": 2,
   "passed": true,
-  "label": "Lab 43-C canary: replay, cap, drain on a fake backend, not a dest timing"
+  "label": "Lab 43-C canary: replay, cap, drain on a fake backend, not a target timing"
 }

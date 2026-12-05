@@ -25,5 +25,5 @@
     4
   ],
   "free_blocks_left": 493,
-  "label": "slot arithmetic and a toy allocator, not a vLLM dest timing"
+  "label": "slot arithmetic and a toy allocator, not a vLLM target timing"
 }

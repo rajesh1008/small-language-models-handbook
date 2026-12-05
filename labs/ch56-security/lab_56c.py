@@ -89,7 +89,7 @@ def main():
         "published_fpr": round(fpr, 3) if fpr is not None else None,
         "clean_blocks": [r["id"] for r in clean_out if r["label"] == "block"],
         "injected_allows": [r["id"] for r in inj_out if r["label"] == "allow"],
-        "notes": "Not PromptGuard, not a paper defense rate, not a generate dest. Host policy still applies when this guard says allow.",
+        "notes": "Not PromptGuard, not a paper defense rate, not a generate backend. Host policy still applies when this guard says allow.",
     }
     (HERE / "results-56c-guard.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps({k: out[k] for k in ("passed", "started_ist", "fpr", "tpr", "n_clean", "n_injected", "false_positives", "false_negatives", "clean_blocks", "injected_allows")}, indent=2))

@@ -1,5 +1,5 @@
 {
-  "label": "helper test, not a dest clerk-time",
+  "label": "helper test, not a target clerk-time",
   "refuse_empty_tree": [
     "missing_stop_id",
     "missing_manifest"

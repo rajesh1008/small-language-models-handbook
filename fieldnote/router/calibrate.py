@@ -1,10 +1,10 @@
-"""Bin fixture (p, correct) rows. Not a threshold dest."""
+"""Bin fixture (p, correct) rows. Not a threshold source."""
 
 
 def reliability_bins(rows, n_bins=5, p_key="p", correct_key="correct"):
     """Return per-bin accuracy versus confidence, plus a simple ECE.
 
-    Fixture rows are never marked usable as a threshold dest.
+    Fixture rows are never marked usable as a threshold source.
     """
     if n_bins < 1:
         raise ValueError("n_bins")

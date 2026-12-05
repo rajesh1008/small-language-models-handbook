@@ -53,7 +53,7 @@ def main() -> None:
         "alerts_quiet": pub_alerts(alerts_ok),
         "rollback_steps": plan.to_public(),
         "notes": [
-            "64-letter-a digests are fixtures, not pulled images. Replace them in any dest-note you sign.",
+            "64-letter-a digests are fixtures, not pulled images. Replace them in any deployment-note you sign.",
             "The deploy/docker/Dockerfile template is supposed to fail until BASE_DIGEST is filled.",
         ],
     }

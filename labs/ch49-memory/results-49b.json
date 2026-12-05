@@ -9,5 +9,5 @@
   "store_has_no_door_client": true,
   "pack_tokens_at_budget_5": 5,
   "pack_tokens_at_budget_4": 3,
-  "label": "in-memory store fixture, not a 135M dest"
+  "label": "in-memory store fixture, not a 135M target"
 }

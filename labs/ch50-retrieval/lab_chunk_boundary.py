@@ -25,7 +25,7 @@ def main() -> dict:
     with_overlap = char_chunks(TEXT, size=40, overlap=8, doc_id="manual")
     held0 = sum(holds(c, NEEDLE) for c in no_overlap)
     held8 = sum(holds(c, NEEDLE) for c in with_overlap)
-    # The no-overlap dest must split the needle; overlap 8 must keep it in at least one chunk.
+    # The no-overlap target must split the needle; overlap 8 must keep it in at least one chunk.
     assert held0 == 0, [c.text for c in no_overlap]
     assert held8 >= 1, [c.text for c in with_overlap]
     row = {
@@ -40,7 +40,7 @@ def main() -> dict:
         "chunks_holding_needle_overlap_8": held8,
         "split_example": [c.text for c in no_overlap if "DOOR" in c.text or "12" in c.text],
         "held_example": [c.text for c in with_overlap if holds(c, NEEDLE)],
-        "label": "character-chunk fixture, not an embedding dest",
+        "label": "character-chunk fixture, not an embedding model",
     }
     Path(__file__).with_name("results-50a-chunk.json").write_text(json.dumps(row, indent=2) + "\n")
     print(json.dumps(row, indent=2))

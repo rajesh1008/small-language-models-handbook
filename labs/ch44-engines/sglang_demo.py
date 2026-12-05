@@ -8,7 +8,7 @@ OUT = Path(__file__).with_name("results-44-sglang.json")
 
 def main():
     out = {"ready": False, "reason": "SGLang path is reader-run; no launch on this box",
-           "label": "waiting; not a dest measurement"}
+           "label": "waiting; not a target measurement"}
     OUT.write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))
     return 0

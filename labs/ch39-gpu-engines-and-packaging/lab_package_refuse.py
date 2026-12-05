@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Helper test: a dest package script should refuse a missing stop id. Not a 135M engine result."""
+"""Helper test: a target package script should refuse a missing stop id. Not a 135M engine result."""
 import json, tempfile
 from pathlib import Path
 
@@ -20,7 +20,7 @@ def main():
         (root / "stop_id.txt").write_text("1\n")
         good = check(root)
     out = {
-        "label": "helper test, not a dest clerk-time",
+        "label": "helper test, not a target clerk-time",
         "refuse_empty_tree": bad,
         "accept_minimal_tree": good,
         "ok": bad == ["missing_stop_id", "missing_manifest"] and good == [],

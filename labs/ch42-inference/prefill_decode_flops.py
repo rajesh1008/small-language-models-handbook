@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paper FLOPs for SmolLM2-135M prefill and decode, from the official config.
 
-Not a dest timing. Multiply-add of an (m, n) matmul against a vector is counted
+Not a target timing. Multiply-add of an (m, n) matmul against a vector is counted
 as 2*m*n floating-point operations. Attention over a sequence of length L is
 counted as 2 * n_q * L * L * head_dim for scores plus the same for the value mix,
 per layer (standard QK^T and attn@V).
@@ -79,7 +79,7 @@ def report(prompt_len: int, n_out: int) -> dict:
         "decode_linear": decode_linear,
         "decode_attn": decode_attn,
         "decode_total": decode_linear + decode_attn,
-        "label": "config arithmetic, not a dest timing or a measured FLOP/s",
+        "label": "config arithmetic, not a target timing or a measured FLOP/s",
     }
 
 

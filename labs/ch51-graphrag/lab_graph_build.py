@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 51-A: build the fixture graph and run local search. No generate dest."""
+"""Lab 51-A: build the fixture graph and run local search. No generate backend."""
 from __future__ import annotations
 
 import inspect, json, sys
@@ -47,7 +47,7 @@ def main() -> dict:
         "door_shoe_query_top": hits[0].node.id if hits else None,
         "packed_holds_DOOR_12": "DOOR-12" in packed,
         "store_has_no_door_client": True,
-        "label": "fixture graph, explicit entities, not a 135M extract dest",
+        "label": "fixture graph, explicit entities, not a 135M extract target",
     }
     Path(__file__).with_name("results-51a-graph.json").write_text(json.dumps(row, indent=2) + "\n")
     print(json.dumps({k: row[k] for k in ("passed","n_nodes","n_edges","kinds","door_shoe_query_ids","door_shoe_query_top","packed_holds_DOOR_12")}, indent=2))

@@ -6,5 +6,5 @@
   "refused_spoken": "I could not file that, please add the missing details.",
   "empty_posts": false,
   "fixture_budget_ms": 3400.0,
-  "label": "fake STT/TTS and fake door, not a Whisper dest"
+  "label": "fake STT/TTS and fake door, not a Whisper target"
 }

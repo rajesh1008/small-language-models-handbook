@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A tiny block allocator that shows why PagedAttention exists (Chapter 44).
 
-This is not vLLM, not a kernel, and not a dest timing. It counts *slots*, not
+This is not vLLM, not a kernel, and not a target timing. It counts *slots*, not
 bytes of a real KV cache. Each slot stands for one token's worth of K and V.
 The 135M 16-bit floor, 23,040 bytes/token, can be applied afterwards as arithmetic.
 
@@ -91,7 +91,7 @@ def simulate(prefills: list[int], n_decode: int, block_size: int, max_len: int, 
         "bytes_contig_if_135m_f16": reserved * BYTES_PER_TOKEN_F16,
         "blocks_per_seq": [len(s.blocks) for s in seqs],
         "free_blocks_left": len(pool.free),
-        "label": "slot arithmetic and a toy allocator, not a vLLM dest timing",
+        "label": "slot arithmetic and a toy allocator, not a vLLM target timing",
     }
 
 

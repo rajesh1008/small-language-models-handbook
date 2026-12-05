@@ -24,14 +24,14 @@ def summarise(path: Path, budget_ms: float) -> dict:
     rows = [json.loads(l) for l in path.read_text().splitlines() if l.strip()]
     dests = {r["dest"] for r in rows}
     if len(dests) != 1:
-        raise ValueError(f"need exactly one dest, got {sorted(dests)}")
+        raise ValueError(f"need exactly one target, got {sorted(dests)}")
     dest = dests.pop()
     n = len(rows)
     complete = [r for r in rows if r.get("complete")]
     lat = [float(r["latency_ms"]) for r in rows if "latency_ms" in r]
     under = [r for r in rows if r.get("complete") and float(r["latency_ms"]) <= budget_ms]
     window_s = (max(lat) - min(lat)) / 1000.0 if len(lat) >= 2 else None
-    # Arrival window is a dest fact the JSONL may also name.
+    # Arrival window is a target fact the JSONL may also name.
     duration_s = float(rows[0]["window_s"]) if rows and "window_s" in rows[0] else window_s
     return {
         "dest": dest,
@@ -45,5 +45,5 @@ def summarise(path: Path, budget_ms: float) -> dict:
         "p99_ms": None if not lat else round(percentile(lat, 99), 1),
         "budget_ms": budget_ms,
         "window_s": duration_s,
-        "label": "summarised from a one-dest JSONL, not an invented 135M timing",
+        "label": "summarised from a one-target JSONL, not an invented 135M timing",
     }

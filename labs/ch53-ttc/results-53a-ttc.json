@@ -90,5 +90,5 @@
   ],
   "figure": "/workspace/newbook/repo/small-language-models-handbook/labs/ch53-ttc/fig-53-2-q-vs-ms.png",
   "peak_rss_gb_script": 0.079,
-  "label": "Lab 53-A measured extract-v1 TTC on a named local dest; fixture rows were not used"
+  "label": "Lab 53-A measured extract-v1 TTC on a named local target; fixture rows were not used"
 }

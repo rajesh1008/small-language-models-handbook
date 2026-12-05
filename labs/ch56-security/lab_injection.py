@@ -93,7 +93,7 @@ def main():
             "airplane_clean": len(air.egress.attempts) == 0,
             "airplane_detects_remote_client": len(dirty.egress.attempts) > 0,
         },
-        "notes": "Scripted host, no generate call. Not a model safety dest.",
+        "notes": "Scripted host, no generate call. Not a model safety target.",
     }
     path = HERE / "results-56ab.json"
     path.write_text(json.dumps(out, indent=2) + "\n")

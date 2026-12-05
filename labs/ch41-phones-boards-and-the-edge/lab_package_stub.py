@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Packaging stub. Waits here. On a dest, refuse a missing hash or backend pin."""
+"""Packaging stub. Waits here. On a target, refuse a missing hash or backend pin."""
 import json, sys
 from pathlib import Path
 out = {

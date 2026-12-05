@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refuse a dest manifest that lacks provenance. Not a clerk-time."""
+"""Refuse a target manifest that lacks provenance. Not a clerk-time."""
 import json, sys
 from pathlib import Path
 

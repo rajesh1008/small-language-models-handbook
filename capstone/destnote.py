@@ -1,4 +1,4 @@
-"""A dest-note the capstone will not boot without."""
+"""A deployment-note the capstone will not boot without."""
 
 from __future__ import annotations
 
@@ -27,11 +27,11 @@ class DestNote:
 
     def __post_init__(self) -> None:
         if not self.dest or not str(self.dest).strip():
-            raise ValueError("dest-note refuses an empty dest pin")
+            raise ValueError("deployment-note refuses an empty target pin")
         if not self.weight_hash or not str(self.weight_hash).strip():
-            raise ValueError("dest-note refuses an empty weight hash")
+            raise ValueError("deployment-note refuses an empty weight hash")
         if not self.confirm_on_writes:
-            raise ValueError("dest-note refuses confirm_on_writes=False for a Fieldnote write dest")
+            raise ValueError("deployment-note refuses confirm_on_writes=False for a Fieldnote write target")
         floating = ("latest", "main", "master")
         blob = " ".join(
             str(x).lower()
@@ -39,7 +39,7 @@ class DestNote:
         )
         for tag in floating:
             if f":{tag}" in blob or blob.endswith(tag):
-                raise ValueError(f"dest-note refuses a floating tag ({tag})")
+                raise ValueError(f"deployment-note refuses a floating tag ({tag})")
 
     def to_public(self) -> dict[str, Any]:
         d = asdict(self)
@@ -59,9 +59,9 @@ def load_destnote(path: Path) -> DestNote:
 
 
 def require_pin(*, running_dest: str, running_weight_hash: str, note: DestNote) -> tuple[bool, str]:
-    """Ready-path join: dest string and weight hash must both match the dest-note."""
+    """Ready-path join: target string and weight hash must both match the deployment-note."""
     if running_dest != note.dest:
-        return False, f"dest mismatch: running {running_dest!r} expected {note.dest!r}"
+        return False, f"target mismatch: running {running_dest!r} expected {note.dest!r}"
     if running_weight_hash != note.weight_hash:
         return False, f"weight hash mismatch: running {running_weight_hash!r} expected {note.weight_hash!r}"
-    return True, "pin matches dest-note"
+    return True, "pin matches deployment-note"

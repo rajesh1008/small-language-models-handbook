@@ -97,7 +97,7 @@ def main() -> dict:
         "refused_spoken": refused.spoken.decode(),
         "empty_posts": False,
         "fixture_budget_ms": total_ms(FIXTURE_STAGES),
-        "label": "fake STT/TTS and fake door, not a Whisper dest",
+        "label": "fake STT/TTS and fake door, not a Whisper target",
     }
     out = Path(__file__).with_name("results-48b.json")
     out.write_text(json.dumps(row, indent=2) + "\n")

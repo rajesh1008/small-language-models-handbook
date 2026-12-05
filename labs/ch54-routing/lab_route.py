@@ -4,8 +4,8 @@
 The cue-first router is measured on a frozen labelled set that includes S4 hybrids.
 Reliability bins and the cascade / cost table use Lab 53-A's extract-v1 measurements
 on masked-q8_0 (greedy and best-of-2), not fixture rows. Program-fail cascade is
-evaluated on those greedy outputs: dest B would be called only on a program fail.
-This script does not post and does not invent a second dest's unmeasured costs.
+evaluated on those greedy outputs: target B would be called only on a program fail.
+This script does not post and does not invent a second target's unmeasured costs.
 """
 from __future__ import annotations
 
@@ -150,7 +150,7 @@ def main() -> int:
     by_name = {row["p"]: row for row in ttc["rows"]}
     greedy = by_name["greedy"]
     bo2 = by_name["best-of-2"]
-    # Program-fail cascade: dest B is never called, because every greedy item passed.
+    # Program-fail cascade: target B is never called, because every greedy item passed.
     cascade_row = {
         "name": "cascade-on-program-fail",
         "q": greedy["q"],
@@ -161,13 +161,13 @@ def main() -> int:
         "escalation_rate": prog_fail / len(greedy_items),
         "dest_b_calls": 0,
         "cost_per_success_ms": (greedy["seconds_sum"] * 1000) / greedy["n_correct"],
-        "note": "dest A is Lab 53-A greedy; dest B would run only on a program fail. Zero fails, so this row equals dest A.",
+        "note": "target A is Lab 53-A greedy; target B would run only on a program fail. Zero fails, so this row equals target A.",
     }
     points = []
     for name, row, note in (
         ("dest-A-greedy-N1", greedy, "Lab 53-A greedy, temperature 0, N=1"),
         ("heavier-P-best-of-2", bo2, "Lab 53-A best-of-2, temperature 0.7, program selector, not gold"),
-        ("cascade-on-program-fail", greedy, "escalate dest B only on program fail; measured escalation 0"),
+        ("cascade-on-program-fail", greedy, "escalate target B only on program fail; measured escalation 0"),
     ):
         cps = (row["seconds_sum"] * 1000) / row["n_correct"]
         points.append({
@@ -182,7 +182,7 @@ def main() -> int:
             "wrong_route_to_door": "n/a extract-v1 complete-record route, not a router slice",
             "note": note,
         })
-    # de-duplicate cascade vs dest A in the figure? Keep both in the table; plot unique (ms,q) once plus the heavier point.
+    # de-duplicate cascade vs target A in the figure? Keep both in the table; plot unique (ms,q) once plus the heavier point.
     fig_points = [points[0], points[1]]
     fig_path = HERE / "fig-54-2-cost-vs-q.png"
     plot_cost_q(fig_points, fig_path)

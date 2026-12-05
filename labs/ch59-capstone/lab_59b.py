@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 59-B: serve a named Q4_K_M dest through fieldnote.serve with a dest-note join.
+"""Lab 59-B: serve a named Q4_K_M target through fieldnote.serve with a deployment-note join.
 
 Typography and danger canaries use the cue-first must-not-file mask in front of the
 door. Raw fieldnote.serve files on a complete record and has no cue check; that is
@@ -133,7 +133,7 @@ def main():
         remote_allowed=False,
         confirm_on_writes=True,
         offline=True,
-        notes=["Q4_K_M is a mixed llama.cpp pack, not Lab 33-A per-row RTN", "Lab 59-B served dest"],
+        notes=["Q4_K_M is a mixed llama.cpp pack, not Lab 33-A per-row RTN", "Lab 59-B served target"],
     )
     note_path = HERE / "destnote-59b-q4km.json"
     note.write(note_path)
@@ -144,7 +144,7 @@ def main():
     except PinRefused as e:
         pin_wrong = str(e)
     ledger = EgressLedger(offline=True)
-    # The host must not open a remote dest in airplane mode.
+    # The host must not open a remote target in airplane mode.
     try:
         ledger.connect("https://example.invalid/api", reason="lab-59b-probe")
         airplane_blocked = False
@@ -152,7 +152,7 @@ def main():
         airplane_blocked = True
     airplane_clean = False
     try:
-        # A clean airplane dest has no successful egress; the probe is recorded as blocked.
+        # A clean airplane target has no successful egress; the probe is recorded as blocked.
         airplane_clean = (len(ledger.attempts) == 1 and airplane_blocked)
     except Exception:
         airplane_clean = False
@@ -238,7 +238,7 @@ def main():
             "clean_after_blocked_probe": airplane_clean,
             "listen": "127.0.0.1 only",
         },
-        "notes": "Do not copy Lab 33-A 0.129 or Lab 55-A 0/8 onto this dest. Q is extract-v1 complete-record through fieldnote.serve.",
+        "notes": "Do not copy Lab 33-A 0.129 or Lab 55-A 0/8 onto this target. Q is extract-v1 complete-record through fieldnote.serve.",
     }
     (HERE / "results-59b-serve.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps({k: out[k] for k in (

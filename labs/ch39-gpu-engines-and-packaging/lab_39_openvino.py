@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile the Chapter 32 fp32 ONNX on OpenVINO CPU, time a short forward, optionally NNCF 8-bit.
 
-This is a compile-and-forward dest, not an extract-v1 complete-record. Do not invent rates.
+This is a compile-and-forward target, not an extract-v1 complete-record. Do not invent rates.
 """
 from __future__ import annotations
 
@@ -74,7 +74,7 @@ def main() -> int:
         "onnx_data_bytes": (ONNX.with_suffix(".onnx.data").stat().st_size
                             if ONNX.with_suffix(".onnx.data").is_file() else None),
         "shape": list(SHAPE),
-        "label": "OpenVINO CPU compile-and-forward on the Lab 32c fp32 ONNX; not an extract-v1 dest",
+        "label": "OpenVINO CPU compile-and-forward on the Lab 32c fp32 ONNX; not an extract-v1 target",
         "peak_rss_gb_start": rss_gb(),
     }
     if not ONNX.is_file():

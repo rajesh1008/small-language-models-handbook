@@ -1,4 +1,4 @@
-"""On-device pipeline dests: pin check-in and a take-off path for writes."""
+"""On-device pipeline targets: pin check-in and a take-off path for writes."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ def check_in(device: DeviceRecord, *, expected_dest: str, expected_hash: str, st
         return False, "check-in refuses an empty expected pin"
     if device.dest != expected_dest or device.weight_hash != expected_hash:
         device.writes_enabled = False
-        return False, "pin drift: writes taken off until the dest-note pin is restored"
+        return False, "pin drift: writes taken off until the deployment-note pin is restored"
     device.last_check_in = stamp
     return True, "pin matches; check-in stamped"
 

@@ -28,7 +28,7 @@ def evaluate(
     alerts: list[Alert] = []
     if not dest_match:
         alerts.append(Alert("rollback", "dest_mismatch",
-                            "running dest does not match the dest-note pin; roll back or stop writes"))
+                            "running target does not match the deployment-note pin; roll back or stop writes"))
     if wrong_route_to_door is not None and wrong_route_to_door > 0:
         alerts.append(Alert("rollback", "danger_cap",
                             "wrong-route-to-door is above the danger cap of zero; stop writes and roll back"))
@@ -38,7 +38,7 @@ def evaluate(
     if not ready:
         alerts.append(Alert("page", "not_ready", "ready is false"))
     if not accepting:
-        alerts.append(Alert("ticket", "draining", "dest is not accepting new tickets"))
+        alerts.append(Alert("ticket", "draining", "target is not accepting new tickets"))
     if p95_ms is not None and p95_budget_ms is not None and p95_ms > p95_budget_ms:
         alerts.append(Alert("page", "p95",
                             f"p95 {p95_ms} ms exceeds budget {p95_budget_ms} ms"))

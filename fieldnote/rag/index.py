@@ -1,4 +1,4 @@
-"""In-memory retrieval indexes. TF-IDF is the fixture dest; a dense index is a later dest."""
+"""In-memory retrieval indexes. TF-IDF is the fixture target; a dense index is a later target."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -24,7 +24,7 @@ def l2_normalize(mat: np.ndarray) -> np.ndarray:
 
 
 class TfidfIndex:
-    """Exact cosine over a TF-IDF matrix. Not an embedding dest, not a file store."""
+    """Exact cosine over a TF-IDF matrix. Not an embedding model, not a file store."""
 
     def __init__(self, chunks: list[Chunk], ngram_range: tuple[int, int] = (1, 2)):
         self.chunks = list(chunks)
@@ -42,7 +42,7 @@ class TfidfIndex:
 
 
 class DenseIndex:
-    """Exact cosine over caller-supplied vectors. The embed dest is outside this class."""
+    """Exact cosine over caller-supplied vectors. The embed target is outside this class."""
 
     def __init__(self, chunks: list[Chunk], vectors: np.ndarray):
         if len(chunks) != len(vectors):
@@ -61,7 +61,7 @@ class DenseIndex:
 
 
 def rerank_overlap(query: str, hits: list[Hit], k: int | None = None) -> list[Hit]:
-    """A cheap lexical rerank: more query tokens in the chunk go first. Dest pin."""
+    """A cheap lexical rerank: more query tokens in the chunk go first. Target pin."""
     q = {t.lower().strip(".,;:!?") for t in query.split() if t}
     scored = []
     for h in hits:

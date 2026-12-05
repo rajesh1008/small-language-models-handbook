@@ -42,7 +42,7 @@ def render():
         url = st.text_input("Door URL", value=sess.settings.door_url)
         sess.settings.door_url = url.rstrip("/")
         sess.settings.clerk_name = st.text_input("Clerk name", value=sess.settings.clerk_name)
-        sess.settings.show_dest = st.checkbox("Show dest string", value=sess.settings.show_dest)
+        sess.settings.show_dest = st.checkbox("Show target string", value=sess.settings.show_dest)
         client = DoorClient(sess.settings.door_url, timeout=30.0)
         try:
             h_status, h_body = client.health()

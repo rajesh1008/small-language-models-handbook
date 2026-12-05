@@ -4,7 +4,7 @@ Built on the standard library so it runs without FastAPI. The same handlers can
 sit behind a FastAPI skin later; see labs/ch43-serving-service/fastapi_skin.py.
 
 The first draft filed only after the schema. This revision adds three contracts
-the dest note must name: an in-memory request_id replay cache (one process),
+the deployment note must name: an in-memory request_id replay cache (one process),
 a concurrency cap with 503 Retry-After, and a drain that stops new tickets.
 """
 from __future__ import annotations
@@ -141,5 +141,5 @@ def make_server(backend, dest: str, host: str = "127.0.0.1", port: int = 0,
 def serve_forever(backend, dest: str, host: str = "127.0.0.1", port: int = 8080,
                   max_in_flight: int | None = None):
     httpd = make_server(backend, dest, host, port, max_in_flight=max_in_flight)
-    print(f"listening on http://{host}:{httpd.server_address[1]} dest={dest}")
+    print(f"listening on http://{host}:{httpd.server_address[1]} target={dest}")
     httpd.serve_forever()

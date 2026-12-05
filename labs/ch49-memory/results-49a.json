@@ -4,5 +4,5 @@
   "active_text": "Default depot is Manchester.",
   "superseded_by": "832d89ceead84c188d84f294dde4e013",
   "retrieve_skips_superseded": true,
-  "label": "in-memory store fixture, not a 135M dest"
+  "label": "in-memory store fixture, not a 135M target"
 }

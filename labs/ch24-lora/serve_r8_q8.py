@@ -3,7 +3,7 @@
 
 Prefers a user-local Ollama binary (often at /home/box/tools/ollama/bin/ollama, even when
 it is not on PATH). If Ollama cannot be started, falls back to llama-server from the same
-tree. Writes results-r8-q8.json and items-serve-r8-q8.jsonl. Not a dest measurement until
+tree. Writes results-r8-q8.json and items-serve-r8-q8.jsonl. Not a target measurement until
 this script actually runs.
 """
 from __future__ import annotations

@@ -1,4 +1,4 @@
-"""Comparisons that keep Q, danger, confirm, and dest-note grain aligned."""
+"""Comparisons that keep Q, danger, confirm, and deployment-note grain aligned."""
 
 from __future__ import annotations
 
@@ -51,7 +51,7 @@ def refuse_mixed(cards: list[ComparisonCard]) -> list[str]:
         return refusals
     q = {c.q_name for c in cards}
     if len(q) > 1:
-        refusals.append(f"mixed Q dests: {sorted(q)}")
+        refusals.append(f"mixed Q targets: {sorted(q)}")
     danger = {c.danger_cap for c in cards}
     if len(danger) > 1:
         refusals.append(f"mixed danger caps: {sorted(danger)}")

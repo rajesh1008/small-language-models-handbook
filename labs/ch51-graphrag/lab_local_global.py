@@ -109,7 +109,7 @@ def main() -> dict:
         "passed": True,
         "n_questions": len(QUESTIONS),
         "rows": rows,
-        "label": "fixture graph vs TF-IDF 80/20, community summaries written for the lab, not a 135M dest",
+        "label": "fixture graph vs TF-IDF 80/20, community summaries written for the lab, not a 135M target",
     }
     Path(__file__).with_name("results-51b-search.json").write_text(json.dumps(result, indent=2) + "\n")
     slim = [{"id": r["id"],

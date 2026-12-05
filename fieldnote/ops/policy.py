@@ -37,7 +37,7 @@ def check_dockerfile(text: str, path: str = "Dockerfile") -> PolicyFinding:
         if not DIGEST.search(image):
             errors.append(f"FROM is not digest-pinned: {image}")
         if PLACEHOLDER.search(image):
-            errors.append(f"placeholder digest in FROM {image}; fill a dest-noted digest")
+            errors.append(f"placeholder digest in FROM {image}; fill a deployment-noted digest")
     if not USER_LINE.search(text):
         errors.append("no non-root USER")
     if not HEALTHCHECK.search(text):
@@ -71,7 +71,7 @@ def check_k8s(text: str, path: str = "deploy.yaml") -> PolicyFinding:
         if not re.search(r"^\s+limits:", text, re.M):
             errors.append("no resource limits")
         if not _DEST_ANNOT.search(text):
-            errors.append("no dest hash annotation or label")
+            errors.append("no target hash annotation or label")
         if not re.search(r"readinessProbe:", text):
             errors.append("no readinessProbe")
         if not re.search(r"livenessProbe:", text):
@@ -84,5 +84,5 @@ def check_k8s(text: str, path: str = "deploy.yaml") -> PolicyFinding:
         # placeholder in a digest position
         if re.search(r"sha256:[0-9a-f]*[A-Zg-z_]", text) or PLACEHOLDER.search(text):
             if re.search(r"sha256:.*(?:replace|changeme|example|BASE_DIGEST)", text, re.I):
-                errors.append("placeholder digest; fill a dest-noted digest")
+                errors.append("placeholder digest; fill a deployment-noted digest")
     return PolicyFinding(path=path, ok=not errors, errors=tuple(errors))

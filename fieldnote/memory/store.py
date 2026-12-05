@@ -11,10 +11,10 @@ def _now() -> str:
 
 
 def whitespace_tokens(text: str) -> list[str]:
-    """A fixture tokenizer. Not a dest tokenizer, and not a 135M measurement.
+    """A fixture tokenizer. Not a target tokenizer, and not a 135M measurement.
 
     Trailing commas and full stops are stripped so "Leeds." matches "Leeds".
-    That rule is a dest pin, not a general NLP tokenizer.
+    That rule is a target pin, not a general NLP tokenizer.
     """
     out = []
     for tok in text.split():
@@ -68,7 +68,7 @@ class MemoryStore:
         return list(self._items.values())
 
     def retrieve(self, query: str, k: int = 5, include_inactive: bool = False) -> list[MemoryItem]:
-        """Keyword overlap, not an embedding dest. Scores active items unless asked otherwise."""
+        """Keyword overlap, not an embedding model. Scores active items unless asked otherwise."""
         q = {t.lower() for t in whitespace_tokens(query)}
         pool = list(self._items.values()) if include_inactive else [i for i in self._items.values() if i.active]
         scored = []

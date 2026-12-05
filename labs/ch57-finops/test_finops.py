@@ -40,7 +40,7 @@ def test_worked_request_example():
         years=4.0,
         hours_per_year=365.25 * 24,
         loaded_usd_per_hour=assume(40.0, "example people rate"),
-        api_usd_per_mtok=assume(1.0, "example if a remote dest is allowed"),
+        api_usd_per_mtok=assume(1.0, "example if a remote target is allowed"),
     )
     led = Ledger(rates)
     req = led.request(

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 46-A: metrics.summarise on the baseline fixture, and one dest per file."""
+"""Lab 46-A: metrics.summarise on the baseline fixture, and one target per file."""
 from __future__ import annotations
 import json, sys
 from pathlib import Path
@@ -25,15 +25,15 @@ def main():
         )
         try:
             summarise(mixed, 1200)
-            raise SystemExit("mixed dests should have failed")
+            raise SystemExit("mixed targets should have failed")
         except ValueError as e:
-            assert "exactly one dest" in str(e)
+            assert "exactly one target" in str(e)
         finally:
             mixed.unlink(missing_ok=True)
     finally:
         pass
     out = {"passed": True, "baseline": base, "chunked": chnk,
-           "label": "fixture latencies, not a 135M dest timing"}
+           "label": "fixture latencies, not a 135M target timing"}
     Path(__file__).with_name("results-46a.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))
     return 0

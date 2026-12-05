@@ -1,4 +1,4 @@
-"""Lab 59-A: capstone dest-note, comparison, and scorecard canaries. No generate dest."""
+"""Lab 59-A: capstone deployment-note, comparison, and scorecard canaries. No generate backend."""
 from __future__ import annotations
 
 import json
@@ -54,7 +54,7 @@ def main() -> None:
         ComparisonCard("gptq 4-bit", q4, "extract-v1", 0.0, True, True, "cpu",
                        complete=0.129, notes=("Lab 33-A gptq complete, 22 Nov 2026",)),
     ]
-    # same Q, danger, confirm, p95 grain: comparable even if dest hashes differ (that is the point)
+    # same Q, danger, confirm, p95 grain: comparable even if target hashes differ (that is the point)
     mixed = refuse_mixed(cards_ok)
     cards_bad = [
         cards_ok[0],
@@ -76,7 +76,7 @@ def main() -> None:
         customer_sentence_in_runbook=True,
         scorecard_has_no_invented_rows=True,
         airplane_tested=True,
-        notes=["Fixture review with all boxes ticked; a real dest-note may still have gaps."],
+        notes=["Fixture review with all boxes ticked; a real deployment-note may still have gaps."],
     )
     ethics_empty = EthicsReview(dest=q4)
 
@@ -89,12 +89,12 @@ def main() -> None:
                   note="this box had no Docker daemon"))
     card.add(Cell("Lab 33-A gptq complete-record", "0.129", "measured",
                   "2026-11-22 20:29 IST (India time)",
-                  "four-bit GPTQ on the masked 135M dest; not the parent dest"))
+                  "four-bit GPTQ on the masked 135M target; not the parent target"))
 
     payload = {
         "lab": "59-A",
         "stamp": datetime.now(IST).strftime("%Y-%m-%d %H:%M IST (India time)"),
-        "kind": "software capstone canaries; no generate dest, no four-bit serve",
+        "kind": "software capstone canaries; no generate backend, no four-bit serve",
         "destnote": note.to_public(),
         "pin_match": {"ok": ok_match, "reason": reason_match},
         "pin_mismatch_refused": mismatch,
@@ -107,7 +107,7 @@ def main() -> None:
         "scorecard": card.to_public(),
         "notes": [
             "Lab 33-A figures are cited as that lab's measured complete-record on this box, not as a Fieldnote production rate.",
-            "Lab 59-B (serve a named four-bit dest) is not this lab.",
+            "Lab 59-B (serve a named four-bit target) is not this lab.",
         ],
     }
     OUT.write_text(json.dumps(payload, indent=2) + "\n")

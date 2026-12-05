@@ -10,5 +10,5 @@
   "nvidia": {
     "nvidia_smi": false
   },
-  "label": "hardware survey of this process's machine, not a dest timing"
+  "label": "hardware survey of this process's machine, not a target timing"
 }

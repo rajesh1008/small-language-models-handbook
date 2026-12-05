@@ -32,7 +32,7 @@ def main() -> dict:
         "active_text": second.text,
         "superseded_by": first.superseded_by,
         "retrieve_skips_superseded": all(h.id != "m1" for h in store.retrieve("Leeds")),
-        "label": "in-memory store fixture, not a 135M dest",
+        "label": "in-memory store fixture, not a 135M target",
     }
     Path(__file__).with_name("results-49a.json").write_text(json.dumps(row, indent=2) + "\n")
     print(json.dumps(row, indent=2))

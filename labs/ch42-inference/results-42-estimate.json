@@ -1,5 +1,5 @@
 {
-  "label": "helper test, not a dest clerk-time",
+  "label": "helper test, not a target clerk-time",
   "pass_1200_ms": {
     "complete_ms": 1050.0,
     "model_ms": 1000.0,
@@ -12,7 +12,7 @@
     "dest": "paper-form",
     "mixed_dests": false,
     "as_measurement": false,
-    "label": "arithmetic, not a Fieldnote dest row unless as_measurement is true"
+    "label": "arithmetic, not a Fieldnote target row unless as_measurement is true"
   },
   "fail_600_ttft": {
     "complete_ms": 1450.0,
@@ -26,7 +26,7 @@
     "dest": "paper-form",
     "mixed_dests": false,
     "as_measurement": false,
-    "label": "arithmetic, not a Fieldnote dest row unless as_measurement is true"
+    "label": "arithmetic, not a Fieldnote target row unless as_measurement is true"
   },
   "mixed_dests_refuses_measurement": {
     "complete_ms": 1050.0,
@@ -40,7 +40,7 @@
     "dest": "cpu-lab",
     "mixed_dests": true,
     "as_measurement": false,
-    "label": "arithmetic, not a Fieldnote dest row unless as_measurement is true"
+    "label": "arithmetic, not a Fieldnote target row unless as_measurement is true"
   },
   "ok": true
 }

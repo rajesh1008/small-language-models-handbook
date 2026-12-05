@@ -1,4 +1,4 @@
-"""Local and global search on the fixture graph. No door client, no generate dest required."""
+"""Local and global search on the fixture graph. No door client, no generate backend required."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -55,7 +55,7 @@ def local_search(graph: Graph, query: str, hops: int = 1, k: int = 5) -> list[Gr
 
 
 def global_search(graph: Graph, query: str, k: int = 5) -> list[GraphHit]:
-    """Score community summaries against the query (the fixture's map step). No generate dest."""
+    """Score community summaries against the query (the fixture's map step). No generate backend."""
     q = _tokens(query)
     scored = []
     for n in graph.nodes.values():

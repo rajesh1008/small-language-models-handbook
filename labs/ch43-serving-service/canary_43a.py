@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lab 43-A: the service files a valid fake reply and refuses an invalid one.
 
-Uses FakeBackend, not a language model. Arithmetic of HTTP behaviour, not a dest timing.
+Uses FakeBackend, not a language model. Arithmetic of HTTP behaviour, not a target timing.
 """
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ def main():
             "invalid_error": bad.get("error"),
             "state": {k: httpd.state[k] for k in ("tickets", "filed")},
             "passed": ok_code == 200 and ok.get("filed") is True and bad_code == 422 and bad.get("filed") is False,
-            "label": "Lab 43-A canary: fake backend, not a model dest",
+            "label": "Lab 43-A canary: fake backend, not a model target",
         }
     finally:
         httpd.shutdown()

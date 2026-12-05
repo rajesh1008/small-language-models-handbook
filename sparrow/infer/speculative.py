@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Speculative decoding, Leviathan et al. style, as a small exact routine (Chapter 45).
 
-This is not a dest timing and does not load SmolLM2. A *drafter* proposes up to
+This is not a target timing and does not load SmolLM2. A *drafter* proposes up to
 `gamma` tokens. A *target* scores the prefix plus those tokens in one pass and
 accepts a prefix of the draft under the usual ratio min(1, q/p), sampling from
 the residual on the first rejection.
@@ -148,5 +148,5 @@ def speculative_decode(
         "target_passes": target_passes,
         "n_tokens": n_tokens,
         "gamma": gamma,
-        "label": "toy Leviathan accept/reject, not a dest timing",
+        "label": "toy Leviathan accept/reject, not a target timing",
     }

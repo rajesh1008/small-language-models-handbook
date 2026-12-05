@@ -29,5 +29,5 @@
     }
   ],
   "recovered": true,
-  "label": "scripted cascade, no generate dest, no tool-calling model"
+  "label": "scripted cascade, no generate backend, no tool-calling model"
 }

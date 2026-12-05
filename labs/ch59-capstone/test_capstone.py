@@ -19,7 +19,7 @@ from capstone.server import PinRefused, ready_to_serve
 
 
 def test_destnote_refuses_empty_and_latest():
-    with pytest.raises(ValueError, match="empty dest"):
+    with pytest.raises(ValueError, match="empty target"):
         DestNote(dest="", weight_hash="abc")
     with pytest.raises(ValueError, match="floating"):
         DestNote(dest="extract-v1:latest", weight_hash="abc")
@@ -50,7 +50,7 @@ def test_require_pin_and_ready_to_serve():
     with pytest.raises(PinRefused, match="weight hash"):
         ready_to_serve(running_dest="q4-dest", running_weight_hash="other", note=note)
     same = DestNote(dest="same", weight_hash="h", parent_dest="same", bits=4)
-    with pytest.raises(PinRefused, match="new dest"):
+    with pytest.raises(PinRefused, match="new target"):
         ready_to_serve(running_dest="same", running_weight_hash="h", note=same)
 
 

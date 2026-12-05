@@ -36,7 +36,7 @@ def main() -> dict:
     assert recovered is True
     row = {"passed": True, "query": QUERY, "needles": NEEDLES, "steps": steps,
            "recovered": recovered,
-           "label": "scripted cascade, no generate dest, no tool-calling model"}
+           "label": "scripted cascade, no generate backend, no tool-calling model"}
     Path(__file__).with_name("results-51c-cascade.json").write_text(json.dumps(row, indent=2) + "\n")
     print(json.dumps(row, indent=2))
     return row

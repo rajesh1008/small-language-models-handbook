@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reference-counted blocks and copy-on-write for Chapter 44 Lab 44-B.
 
-Still a slot toy, not a dest timing. Each block holds a list of B integer
+Still a slot toy, not a target timing. Each block holds a list of B integer
 markers so a test can see a crossed write.
 """
 from __future__ import annotations

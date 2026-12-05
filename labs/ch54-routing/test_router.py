@@ -108,7 +108,7 @@ class RouterTests(unittest.TestCase):
             return '{"ok":1}'
 
         def dest_b(_m):
-            raise AssertionError("dest B must not be called")
+            raise AssertionError("target B must not be called")
 
         def check(c, _m):
             return c.startswith("{"), []

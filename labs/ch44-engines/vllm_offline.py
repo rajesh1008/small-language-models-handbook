@@ -12,7 +12,7 @@ from pathlib import Path
 OUT = Path(__file__).with_name("results-44-vllm.json")
 
 def missing(reason: str):
-    out = {"ready": False, "reason": reason, "label": "waiting; not a dest measurement"}
+    out = {"ready": False, "reason": reason, "label": "waiting; not a target measurement"}
     OUT.write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))
     return 0
@@ -28,7 +28,7 @@ def main():
         from vllm import LLM, SamplingParams
     except ImportError:
         return missing("vLLM is not installed")
-    # Readers fill these on a dest they own. This branch is not taken here.
+    # Readers fill these on a target they own. This branch is not taken here.
     return missing("vLLM path is reader-run; this script will not launch a model on this box")
 
 if __name__ == "__main__":

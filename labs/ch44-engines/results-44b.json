@@ -2,5 +2,5 @@
   "passed": true,
   "full_stem_blocks": 2,
   "partial_forked": true,
-  "label": "toy copy-on-write invariant, not a vLLM dest timing"
+  "label": "toy copy-on-write invariant, not a vLLM target timing"
 }

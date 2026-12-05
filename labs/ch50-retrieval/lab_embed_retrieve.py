@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Lab 50-C: a small dense embedding dest on the same fixture corpus, this CPU.
+"""Lab 50-C: a small dense embedding model on the same fixture corpus, this CPU.
 
 Queued after the Part IV job. Uses sentence-transformers/all-MiniLM-L6-v2 if it
 can be imported or installed into a user-local venv. Same questions as Lab 50-B,
-so the table is comparable. Not a 7B embed dest, not a GPU dest.
+so the table is comparable. Not a 7B embed target, not a GPU target.
 """
 from __future__ import annotations
 
@@ -85,7 +85,7 @@ def main() -> dict:
         "peak_rss_gb": round(rss, 3),
         **summarise(rows),
         "rows": rows,
-        "label": "all-MiniLM-L6-v2 on this Intel CPU, same questions as Lab 50-B, not a GPU dest",
+        "label": "all-MiniLM-L6-v2 on this Intel CPU, same questions as Lab 50-B, not a GPU target",
     }
     Path(__file__).with_name("results-50c-embed.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps({k: result[k] for k in ("passed", "model", "dim", "recall@1", "recall@3", "recall@5", "mrr", "peak_rss_gb")}, indent=2))

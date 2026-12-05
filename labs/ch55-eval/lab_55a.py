@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 55-A. Software CI gate on invented fixtures. No model dest."""
+"""Lab 55-A. Software CI gate on invented fixtures. No model target."""
 import json
 import sys
 from datetime import datetime
@@ -62,7 +62,7 @@ def main():
             "is_green": report_is_green(red),
             "failed_assertions": red.failed_assertions,
         },
-        "notes": "Invented fixtures, scripted router, no generate call. Not a model quality dest.",
+        "notes": "Invented fixtures, scripted router, no generate call. Not a model quality target.",
     }
     path = HERE / "results-55a.json"
     path.write_text(json.dumps(out, indent=2) + "\n")

@@ -50,7 +50,7 @@ def main() -> dict:
         "store_has_no_door_client": True,
         "pack_tokens_at_budget_5": 5,
         "pack_tokens_at_budget_4": t.pack_tokens(packed3),
-        "label": "in-memory store fixture, not a 135M dest",
+        "label": "in-memory store fixture, not a 135M target",
     }
     Path(__file__).with_name("results-49b.json").write_text(json.dumps(row, indent=2) + "\n")
     print(json.dumps(row, indent=2))

@@ -393,5 +393,5 @@
       ]
     }
   ],
-  "label": "TF-IDF fixture corpus, not a neural embedding dest"
+  "label": "TF-IDF fixture corpus, not a neural embedding model"
 }

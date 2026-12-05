@@ -16,7 +16,7 @@ def main():
         write({"status": "waiting", "reason": "tensorrt_import_failed", "error_type": type(e).__name__})
     if os.environ.get("RUN_ENGINE") != "1":
         write({"status": "waiting", "reason": "RUN_ENGINE not set; toolkit imported but build not started"})
-    write({"status": "waiting", "reason": "build path not run in this short job; no dest engine produced"})
+    write({"status": "waiting", "reason": "build path not run in this short job; no target engine produced"})
 
 if __name__ == "__main__":
     main()

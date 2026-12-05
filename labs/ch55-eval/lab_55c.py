@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lab 55-C: a small named judge versus a program scorer on a frozen residue.
 
-Judge dest: official SmolLM2-135M Q8_0, not the extract dest judging itself.
+Judge target: official SmolLM2-135M Q8_0, not the extract target judging itself.
 Program scorer: a complete five-key record is a program PASS to file.
 Gold, where it exists: extract-v1 complete-record, and offtask-test gold FAIL (do not file).
 No separately collected person-judge labels on this box.
@@ -207,7 +207,7 @@ def main():
         "fixture": False,
         "started_ist": started,
         "ended_ist": ended,
-        "judge_dest": "official SmolLM2-135M Q8_0, llama-server b12426, temp 0, n_predict 8, not the extract dest",
+        "judge_dest": "official SmolLM2-135M Q8_0, llama-server b12426, temp 0, n_predict 8, not the extract target",
         "gguf": str(JUDGE),
         "bytes": JUDGE.stat().st_size,
         "person_labels": "none collected for this judge lab; extract-v1 gold complete-record and offtask gold FAIL are the gold columns",

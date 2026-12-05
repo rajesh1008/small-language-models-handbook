@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the paper budget rows used in Chapter 42. Not dest measurements."""
+"""Print the paper budget rows used in Chapter 42. Not target measurements."""
 from __future__ import annotations
 import json, sys
 from pathlib import Path

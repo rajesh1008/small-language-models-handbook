@@ -1,4 +1,4 @@
-"""Chapter 59 capstone: dest-notes, comparison cards, and a scorecard that will not invent a row."""
+"""Chapter 59 capstone: target-notes, comparison cards, and a scorecard that will not invent a row."""
 
 from capstone.destnote import DestNote, load_destnote, require_pin
 from capstone.compare import ComparisonCard, refuse_mixed

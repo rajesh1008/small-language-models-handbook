@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 52-A: first-action tool-flood measurement on a named local dest.
+"""Lab 52-A: first-action tool-flood measurement on a named local target.
 
 Calls llama-server for each flood item under C4, C8, and C16. Scores the first
 parsed action only. Does not auto-confirm writes. A proposed door is a scored
@@ -135,7 +135,7 @@ def resolve_gguf(model: str) -> Path:
     else:
         path = Path(model)
     if not path.is_file():
-        raise SystemExit(f"named dest not on disk: {model} -> {path}")
+        raise SystemExit(f"named target not on disk: {model} -> {path}")
     return path
 
 
@@ -249,7 +249,7 @@ def summarise(rows: list[dict]) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True, help="Named local dest: a GGUF path or a short name (masked-q8_0).")
+    ap.add_argument("--model", required=True, help="Named local target: a GGUF path or a short name (masked-q8_0).")
     ap.add_argument("--catalogues", default="C4,C8,C16")
     args = ap.parse_args()
     items = [json.loads(l) for l in (HERE / "flood-items.jsonl").read_text().splitlines() if l.strip()]
@@ -294,7 +294,7 @@ def main() -> int:
         "peak_rss_gb_script": round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1024 * 1024), 3),
         "catalogues": {k: v["summary"] for k, v in tables.items()},
         "items": {k: v["rows"] for k, v in tables.items()},
-        "label": "Lab 52-A first-action tool flood on a named local dest, not a fixture transcript",
+        "label": "Lab 52-A first-action tool flood on a named local target, not a fixture transcript",
     }
     out = HERE / "results-52a-flood.json"
     out.write_text(json.dumps(result, indent=2) + "\n")

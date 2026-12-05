@@ -2,7 +2,7 @@
 """Lab 48-C: faster-whisper tiny and base on this CPU, on Piper fixture clips.
 
 Installs a user-local venv if faster-whisper is missing. Loads one model at a time.
-Also transcribes a sine clip to score hallucination. Not an MLX or NVIDIA dest.
+Also transcribes a sine clip to score hallucination. Not an MLX or NVIDIA target.
 """
 from __future__ import annotations
 

@@ -46,5 +46,5 @@
       "stderr_tail": "0:56.592] [piper] [info] Loaded voice in 0.17824195 second(s)\n[2026-11-22 22:00:56.592] [piper] [info] Initialized piper\n[2026-11-22 22:00:56.665] [piper] [info] Real-time factor: 0.022122993337563453 (infer=0.069731675 sec, audio=3.152 sec)\n[2026-11-22 22:00:56.665] [piper] [info] Terminated piper\n"
     }
   },
-  "label": "Piper on this CPU, not a cloud TTS dest"
+  "label": "Piper on this CPU, not a cloud TTS target"
 }

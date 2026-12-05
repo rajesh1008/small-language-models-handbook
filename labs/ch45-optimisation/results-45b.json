@@ -5,5 +5,5 @@
   "loose_hit_minutes": 12,
   "true_minutes": 45,
   "false_hit": true,
-  "label": "toy vectors, not a dest embedding model"
+  "label": "toy vectors, not a target embedding model"
 }
