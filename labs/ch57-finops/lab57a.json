@@ -26,7 +26,7 @@
     "api_usd_per_mtok": {
       "value": 1.0,
       "assumed": true,
-      "note": "example if a remote dest is allowed",
+      "note": "example if a remote target is allowed",
       "name": "api_usd_per_mtok"
     },
     "remote_allowed": true,
@@ -49,7 +49,7 @@
       "kwh_usd: example tariff, not this box",
       "capex_usd: example box",
       "loaded_usd_per_hour: example people rate",
-      "api_usd_per_mtok: example if a remote dest is allowed",
+      "api_usd_per_mtok: example if a remote target is allowed",
       "watts_busy: example draw",
       "watts_idle: example idle"
     ],
@@ -70,7 +70,7 @@
       "kwh_usd: example tariff, not this box",
       "capex_usd: example box",
       "loaded_usd_per_hour: example people rate",
-      "api_usd_per_mtok: example if a remote dest is allowed",
+      "api_usd_per_mtok: example if a remote target is allowed",
       "watts_busy: example draw",
       "watts_idle: example idle"
     ],
@@ -91,7 +91,7 @@
       "kwh_usd: example tariff, not this box",
       "capex_usd: example box",
       "loaded_usd_per_hour: example people rate",
-      "api_usd_per_mtok: example if a remote dest is allowed",
+      "api_usd_per_mtok: example if a remote target is allowed",
       "watts_busy: example draw",
       "watts_idle: example idle"
     ],
@@ -127,7 +127,7 @@
     "billed_usd": 4.0,
     "fixed_usd": 600.0,
     "assumed_terms": [
-      "api_usd_per_mtok: example if a remote dest is allowed",
+      "api_usd_per_mtok: example if a remote target is allowed",
       "loaded_usd_per_hour: example people rate"
     ],
     "notes": [],
@@ -142,7 +142,7 @@
   },
   "breakeven_when_remote_forbidden": {
     "volume": null,
-    "reason": "remote dest is not allowed; no break-even against a forbidden dest"
+    "reason": "remote target is not allowed; no break-even against a forbidden target"
   },
   "cost_per_success_1usd_10ok": 0.1,
   "local_fixed": 315.7788,

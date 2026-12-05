@@ -4,7 +4,7 @@
   "fixture": false,
   "started_ist": "2026-11-22 22:24:38 IST",
   "ended_ist": "2026-11-22 22:24:42 IST",
-  "judge_dest": "official SmolLM2-135M Q8_0, llama-server b12426, temp 0, n_predict 4, GBNF grammar root ::= \"PASS\" | \"FAIL\", not the extract dest",
+  "judge_dest": "official SmolLM2-135M Q8_0, llama-server b12426, temp 0, n_predict 4, GBNF grammar root ::= \"PASS\" | \"FAIL\", not the extract target",
   "gguf": "/workspace/newbook/repo/small-language-models-handbook/labs/ch38-gguf-and-llamacpp/runs/smollm2-135m-q8_0.gguf",
   "bytes": 144810592,
   "person_labels": "none collected for this judge lab; extract-v1 gold complete-record and offtask gold FAIL are the gold columns",

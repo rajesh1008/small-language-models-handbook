@@ -1,7 +1,7 @@
 flowchart TD
   start[Where must this dest run?] --> off{Must it stay offline, on hardware you name?}
   off -->|yes| one{One box, or many devices?}
-  off -->|no, and the privacy table allows a remote dest| remote[Chapter 57's remote year, dest-noted, 402 fail closed]
+  off -->|no, and the privacy table allows a remote target| remote[Chapter 57's remote year, deployment-noted, 402 fail closed]
   one -->|one box| size{Need isolation, a digest rollback, and a health join?}
   size -->|no, a named venv on a named box is enough| venv[systemd or a supervised process, still pinned]
   size -->|yes| compose[A pinned compose stack on that box]

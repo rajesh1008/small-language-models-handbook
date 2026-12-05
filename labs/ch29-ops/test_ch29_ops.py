@@ -1,4 +1,4 @@
-"""Tests for Chapter 29 Lab 58-B (Enterprise SLM Production Infrastructure)."""
+"""Tests for Chapter 29 Lab 58-C (Enterprise SLM Production Infrastructure)."""
 import json
 import subprocess
 import sys

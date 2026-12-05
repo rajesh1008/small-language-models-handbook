@@ -1,5 +1,5 @@
 {
-  "lab": "58-B",
+  "lab": "58-C",
   "execution_mode": "CPU deterministic control-plane verification + static KServe/Ray/OTel/Prometheus manifest validation; live cluster apply is reader-run",
   "registry": {
     "incomplete_bundle_result": "model_card incomplete: missing ['evaluation_slices', 'known_limitations', 'licence', 'out_of_scope_uses', 'owner_team', 'quantisation_format', 'system_boundaries']",
@@ -27,7 +27,8 @@
       "otel_pii_scrub_in_both_pipelines": true,
       "prometheus_burn_rate_and_kv_alerts": true
     },
-    "estimated_mig_vram_gib": 6.74,
+    "estimated_mig_vram_gib": 6.54,
+    "estimated_mig_vram_gib_if_fp16_kv": 9.91,
     "mig_budget_gib": 8.5,
     "all_passed": true
   },

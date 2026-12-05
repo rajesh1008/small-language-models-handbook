@@ -6,7 +6,7 @@ metadata:
   labels:
     app: fieldnote
   annotations:
-    fieldnote.io/dest: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    fieldnote.io/target: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
 spec:
   replicas: 1
   selector:
@@ -17,7 +17,7 @@ spec:
       labels:
         app: fieldnote
       annotations:
-        fieldnote.io/dest: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        fieldnote.io/target: "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
     spec:
       securityContext:
         runAsNonRoot: true
@@ -44,10 +44,10 @@ spec:
               cpu: "2"
               memory: "4Gi"
           env:
-            - name: FIELDNOTE_DEST
+            - name: FIELDNOTE_TARGET
               valueFrom:
                 fieldRef:
-                  fieldPath: metadata.annotations['fieldnote.io/dest']
+                  fieldPath: metadata.annotations['fieldnote.io/target']
             - name: FIELDNOTE_OFFLINE
               value: "true"
           volumeMounts:

@@ -22,7 +22,7 @@ BG_LIGHT = "#F8FAFC"
 def make_figure():
     fig = plt.figure(figsize=(14, 7.6), dpi=220, facecolor="white")
     fig.suptitle(
-        "FIGURE 58b.1  |  ENTERPRISE SLM PRODUCTION CONTROL PLANE, CANARY BURN-RATE & FINOPS (LAB 58-B)",
+        "FIGURE 58b.1  |  ENTERPRISE SLM PRODUCTION CONTROL PLANE, CANARY BURN-RATE & FINOPS (LAB 58-C)",
         fontsize=12.5,
         fontweight="bold",
         color=NAVY,

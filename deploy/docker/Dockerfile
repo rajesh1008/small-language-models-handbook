@@ -1,6 +1,6 @@
 # Template. The policy check will fail until BASE_DIGEST is a dest-noted 64-hex digest.
 # Do not ship :latest. Do not leave REPLACE in a production dest-note.
-ARG BASE_DIGEST=REPLACE_WITH_DEST_NOTED_DIGEST
+ARG BASE_DIGEST=REPLACE_WITH_DEPLOYMENT_NOTE_DIGEST
 FROM python:3.12-slim@sha256:${BASE_DIGEST}
 WORKDIR /app
 # Install from a pinned requirements hash in the dest-note, not from an unpinned pip latest.

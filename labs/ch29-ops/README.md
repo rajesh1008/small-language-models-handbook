@@ -1,4 +1,4 @@
-# Chapter 29 Lab: Enterprise Production Infrastructure, KServe/Ray Serve, OpenTelemetry & FinOps (Lab 58-B)
+# Chapter 29 Lab: Enterprise Production Infrastructure, KServe/Ray Serve, OpenTelemetry & FinOps (Lab 58-C)
 
 This directory contains the executable production control-plane suite for **The Small Language Models Handbook** (Chapter 29, Topics 57–58):
 

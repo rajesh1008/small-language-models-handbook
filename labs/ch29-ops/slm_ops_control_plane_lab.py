@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Lab 58-B: Enterprise SLM Serving Control Plane, MLflow-Compatible Lineage Registry,
+Lab 58-C: Enterprise SLM Serving Control Plane, MLflow-Compatible Lineage Registry,
 KServe/Ray Serve Policy Gate, OpenTelemetry PII-Scrubbed Telemetry, Multi-Window
 SLO Error-Budget Canary Rollback, and Multi-Tenant FinOps Attribution.
 
@@ -151,19 +151,23 @@ def validate_manifests() -> Dict[str, Any]:
         and "requests.nvidia.com/mig-1g.10gb" in quota["spec"]["hard"],
     }
 
-    # Check GPU VRAM headroom for 3B Q4F16 on 10 GiB MIG slice
-    # 3B params * 0.56 B/param (Q4 + scales) = 1.68 GiB weights
-    # KV cache at 24 concurrent reqs * 2048 avg ctx * 36 layers * 2 * 8 kv_heads * 128 * 2 B = ~3.46 GiB
-    # Activations + runtime buffer = 1.60 GiB -> Total ~6.74 GiB < 8.5 GiB (0.85 * 10 GiB)
+    # Check GPU VRAM headroom for 3B Q4F16 on 10 GiB MIG slice (I-43: computed, not hard-coded)
+    # weights: 3e9 params * 0.56 B/param (Q4 + scales) = 1.56 GiB
+    # KV per request: 2 (K,V) * 36 layers * 8 kv_heads * 128 head_dim * kv_bytes * 2048 tokens
+    #   FP16 (2 B): 0.28125 GiB/request -> 6.75 GiB for 24 requests -> total 9.91 GiB (does NOT fit 8.5 GiB)
+    #   FP8  (1 B): 0.140625 GiB/request -> 3.375 GiB for 24 requests -> total 6.54 GiB (fits)
     mig_vram_gib = 10.0
-    gpu_util_cap = float(
-        next(
-            e["value"]
-            for e in container["env"]
-            if e["name"] == "GPU_MEMORY_UTILIZATION"
-        )
-    )
-    est_vram_gib = 1.68 + 3.46 + 1.60
+    env = {e["name"]: e["value"] for e in container["env"]}
+    gpu_util_cap = float(env["GPU_MEMORY_UTILIZATION"])
+    max_num_seqs = int(env["MAX_NUM_SEQS"])
+    kv_bytes = {"fp16": 2, "auto": 2, "fp8": 1}[env["KV_CACHE_DTYPE"]]
+    gib = float(2 ** 30)
+    weights_gib = 3e9 * 0.56 / gib
+    def kv_gib(bytes_per_elem: int) -> float:
+        return 2 * 36 * 8 * 128 * bytes_per_elem * 2048 * max_num_seqs / gib
+    runtime_gib = 1.60
+    est_vram_gib = weights_gib + kv_gib(kv_bytes) + runtime_gib
+    est_vram_fp16_kv_gib = weights_gib + kv_gib(2) + runtime_gib
     kserve_checks["vram_fits_mig_budget"] = est_vram_gib <= (mig_vram_gib * gpu_util_cap)
 
     # Check Ray Serve autoscaling & graceful shutdown
@@ -213,6 +217,7 @@ def validate_manifests() -> Dict[str, Any]:
         "ray_checks": ray_checks,
         "observability_checks": obs_checks,
         "estimated_mig_vram_gib": round(est_vram_gib, 2),
+        "estimated_mig_vram_gib_if_fp16_kv": round(est_vram_fp16_kv_gib, 2),
         "mig_budget_gib": round(mig_vram_gib * gpu_util_cap, 2),
         "all_passed": all_ok,
     }
@@ -495,7 +500,7 @@ def main() -> None:
     }
 
     summary = {
-        "lab": "58-B",
+        "lab": "58-C",
         "execution_mode": "CPU deterministic control-plane verification + static KServe/Ray/OTel/Prometheus manifest validation; live cluster apply is reader-run",
         "registry": {
             "incomplete_bundle_result": msg_bad,
@@ -515,10 +520,10 @@ def main() -> None:
 
     out_path = LAB_DIR / "ops_control_plane_summary.json"
     out_path.write_text(json.dumps(summary, indent=2) + "\n")
-    print(f"Lab 58-B complete: {summary['assertions_passed']}/{summary['assertions_total']} assertions PASS")
+    print(f"Lab 58-C complete: {summary['assertions_passed']}/{summary['assertions_total']} assertions PASS")
     for k, v in assertions.items():
         print(f"  [{'PASS' if v else 'FAIL'}] {k}")
-    assert all(assertions.values()), "One or more Lab 58-B assertions failed!"
+    assert all(assertions.values()), "One or more Lab 58-C assertions failed!"
 
 
 if __name__ == "__main__":

@@ -36,7 +36,7 @@ def main() -> None:
     alerts_danger = evaluate(dest_match=True, ready=True, accepting=True, wrong_route_to_door=1)
     alerts_ok = evaluate(dest_match=True, ready=True, accepting=True, p95_ms=800, p95_budget_ms=2000,
                          wrong_route_to_door=0, egress_attempts=0)
-    plan = plan_rollback(running_dest=other, pin_dest=pin, reason="dest_mismatch")
+    plan = plan_rollback(running_dest=other, pin_dest=pin, reason="target_mismatch")
     payload = {
         "lab": "58-A",
         "stamp": datetime.now(IST).strftime("%Y-%m-%d %H:%M IST (India time)"),

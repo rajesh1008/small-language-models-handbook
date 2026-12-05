@@ -1,6 +1,6 @@
 {
   "lab": "58-A",
-  "stamp": "2026-11-22 20:19 IST (India time)",
+  "stamp": "2026-12-05 21:25 IST (India time)",
   "kind": "software policy and alert fixtures; no container runtime, no cluster, no generate",
   "dockerfile_ok": {
     "path": "Dockerfile.ok",
@@ -23,7 +23,7 @@
     "ok": false,
     "errors": [
       "FROM is not digest-pinned: python:3.12-slim@sha256:${BASE_DIGEST}",
-      "placeholder digest in FROM python:3.12-slim@sha256:${BASE_DIGEST}; fill a dest-noted digest"
+      "placeholder digest in FROM python:3.12-slim@sha256:${BASE_DIGEST}; fill a deployment-noted digest"
     ]
   },
   "k8s_template_shape": {
@@ -40,7 +40,7 @@
       "runAsNonRoot is not true",
       "readOnlyRootFilesystem is not true",
       "no resource limits",
-      "no dest hash annotation or label",
+      "no target hash annotation or label",
       "no readinessProbe",
       "no livenessProbe",
       "privileged is refused",
@@ -75,7 +75,7 @@
     "ready": true,
     "accepting": true,
     "reasons": [
-      "dest mismatch: running 'extract-v1@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb' expected 'extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'"
+      "target mismatch: running 'extract-v1@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb' expected 'extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'"
     ],
     "snapshot": {
       "health": {
@@ -96,8 +96,8 @@
   "alerts_mismatch": [
     {
       "severity": "rollback",
-      "code": "dest_mismatch",
-      "message": "running dest does not match the dest-note pin; roll back or stop writes"
+      "code": "target_mismatch",
+      "message": "running target does not match the deployment-note pin; roll back or stop writes"
     }
   ],
   "alerts_danger": [
@@ -118,22 +118,22 @@
     "steps": [
       "stop proposing new writes; confirms already open stay with the person",
       "POST /drain and wait until in_flight is 0",
-      "switch the running dest from 'extract-v1@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb' to the dest-note pin 'extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'",
-      "join /health, /ready, and the dest pin; refuse traffic if dest_match is false",
+      "switch the running target from 'extract-v1@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb' to the deployment-note pin 'extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'",
+      "join /health, /ready, and the target pin; refuse traffic if dest_match is false",
       "run the door canary and typography sabotage before opening writes",
-      "stamp the dest-note with the reason, the previous hash, the pin, and the time"
+      "stamp the deployment-note with the reason, the previous hash, the pin, and the time"
     ],
     "expected_dest": "extract-v1@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
     "previous_dest": "extract-v1@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
     "notes": [
-      "reason: dest_mismatch",
+      "reason: target_mismatch",
       "this plan is a checklist, not a cluster call",
       "do not skip confirm while draining",
       "do not pull :latest to recover"
     ]
   },
   "notes": [
-    "64-letter-a digests are fixtures, not pulled images. Replace them in any dest-note you sign.",
+    "64-letter-a digests are fixtures, not pulled images. Replace them in any deployment-note you sign.",
     "The deploy/docker/Dockerfile template is supposed to fail until BASE_DIGEST is filled."
   ]
 }

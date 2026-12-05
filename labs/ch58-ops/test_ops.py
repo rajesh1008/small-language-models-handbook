@@ -88,7 +88,7 @@ def test_alerts_ok_when_quiet():
 def test_rollback_plan_refuses_empty_pin():
     with pytest.raises(ValueError):
         plan_rollback(running_dest="a", pin_dest="", reason="test")
-    p = plan_rollback(running_dest="old", pin_dest="pin", reason="dest_mismatch")
+    p = plan_rollback(running_dest="old", pin_dest="pin", reason="target_mismatch")
     assert p.expected_dest == "pin"
     assert "POST /drain" in " ".join(p.steps)
     assert any(":latest" in n for n in p.notes)

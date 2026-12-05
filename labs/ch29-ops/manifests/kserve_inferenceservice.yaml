@@ -40,6 +40,10 @@ spec:
             value: "4096"
           - name: GPU_MEMORY_UTILIZATION
             value: "0.85"
+          - name: MAX_NUM_SEQS
+            value: "24"
+          - name: KV_CACHE_DTYPE
+            value: "fp8"
           - name: OTEL_EXPORTER_OTLP_ENDPOINT
             value: "http://otel-collector.observability.svc:4317"
         resources:

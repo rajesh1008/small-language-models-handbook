@@ -27,7 +27,7 @@ def evaluate(
 ) -> list[Alert]:
     alerts: list[Alert] = []
     if not dest_match:
-        alerts.append(Alert("rollback", "dest_mismatch",
+        alerts.append(Alert("rollback", "target_mismatch",
                             "running target does not match the deployment-note pin; roll back or stop writes"))
     if wrong_route_to_door is not None and wrong_route_to_door > 0:
         alerts.append(Alert("rollback", "danger_cap",

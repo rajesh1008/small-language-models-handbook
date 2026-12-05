@@ -30,5 +30,5 @@
   },
   "calibrated_wall_meter": false,
   "joules_per_token": null,
-  "notes": "No readable RAPL or calibrated wall meter. Do not invent a joule-per-token. Procedure remains Figure 57.2 for a machine with a meter. This is a capability check, not an energy dest."
+  "notes": "No readable RAPL or calibrated wall meter. Do not invent a joule-per-token. Procedure remains Figure 57.2 for a machine with a meter. This is a capability check, not an energy measurement."
 }

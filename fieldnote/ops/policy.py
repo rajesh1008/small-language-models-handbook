@@ -52,7 +52,7 @@ _DIGEST_IMAGE = re.compile(r"image:\s*\S+@sha256:[0-9a-f]{64}", re.I)
 _RUN_AS_NON_ROOT = re.compile(r"runAsNonRoot:\s*true")
 _READ_ONLY = re.compile(r"readOnlyRootFilesystem:\s*true")
 _RESOURCES = re.compile(r"resources:\s*\n(?:[ \t]+.+\n)*?[ \t]+limits:", re.I)
-_DEST_ANNOT = re.compile(r"(dest|dest-hash|fieldnote.io/dest):\s*\S+", re.I)
+_DEST_ANNOT = re.compile(r"(target|target-hash|fieldnote.io/target|dest|dest-hash|fieldnote.io/dest):\s*\S+", re.I)  # legacy dest keys still accepted
 _PRIVILEGED = re.compile(r"privileged:\s*true")
 _HOST_NET = re.compile(r"hostNetwork:\s*true")
 
