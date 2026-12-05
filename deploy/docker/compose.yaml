@@ -1,5 +1,5 @@
-# Template. Fill image digest and dest hash before this is a dest you can sign.
-# Fixture digest below is 64 a's and will fail a real pull; replace from the dest-note.
+# Template. Fill image digest and target hash before this is a target you can sign.
+# Fixture digest below is 64 a's and will fail a real pull; replace from the deployment note.
 services:
   fieldnote:
     image: fieldnote-serve@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa

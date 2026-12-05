@@ -3,13 +3,13 @@ sequenceDiagram
     participant H as Hardware survey
     participant T as Traffic recipe
     participant M as Metrics and budget
-    participant B as Baseline dest
+    participant B as Baseline target
     participant Q as Quality slice
     participant R as Rehearsal
     participant Log as Campaign log
-    H->>Log: Box, memory, GPU or none
+    H->>Log: Machine, memory, GPU or none
     T->>Log: Recipe or measured mix
-    M->>Log: Floor, budget, one dest per file
+    M->>Log: Floor, budget, one target per file
     B->>Q: extract-v1 through the door
     Q->>R: Only if the floor holds
     R->>Log: Goodput, p95, keep or reject

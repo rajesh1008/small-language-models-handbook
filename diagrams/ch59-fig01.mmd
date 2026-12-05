@@ -1,9 +1,9 @@
 flowchart TB
   subgraph device [Technician device or desk host]
     ui[Request: user text]
-    pin[Dest-note join: dest and weight hash]
+    pin[Deployment note join: target and weight hash]
     route[Route and retrieve]
-    gen[Named dest, possibly four-bit]
+    gen[Named target, possibly four-bit]
     wc[Write-commit]
     conf[Confirm on writes]
   end
@@ -15,6 +15,6 @@ flowchart TB
   led -->|attempt| off
   ci[CI: typography, danger, policy, airplane] --> pin
   ops[Drain, rollback to a pre-loaded pin] --> gen
-  note[Dest-note: parent, bits, engine, remote_allowed] --> pin
+  note[Deployment note: parent, bits, engine, remote_allowed] --> pin
   note --> ops
-  b[Remote dest B] -.->|off unless dest-noted| gen
+  b[Remote target B] -.->|off unless recorded in a deployment note| gen

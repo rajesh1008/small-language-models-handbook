@@ -6,6 +6,6 @@ flowchart LR
     EncoderQ --> Index
     Index --> Rerank[Optional rerank]
     Rerank --> Pack[Window pack]
-    Pack --> Gen[Generate dest]
+    Pack --> Gen[Generate target]
     Manual -.-> Reindex[Reindex on new version]
     Reindex --> Chunker

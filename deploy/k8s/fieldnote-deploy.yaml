@@ -1,4 +1,4 @@
-# Template. Replace the 64-a fixture digest and the dest annotation with dest-noted values.
+# Template. Replace the 64-a fixture digest and the target annotation with values recorded in the deployment note.
 apiVersion: apps/v1
 kind: Deployment
 metadata:

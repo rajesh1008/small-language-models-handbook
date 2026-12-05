@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Figure 58b.1 for C168R (Enterprise SLM Production Control Plane & Canary/FinOps)."""
+"""Generate Figure 58b.1 (Lab 58-C: production control plane, canary burn-rate and FinOps; simulated)."""
 import json
 from pathlib import Path
 
@@ -46,7 +46,7 @@ def make_figure():
 
     boxes = [
         (1.0, 7.0, 17.0, 19.0, "#EEF4FF", NAVY, "1. Registry & Cards", "MLflow lineage:\nbase + LoRA + chat\ntemplate SHA-256;\n8-field Model Card"),
-        (21.0, 7.0, 17.0, 19.0, "#FFF9EB", "#B45309", "2. CI Policy Gate", "No :latest tags;\nnon-root + RO FS;\nMIG VRAM fit\n(6.74 <= 8.5 GiB)"),
+        (21.0, 7.0, 17.0, 19.0, "#FFF9EB", "#B45309", "2. CI Policy Gate", f"No :latest tags;\nnon-root + RO FS;\nMIG VRAM estimate\n({DATA['manifests']['estimated_mig_vram_gib']:.2f} <= {DATA['manifests']['mig_budget_gib']:.1f} GiB)"),
         (41.0, 7.0, 18.0, 19.0, "#EEF4FF", BLUE, "3. KServe / Ray Serve", "K8s MIG 1g.10gb;\nResourceQuota;\nmin=2..max=8;\n10% Canary split"),
         (62.0, 7.0, 17.0, 19.0, "#F0F9F1", SAGE, "4. OTel & Prom/Grafana", "PII/prompt scrub\nbefore export;\n0/200 leaks;\nTTFT & KV metrics"),
         (82.0, 7.0, 17.0, 19.0, "#FDF2F2", CRIMSON, "5. Burn Gate & FinOps", "14.4x fast-burn\nauto-rollback;\nper-tenant GPU +\nescalation ledger"),

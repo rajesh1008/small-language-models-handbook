@@ -4,7 +4,7 @@ sequenceDiagram
   participant H as Host
   participant P as Person on call
   participant D as Door
-  M->>O: "dest mismatch, or danger, or egress"
+  M->>O: "target mismatch, or danger, or egress"
   O->>P: "severity rollback, with hash and reason"
   P->>H: "stop new writes, open confirms stay with the person"
   P->>H: "POST /drain"
@@ -12,13 +12,13 @@ sequenceDiagram
   loop until in_flight is 0
     P->>H: "GET /metrics"
   end
-  P->>H: "switch to the dest-note pin"
+  P->>H: "switch to the deployment-note pin"
   P->>O: "join health, ready, pin"
-  alt dest_match is false
+  alt target_match is false
     O-->>P: "refuse traffic"
-  else dest_match is true
+  else target_match is true
     P->>H: "door canary and typography sabotage"
     H->>D: "canary only"
     D-->>H: "200 and 422 as expected, no don't-file filing"
-    P->>H: "open writes, stamp the dest-note"
+    P->>H: "open writes, stamp the deployment note"
   end

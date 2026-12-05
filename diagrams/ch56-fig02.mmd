@@ -1,11 +1,11 @@
 flowchart TB
   user["Technician and UI"]
   host["Host policy<br/>route, cue mask, write commit, confirm"]
-  local["Local dest A / dest B<br/>pinned hash, offline"]
+  local["Local target A / target B<br/>pinned hash, offline"]
   tools["Tools, packs, memory, graph<br/>untrusted text"]
   door["Door and store<br/>only writer"]
-  guard["Optional guard dest<br/>cannot write"]
-  remote["Remote dest B, judges, telemetry<br/>default off, hashed if on"]
+  guard["Optional guard target<br/>cannot write"]
+  remote["Remote target B, judges, telemetry<br/>default off, hashed if on"]
   files["Weight files, adapters, GGUF<br/>pinned, hashed, licensed"]
   user --> host
   host --> local
@@ -14,7 +14,7 @@ flowchart TB
   host -->|"only if policy allows"| door
   guard -->|"advisory"| host
   files --> local
-  host -.->|"must not, unless dest-noted"| remote
+  host -.->|"must not, unless recorded in a deployment note"| remote
   tools -.->|"must not post"| door
   local -.->|"must not post"| door
   guard -.->|"must not post"| door

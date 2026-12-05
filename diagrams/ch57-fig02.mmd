@@ -1,8 +1,8 @@
 sequenceDiagram
   participant H as Host
   participant M as Meter or RAPL
-  participant D as Dest
-  H->>M: start, dest hash, P, batch
+  participant D as Target
+  H->>M: start, target hash, P, batch
   H->>D: prefill
   D-->>H: first token
   H->>M: mark prefill end

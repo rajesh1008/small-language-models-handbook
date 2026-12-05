@@ -1,9 +1,9 @@
 flowchart TB
-    Desk["Desktop or rack CPU\nthis book's GGUF and ONNX dest"]
+    Desk["Desktop or rack CPU\nthis book's GGUF and ONNX target"]
     Lap["Laptop, including a Mac\nmore thermal mass, often a charger"]
     Phone["Phone\ntight skin limit, battery, radios"]
-    Board["Fan-less or Pi-class board\nsmall memory, case is part of the dest"]
-    Watch["Watch or badge\nusually not a 135M dest until measured"]
+    Board["Fan-less or Pi-class board\nsmall memory, case is part of the target"]
+    Watch["Watch or badge\nusually not a 135M target until measured"]
     Desk --> Lap --> Phone --> Board --> Watch
     note["Arrow is thermal mass and memory, not a 2x"]
     Watch --- note

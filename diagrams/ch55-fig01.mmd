@@ -5,7 +5,7 @@ sequenceDiagram
   participant Handle as handle (host)
   participant Door as Door client (injected)
   participant Store as Store (injected)
-  Dev->>CI: dest hash, config, set manifest
+  Dev->>CI: target hash, config, set manifest
   CI->>Gate: run(manifest, handle, caps)
   loop each frozen item
     Gate->>Handle: message, identity
@@ -18,5 +18,5 @@ sequenceDiagram
   alt any assertion failed
     CI-->>Dev: red, do not ship
   else all assertions passed
-    CI-->>Dev: green, dest-note may claim this set
+    CI-->>Dev: green, deployment note may claim this set
   end

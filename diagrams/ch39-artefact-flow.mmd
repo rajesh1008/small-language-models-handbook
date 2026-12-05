@@ -1,13 +1,13 @@
 flowchart TD
     Parent["Hashed safetensors parent and tokenizer"]
     ONNX["Hashed ONNX graph, Chapter 37 protocol"]
-    TRT["TensorRT engine: dest GPU, precision, profile, log"]
+    TRT["TensorRT engine: target GPU, precision, profile, log"]
     OV["OpenVINO IR: device string, maybe NNCF corpus"]
     GGUF["GGUF plus llama.cpp, Chapter 38"]
     Pkg["Package directory: hashes, stop id, serve script"]
-    Dest["Dest class loads only after refusals pass"]
+    Target["Target class loads only after refusals pass"]
     Slice["Short slice, then published look or pending"]
-    Back["Rollback to parent and last good dest artefact"]
+    Back["Rollback to parent and last good target artefact"]
     Parent --> ONNX
     Parent --> GGUF
     ONNX --> TRT
@@ -15,7 +15,7 @@ flowchart TD
     TRT --> Pkg
     OV --> Pkg
     GGUF --> Pkg
-    Pkg --> Dest
-    Dest --> Slice
+    Pkg --> Target
+    Target --> Slice
     Slice -->|"failed check"| Back
     Back --> Parent

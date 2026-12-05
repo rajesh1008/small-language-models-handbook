@@ -4,7 +4,7 @@ sequenceDiagram
     participant Retriever
     participant Index
     participant Pack as Window pack
-    participant Gen as Generate dest
+    participant Gen as Generate target
     Clerk->>Retriever: What is the fault code for a worn door shoe?
     Retriever->>Index: Search, k equals 5
     Index-->>Retriever: Ranked chunks

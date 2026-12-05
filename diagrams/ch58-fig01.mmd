@@ -1,13 +1,13 @@
 flowchart TD
-  start[Where must this dest run?] --> off{Must it stay offline, on hardware you name?}
-  off -->|yes| one{One box, or many devices?}
+  start[Where must this target run?] --> off{Must it stay offline, on hardware you name?}
+  off -->|yes| one{One machine, or many devices?}
   off -->|no, and the privacy table allows a remote target| remote[Chapter 57's remote year, deployment-noted, 402 fail closed]
-  one -->|one box| size{Need isolation, a digest rollback, and a health join?}
-  size -->|no, a named venv on a named box is enough| venv[systemd or a supervised process, still pinned]
-  size -->|yes| compose[A pinned compose stack on that box]
+  one -->|one machine| size{Need isolation, a digest rollback, and a health join?}
+  size -->|no, a named venv on a named machine is enough| venv[systemd or a supervised process, still pinned]
+  size -->|yes| compose[A pinned compose stack on that machine]
   one -->|many devices| fleet{Do you own the devices and the update path?}
   fleet -->|no| stop[Do not ship a BYOD fleet you cannot pin]
-  fleet -->|yes| n[N dest-notes, a signed update, a drift check]
+  fleet -->|yes| n[N deployment notes, a signed update, a drift check]
   compose --> k8s{Several boxes, several teams, or a queue you cannot schedule by hand?}
   k8s -->|no| stay[Stay on compose]
   k8s -->|yes| cluster[A small cluster, still digest-pinned, still no :latest]

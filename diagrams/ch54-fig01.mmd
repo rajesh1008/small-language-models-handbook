@@ -2,9 +2,9 @@ sequenceDiagram
   participant T as Technician
   participant H as Host
   participant R as Router
-  participant A as Cheap dest (SLM, modest P)
+  participant A as Cheap target (SLM, modest P)
   participant V as Escalation check (no writes)
-  participant B as Dear dest or heavier P
+  participant B as Dear target or heavier P
   participant C as Confirm UI
   T->>H: message
   H->>R: route
@@ -13,7 +13,7 @@ sequenceDiagram
     A-->>H: record
     H->>C: confirm if policy requires
   else lookup or abstain
-    R->>A: modest P or abstain dest
+    R->>A: modest P or abstain target
     A-->>V: candidate or abstain
     V-->>H: pass or escalate
     alt escalate
